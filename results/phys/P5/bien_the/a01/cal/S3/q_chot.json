@@ -1,0 +1,204 @@
+{
+ "alpha": 0.01,
+ "K0": {
+  "dis": 21.112629031124243,
+  "chg": null
+ },
+ "K0_hieu_chuan": {
+  "dis": {
+   "q": 21.112629031124243,
+   "n": 1828,
+   "n_ngay": 23,
+   "du_mau": true
+  },
+  "chg": {
+   "q": 19.708920621969412,
+   "n": 277,
+   "n_ngay": 25,
+   "du_mau": false
+  }
+ },
+ "K1": {
+  "rulebased": {
+   "q": {
+    "dis": 20.89991226553593,
+    "chg": 19.497726049111577
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  },
+  "spreading": {
+   "q": {
+    "dis": 21.130558047568144,
+    "chg": 19.497726049111577
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  },
+  "mpc": {
+   "q": {
+    "dis": 20.12823808602377,
+    "chg": 19.497726049111577
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  }
+ },
+ "gop": {
+  "dis": {
+   "q": 20.679511750690978,
+   "n": 6551,
+   "n_ngay": 27,
+   "du_mau": true
+  },
+  "chg": {
+   "q": 19.497726049111577,
+   "n": 639,
+   "n_ngay": 25,
+   "du_mau": true
+  }
+ },
+ "chuoi": {
+  "rulebased": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 20.89991226553593,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 20.89991226553593,
+       "n": 1828,
+       "n_ngay": 23,
+       "du_mau": true
+      },
+      "chg": {
+       "q": 19.708920621969412,
+       "n": 277,
+       "n_ngay": 25,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.21271676558831132,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "spreading": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.130558047568144,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 21.130558047568144,
+       "n": 1842,
+       "n_ngay": 23,
+       "du_mau": true
+      },
+      "chg": {
+       "q": 18.33103714991404,
+       "n": 174,
+       "n_ngay": 23,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.01792901644390099,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "mpc": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 20.04605169539454,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 20.04605169539454,
+       "n": 2895,
+       "n_ngay": 27,
+       "du_mau": true
+      },
+      "chg": {
+       "q": 21.682639164828288,
+       "n": 188,
+       "n_ngay": 21,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 1.0665773357297041,
+      "chg": 0.0
+     }
+    },
+    {
+     "q": {
+      "dis": 20.12823808602377,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 20.12823808602377,
+       "n": 2881,
+       "n_ngay": 27,
+       "du_mau": true
+      },
+      "chg": {
+       "q": 21.682639164828288,
+       "n": 188,
+       "n_ngay": 21,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.08218639062923216,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 2
+  }
+ },
+ "git_hash": "ed98af1",
+ "src_tag": "pcrl-v3-p5",
+ "fingerprint": "568f49aaed053486"
+}

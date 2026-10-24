@@ -1,0 +1,29 @@
+{
+ "tep": "fig_v3_cong3b_vi",
+ "script": "manuscript/assets/v3/scripts/generate_v3_fig_cong3b.py",
+ "sinh_luc": "2026-10-18T18:19:27",
+ "repo_head": "29714dd",
+ "lenh": "python manuscript/assets/v3/scripts/generate_v3_fig_cong3b.py",
+ "nguon": {
+  "results/exp1_residual/exp1_residual.json": {
+   "sha256": "b11d86709cf1ccdba55992de8d10f7f1fbaad60c8b070fb935fb87df2a94b79a",
+   "commit_cuoi": "56fc4c7",
+   "trang_thai": "sach"
+  },
+  "results/v3/offline/innovation_gate.json": {
+   "sha256": "740664db75b89f23454705c7ad2d7a9bd854150b0a6359a8d3d2561a4aacfe20",
+   "commit_cuoi": "38eec21",
+   "trang_thai": "sach"
+  }
+ },
+ "hinh": "manuscript/assets/v3/plots/fig_v3_cong3b_vi.pdf",
+ "kich_thuoc_mm": [
+  180,
+  50
+ ],
+ "gioi_han": "chưa vẽ phân bố d theo có/không mặt pha: innovation_gate.json không lưu d từng bước; cần chạy lại cổng 3b (chờ Duy)",
+ "kiem": [
+  "AUC Exp1 (sources.reduced) khớp phan_du_oracle_Exp1_AUC",
+  "H3b_pass = False"
+ ]
+}

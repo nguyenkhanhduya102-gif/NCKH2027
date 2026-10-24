@@ -1,0 +1,823 @@
+{
+  "meta": {
+    "generated_at": "2026-10-05T19:23:17",
+    "git": "a64aa34",
+    "src_dirty": false,
+    "eval_days": [
+      7,
+      20,
+      21,
+      38,
+      52,
+      66,
+      80,
+      98,
+      104,
+      112,
+      127,
+      141,
+      158,
+      172,
+      189,
+      195,
+      203,
+      219,
+      233,
+      250,
+      264,
+      280,
+      293,
+      294,
+      311,
+      325,
+      341,
+      355
+    ],
+    "baseline_cost_no_tes": 10087300.33133213,
+    "notes": [
+      "Bảng GHÉP từ ba thí nghiệm, không phải một lần chạy chung; mỗi hàng có `source`.",
+      "RL+LSTM chỉ có 10 seed (0–9). So sánh ghép cặp với PCRL chỉ dùng seed 0–9.",
+      "RL+LSTM ở Exp3 dùng ngân sách TƯƠNG TÁC 200k (14 400 mẫu twin để khớp surrogate + 185 600 bước RL trên surrogate); PureRL/PCRL ở Exp2 dùng 200k bước trên twin.",
+      "Bộ tất định là một lần chạy (không có CI). MPC = dự báo hoàn hảo.",
+      "No-TES dùng chiller 775 kW; mọi phương pháp còn lại 650 kW + TES.",
+      "Đánh giá lại (peak_grid) đã tái lập ĐÚNG từng ngày total_cost_adj của bản ghi gốc.",
+      "`record_git` khác nhau giữa các nguồn là lịch sử đã ghi trong NHAT_KY; các phép tái lập chéo (Exp3 30/30, Exp4 320/320) cho thấy env đánh giá không đổi."
+    ]
+  },
+  "rows": {
+    "No-TES": {
+      "kind": "deterministic",
+      "n": 1,
+      "C_adj": 10087300.33133213,
+      "saving_pct": null,
+      "unmet_kWh": 0.0,
+      "soc_oob_pct_steps": 0.0,
+      "peak_grid_kW": 166.32909145752893,
+      "tes_violations": 0.0,
+      "source": "results/sweep_deterministic/no_tes_baseline.json + danh gia lai evaluate_no_tes (P_chiller 775 kW)"
+    },
+    "RuleBased": {
+      "kind": "deterministic",
+      "n": 1,
+      "C_adj": 9363656.831519118,
+      "saving_pct": 7.173807421647853,
+      "unmet_kWh": 2.4361465226060578e-15,
+      "soc_oob_pct_steps": 55.9375,
+      "peak_grid_kW": 202.92245843971855,
+      "tes_violations": 20.0,
+      "reproduced_days": 28,
+      "source": "results/sweep_deterministic/records/RuleBased__nominal.json + danh gia lai (peak_grid)"
+    },
+    "RuleBased-Spr": {
+      "kind": "deterministic",
+      "n": 1,
+      "C_adj": 9382788.162833147,
+      "saving_pct": 6.984149825604981,
+      "unmet_kWh": 2.4361465226060578e-15,
+      "soc_oob_pct_steps": 41.785714285714285,
+      "peak_grid_kW": 191.53738809868926,
+      "tes_violations": 0.0,
+      "reproduced_days": 28,
+      "source": "results/sweep_deterministic/records/RuleBased-Spreading__nominal.json + danh gia lai (peak_grid)"
+    },
+    "MPC": {
+      "kind": "deterministic",
+      "n": 1,
+      "C_adj": 9287477.209560178,
+      "saving_pct": 7.929010691667663,
+      "unmet_kWh": 5.4813296758636295e-15,
+      "soc_oob_pct_steps": 45.49107142857143,
+      "peak_grid_kW": 203.39151039019325,
+      "tes_violations": 262.2142857142857,
+      "reproduced_days": 28,
+      "source": "results/sweep_deterministic/records/MPC__nominal.json + danh gia lai (peak_grid)"
+    },
+    "PureRL": {
+      "kind": "learned",
+      "n": 20,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "C_adj": {
+        "mean": 9856287.968728967,
+        "std": 184472.72464253378,
+        "n": 20,
+        "median": 9888732.358941631,
+        "min": 9509806.359245429,
+        "max": 10170521.771599215,
+        "ci95_low": 9769952.076004729,
+        "ci95_high": 9942623.861453205
+      },
+      "saving_pct": {
+        "mean": 2.2901307090621374,
+        "std": 1.8287620927627546,
+        "n": 20,
+        "median": 1.9684946999518558,
+        "min": -0.8250120203974728,
+        "max": 5.72496062492508,
+        "ci95_low": 1.4342437037345457,
+        "ci95_high": 3.146017714389729
+      },
+      "unmet_kWh": {
+        "mean": 0.23858056681912992,
+        "std": 0.5128604875850503,
+        "n": 20,
+        "median": 4.491645151054919e-15,
+        "min": 0.0,
+        "max": 1.4741514347828997,
+        "ci95_low": -0.0014455298542127015,
+        "ci95_high": 0.47860666349247255
+      },
+      "soc_oob_pct_steps": {
+        "mean": 31.28249007936508,
+        "std": 23.502778588387773,
+        "n": 20,
+        "median": 20.50347222222222,
+        "min": 0.0,
+        "max": 74.41964285714286,
+        "ci95_low": 20.282851109102218,
+        "ci95_high": 42.28212904962794
+      },
+      "peak_grid_kW": {
+        "mean": 219.07914065330743,
+        "std": 14.987810518136087,
+        "n": 20,
+        "median": 220.71508966566776,
+        "min": 177.98037577824144,
+        "max": 239.98364653263943,
+        "ci95_low": 212.0646294101279,
+        "ci95_high": 226.09365189648696
+      },
+      "tes_violations": {
+        "mean": 180.00892857142858,
+        "std": 136.79012776552437,
+        "n": 20,
+        "median": 122.21428571428572,
+        "min": 0.0,
+        "max": 507.9642857142857,
+        "ci95_low": 115.98917812114313,
+        "ci95_high": 244.02867902171403
+      },
+      "service_reliability": 0.8,
+      "unmet_kWh_max_seed": 1.4741514347828997,
+      "per_seed": [
+        {
+          "seed": 0,
+          "C_adj": 10170521.771599215,
+          "saving_pct": -0.8250120203974728,
+          "unmet_kWh": 3.138230416273776e-15,
+          "soc_oob_pct_steps": 10.148809523809524,
+          "peak_grid_kW": 239.98364653263943,
+          "tes_violations": 62.357142857142854
+        },
+        {
+          "seed": 1,
+          "C_adj": 9915056.858293427,
+          "saving_pct": 1.7075279547660371,
+          "unmet_kWh": 1.624097681737372e-15,
+          "soc_oob_pct_steps": 58.561507936507944,
+          "peak_grid_kW": 224.36712787902158,
+          "tes_violations": 249.25
+        },
+        {
+          "seed": 2,
+          "C_adj": 9839245.24089824,
+          "saving_pct": 2.459083028026903,
+          "unmet_kWh": 2.8421709430404005e-15,
+          "soc_oob_pct_steps": 13.368055555555555,
+          "peak_grid_kW": 220.32046323336172,
+          "tes_violations": 95.82142857142857
+        },
+        {
+          "seed": 3,
+          "C_adj": 9963676.322019342,
+          "saving_pct": 1.225541078902944,
+          "unmet_kWh": 1.6410153659221362e-15,
+          "soc_oob_pct_steps": 47.20734126984127,
+          "peak_grid_kW": 205.42787089254355,
+          "tes_violations": 303.0
+        },
+        {
+          "seed": 4,
+          "C_adj": 9947238.401405578,
+          "saving_pct": 1.3884976686131372,
+          "unmet_kWh": 1.2304224531391,
+          "soc_oob_pct_steps": 31.870039682539684,
+          "peak_grid_kW": 230.54400114168695,
+          "tes_violations": 194.28571428571428
+        },
+        {
+          "seed": 5,
+          "C_adj": 9639356.637255445,
+          "saving_pct": 4.440669746744119,
+          "unmet_kWh": 3.789561257387202e-15,
+          "soc_oob_pct_steps": 19.58829365079365,
+          "peak_grid_kW": 203.3847485779027,
+          "tes_violations": 130.07142857142858
+        },
+        {
+          "seed": 6,
+          "C_adj": 9990022.43564277,
+          "saving_pct": 0.9643600616034623,
+          "unmet_kWh": 4.398597888038715e-16,
+          "soc_oob_pct_steps": 15.391865079365079,
+          "peak_grid_kW": 220.97236443120292,
+          "tes_violations": 97.71428571428571
+        },
+        {
+          "seed": 7,
+          "C_adj": 9974254.388598006,
+          "saving_pct": 1.1206758896926317,
+          "unmet_kWh": 4.745410413826384e-15,
+          "soc_oob_pct_steps": 54.18154761904761,
+          "peak_grid_kW": 233.72370419001183,
+          "tes_violations": 216.25
+        },
+        {
+          "seed": 8,
+          "C_adj": 10112149.633850494,
+          "saving_pct": -0.2463424474552394,
+          "unmet_kWh": 0.0,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 225.34727076917923,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 9,
+          "C_adj": 9862407.859589836,
+          "saving_pct": 2.2294614451376744,
+          "unmet_kWh": 0.6382203056033943,
+          "soc_oob_pct_steps": 54.09722222222222,
+          "peak_grid_kW": 208.2824656968453,
+          "tes_violations": 274.2142857142857
+        },
+        {
+          "seed": 10,
+          "C_adj": 10007541.276126998,
+          "saving_pct": 0.7906878211744471,
+          "unmet_kWh": 1.4741514347828997,
+          "soc_oob_pct_steps": 72.02876984126985,
+          "peak_grid_kW": 199.834780631008,
+          "tes_violations": 443.25
+        },
+        {
+          "seed": 11,
+          "C_adj": 9668799.109605411,
+          "saving_pct": 4.148793115902518,
+          "unmet_kWh": 5.4813296758636295e-15,
+          "soc_oob_pct_steps": 9.429563492063492,
+          "peak_grid_kW": 213.99584960738096,
+          "tes_violations": 63.857142857142854
+        },
+        {
+          "seed": 12,
+          "C_adj": 10001935.479157463,
+          "saving_pct": 0.8462606383346807,
+          "unmet_kWh": 1.42881714285715,
+          "soc_oob_pct_steps": 74.41964285714286,
+          "peak_grid_kW": 177.98037577824144,
+          "tes_violations": 507.9642857142857
+        },
+        {
+          "seed": 13,
+          "C_adj": 9509806.359245429,
+          "saving_pct": 5.72496062492508,
+          "unmet_kWh": 3.2904895739366546e-15,
+          "soc_oob_pct_steps": 13.144841269841269,
+          "peak_grid_kW": 217.48599708146418,
+          "tes_violations": 84.71428571428571
+        },
+        {
+          "seed": 14,
+          "C_adj": 9625012.103152933,
+          "saving_pct": 4.582873643042885,
+          "unmet_kWh": 4.686198519179708e-15,
+          "soc_oob_pct_steps": 18.839285714285715,
+          "peak_grid_kW": 213.98477455646324,
+          "tes_violations": 118.64285714285714
+        },
+        {
+          "seed": 15,
+          "C_adj": 9719306.339161055,
+          "saving_pct": 3.6480919580440196,
+          "unmet_kWh": 5.498247360048394e-15,
+          "soc_oob_pct_steps": 9.350198412698413,
+          "peak_grid_kW": 237.84740146445515,
+          "tes_violations": 62.42857142857143
+        },
+        {
+          "seed": 16,
+          "C_adj": 9687809.66384617,
+          "saving_pct": 3.960332837965607,
+          "unmet_kWh": 3.8233966257567294e-15,
+          "soc_oob_pct_steps": 21.418650793650794,
+          "peak_grid_kW": 220.4578149001326,
+          "tes_violations": 115.17857142857143
+        },
+        {
+          "seed": 17,
+          "C_adj": 9725941.753790546,
+          "saving_pct": 3.5823120723308834,
+          "unmet_kWh": 4.2970917829301294e-15,
+          "soc_oob_pct_steps": 24.523809523809526,
+          "peak_grid_kW": 235.78143645259598,
+          "tes_violations": 125.78571428571429
+        },
+        {
+          "seed": 18,
+          "C_adj": 10058323.256150786,
+          "saving_pct": 0.2872629368567418,
+          "unmet_kWh": 4.736951571734001e-15,
+          "soc_oob_pct_steps": 62.3859126984127,
+          "peak_grid_kW": 229.30346003967946,
+          "tes_violations": 357.89285714285717
+        },
+        {
+          "seed": 19,
+          "C_adj": 9707354.485190187,
+          "saving_pct": 3.766576127031681,
+          "unmet_kWh": 4.711575045456855e-15,
+          "soc_oob_pct_steps": 15.694444444444445,
+          "peak_grid_kW": 222.55725921033266,
+          "tes_violations": 97.5
+        }
+      ],
+      "record_git": [
+        "363254a",
+        "None",
+        "d01afec"
+      ],
+      "source": "results/exp2_ablation/records/00_rl_thuan_seed*.json (Exp2 o rl_thuan, 200k buoc)"
+    },
+    "RL+LSTM": {
+      "kind": "learned",
+      "n": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "C_adj": {
+        "mean": 10054581.961228656,
+        "std": 121710.10405990033,
+        "n": 10,
+        "median": 10070194.668617766,
+        "min": 9849015.912032116,
+        "max": 10219765.306946682,
+        "ci95_low": 9967515.797760846,
+        "ci95_high": 10141648.124696465
+      },
+      "saving_pct": {
+        "mean": 0.32435209648560986,
+        "std": 1.2065676649069026,
+        "n": 10,
+        "median": 0.16957622111469442,
+        "min": -1.3131856023271402,
+        "max": 2.3622219173932963,
+        "ci95_low": -0.538774415147768,
+        "ci95_high": 1.1874786081189879
+      },
+      "unmet_kWh": {
+        "mean": 0.4899101428571436,
+        "std": 0.8794752901303518,
+        "n": 10,
+        "median": 2.030122102171715e-16,
+        "min": 1.691768418476429e-17,
+        "max": 2.5855785714285764,
+        "ci95_low": -0.1392285795837025,
+        "ci95_high": 1.1190488652979897
+      },
+      "soc_oob_pct_steps": {
+        "mean": 3.3928571428571432,
+        "std": 8.54409910990534,
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 27.04861111111111,
+        "ci95_low": -2.7192231608624695,
+        "ci95_high": 9.504937446576756
+      },
+      "peak_grid_kW": {
+        "mean": 223.87285881795296,
+        "std": 10.553823954291088,
+        "n": 10,
+        "median": 226.95402776003888,
+        "min": 197.69673901884113,
+        "max": 233.63045443175835,
+        "ci95_low": 216.32310796766566,
+        "ci95_high": 231.42260966824026
+      },
+      "tes_violations": {
+        "mean": 0.0,
+        "std": 0.0,
+        "n": 10,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "service_reliability": 0.7,
+      "unmet_kWh_max_seed": 2.5855785714285764,
+      "per_seed": [
+        {
+          "seed": 0,
+          "C_adj": 10058050.230673527,
+          "saving_pct": 0.28996956269607016,
+          "unmet_kWh": 3.383536836952858e-17,
+          "soc_oob_pct_steps": 0.42162698412698413,
+          "peak_grid_kW": 220.023325392071,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 1,
+          "C_adj": 10123210.513889212,
+          "saving_pct": -0.3559939862754091,
+          "unmet_kWh": 3.0451831532575723e-16,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 233.63045443175835,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 2,
+          "C_adj": 10219765.306946682,
+          "saving_pct": -1.3131856023271402,
+          "unmet_kWh": 6.174954727438967e-16,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 231.04911252903358,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 3,
+          "C_adj": 9937667.731688483,
+          "saving_pct": 1.4833760741600441,
+          "unmet_kWh": 1.691768418476429e-17,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 224.71444488141486,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 4,
+          "C_adj": 9931334.704440638,
+          "saving_pct": 1.546158256109889,
+          "unmet_kWh": 1.0150610510858575e-16,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 223.03388624650458,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 5,
+          "C_adj": 9849015.912032116,
+          "saving_pct": 2.3622219173932963,
+          "unmet_kWh": 8.458842092382145e-17,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 231.1806324309837,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 6,
+          "C_adj": 10082339.106562007,
+          "saving_pct": 0.049182879533318694,
+          "unmet_kWh": 1.691768418476429e-17,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 229.1936106386629,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 7,
+          "C_adj": 10207639.745506084,
+          "saving_pct": -1.1929793921190923,
+          "unmet_kWh": 1.156761428571428,
+          "soc_oob_pct_steps": 0.10912698412698413,
+          "peak_grid_kW": 230.12395339961057,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 8,
+          "C_adj": 10015400.27551712,
+          "saving_pct": 0.7127779827441316,
+          "unmet_kWh": 1.1567614285714303,
+          "soc_oob_pct_steps": 6.34920634920635,
+          "peak_grid_kW": 218.08242921064885,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 9,
+          "C_adj": 10121396.085030679,
+          "saving_pct": -0.33800672705900897,
+          "unmet_kWh": 2.5855785714285764,
+          "soc_oob_pct_steps": 27.04861111111111,
+          "peak_grid_kW": 197.69673901884113,
+          "tes_violations": 0.0
+        }
+      ],
+      "record_git": [
+        "10c33ed",
+        "b0bbe78"
+      ],
+      "source": "results/exp3_data_efficiency/records/surrogate_b200000_s*.json (Exp3 nhanh surrogate, ngan sach tuong tac 200k = 14 400 mau twin + 185 600 buoc RL tren surrogate) + danh gia lai (peak_grid)"
+    },
+    "PCRL": {
+      "kind": "learned",
+      "n": 20,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "C_adj": {
+        "mean": 10035021.620358411,
+        "std": 121688.98311197043,
+        "n": 20,
+        "median": 10046687.327154502,
+        "min": 9709489.543058245,
+        "max": 10216394.293672979,
+        "ci95_low": 9978069.42315942,
+        "ci95_high": 10091973.817557402
+      },
+      "saving_pct": {
+        "mean": 0.5182626595476305,
+        "std": 1.2063582833356583,
+        "n": 20,
+        "median": 0.40261519775991106,
+        "min": -1.2797672132341513,
+        "max": 3.745410326491113,
+        "ci95_low": -0.04633039635744851,
+        "ci95_high": 1.0828557154527094
+      },
+      "unmet_kWh": {
+        "mean": 0.5802900284326766,
+        "std": 0.9200331869957422,
+        "n": 20,
+        "median": 4.65236315081018e-16,
+        "min": 0.0,
+        "max": 2.5855785714285764,
+        "ci95_low": 0.14970124253424683,
+        "ci95_high": 1.0108788143311065
+      },
+      "soc_oob_pct_steps": {
+        "mean": 4.351190476190476,
+        "std": 12.098016378764386,
+        "n": 20,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 51.45337301587302,
+        "ci95_low": -1.31085547817528,
+        "ci95_high": 10.013236430556233
+      },
+      "peak_grid_kW": {
+        "mean": 219.764562714831,
+        "std": 17.69733287506976,
+        "n": 20,
+        "median": 222.7087504395111,
+        "min": 169.21766272750227,
+        "max": 241.0349772141238,
+        "ci95_low": 211.48195597408966,
+        "ci95_high": 228.04716945557232
+      },
+      "tes_violations": {
+        "mean": 0.0,
+        "std": 0.0,
+        "n": 20,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0
+      },
+      "service_reliability": 0.65,
+      "unmet_kWh_max_seed": 2.5855785714285764,
+      "per_seed": [
+        {
+          "seed": 0,
+          "C_adj": 9948706.404081063,
+          "saving_pct": 1.3739446898451202,
+          "unmet_kWh": 4.3985978880387156e-16,
+          "soc_oob_pct_steps": 0.9871031746031745,
+          "peak_grid_kW": 221.39210313496957,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 1,
+          "C_adj": 10120391.738881862,
+          "saving_pct": -0.32805018649981427,
+          "unmet_kWh": 1.8609452603240717e-16,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 241.0349772141238,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 2,
+          "C_adj": 10151883.28457974,
+          "saving_pct": -0.6402402141929846,
+          "unmet_kWh": 4.314009467114894e-16,
+          "soc_oob_pct_steps": 0.1388888888888889,
+          "peak_grid_kW": 231.62733811193658,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 3,
+          "C_adj": 10088266.73134836,
+          "saving_pct": -0.00958036327349021,
+          "unmet_kWh": 4.906128413581644e-16,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 224.02539774405267,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 4,
+          "C_adj": 10035233.997469535,
+          "saving_pct": 0.5161572685693931,
+          "unmet_kWh": 1.5225915766287861e-16,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 233.86735324791474,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 5,
+          "C_adj": 10047723.882568616,
+          "saving_pct": 0.3923393520919137,
+          "unmet_kWh": 1.353414734781143e-16,
+          "soc_oob_pct_steps": 0.07936507936507936,
+          "peak_grid_kW": 230.28604434452842,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 6,
+          "C_adj": 9930095.947218182,
+          "saving_pct": 1.558438620347773,
+          "unmet_kWh": 8.458842092382144e-18,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 232.30802910632207,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 7,
+          "C_adj": 10216394.293672979,
+          "saving_pct": -1.2797672132341513,
+          "unmet_kWh": 1.156761428571428,
+          "soc_oob_pct_steps": 1.0069444444444444,
+          "peak_grid_kW": 219.20283072224925,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 8,
+          "C_adj": 10036963.702054558,
+          "saving_pct": 0.4990099196434312,
+          "unmet_kWh": 1.9631068009752493,
+          "soc_oob_pct_steps": 14.538690476190476,
+          "peak_grid_kW": 211.07775032352453,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 9,
+          "C_adj": 10087406.759831745,
+          "saving_pct": -0.001055074163740745,
+          "unmet_kWh": 2.5855785714285764,
+          "soc_oob_pct_steps": 51.45337301587302,
+          "peak_grid_kW": 169.21766272750227,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 10,
+          "C_adj": 10045650.771740386,
+          "saving_pct": 0.41289104342790844,
+          "unmet_kWh": 1.6214842816000832,
+          "soc_oob_pct_steps": 0.7539682539682541,
+          "peak_grid_kW": 202.0695120148766,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 11,
+          "C_adj": 9709489.543058245,
+          "saving_pct": 3.745410326491113,
+          "unmet_kWh": 1.827109891954543e-15,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 220.83746552693881,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 12,
+          "C_adj": 9838835.40593755,
+          "saving_pct": 2.463145908552199,
+          "unmet_kWh": 3.383536836952858e-17,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 233.12018158664122,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 13,
+          "C_adj": 10012104.132430261,
+          "saving_pct": 0.7454541495934516,
+          "unmet_kWh": 0.0,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 232.1647718364126,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 14,
+          "C_adj": 10111110.652779242,
+          "saving_pct": -0.23604255514386246,
+          "unmet_kWh": 8.458842092382144e-18,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 235.98702483789907,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 15,
+          "C_adj": 10104309.31923209,
+          "saving_pct": -0.16861783967240002,
+          "unmet_kWh": 0.0,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 229.92992886987264,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 16,
+          "C_adj": 10037577.668377222,
+          "saving_pct": 0.4929233920047415,
+          "unmet_kWh": 0.5365294860781847,
+          "soc_oob_pct_steps": 0.818452380952381,
+          "peak_grid_kW": 211.7929544283916,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 17,
+          "C_adj": 9885629.403334519,
+          "saving_pct": 1.999255711374054,
+          "unmet_kWh": 1.5733446291830791e-15,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 210.1829484896445,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 18,
+          "C_adj": 10162438.452067059,
+          "saving_pct": -0.7448783942869421,
+          "unmet_kWh": 1.156761428571428,
+          "soc_oob_pct_steps": 0.0,
+          "peak_grid_kW": 218.08225542710622,
+          "tes_violations": 0.0
+        },
+        {
+          "seed": 19,
+          "C_adj": 10130220.316505015,
+          "saving_pct": -0.42548535052109937,
+          "unmet_kWh": 2.5855785714285764,
+          "soc_oob_pct_steps": 17.24702380952381,
+          "peak_grid_kW": 187.08472460171257,
+          "tes_violations": 0.0
+        }
+      ],
+      "record_git": [
+        "363254a",
+        "None",
+        "d01afec"
+      ],
+      "source": "results/exp2_ablation/records/11_pcrl_full_seed*.json (Exp2 o pcrl_full, 200k buoc)"
+    }
+  }
+}

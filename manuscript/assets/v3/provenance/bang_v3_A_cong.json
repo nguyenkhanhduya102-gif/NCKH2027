@@ -1,0 +1,70 @@
+{
+ "tep": "bang_v3_A_cong",
+ "script": "manuscript/assets/scripts/v3/generate_v3_tab_cong.py",
+ "sinh_luc": "2026-10-16T20:21:38",
+ "repo_head": "04be9a5",
+ "lenh": "python manuscript/assets/scripts/v3/generate_v3_tab_cong.py",
+ "nguon": {
+  "results/v3/gate5_a6.json": {
+   "sha256": "37976c675211e34eefddbb4f9dccf821ca95139e598de628c674a13e8c65c162",
+   "commit_cuoi": "53a97ef",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_sensor/selection_O1.json": {
+   "sha256": "89e6b29a99f8f605fbfe37488d1ef53b2e05e23d03f50048b821556b783c9537",
+   "commit_cuoi": "798f08d",
+   "trang_thai": "sach"
+  },
+  "results/v3/offline/b1_threshold.json": {
+   "sha256": "002a5170f740f46160afa316480d9f6e7e307b8c6fdecd703e00229da3a5e7c8",
+   "commit_cuoi": "38eec21",
+   "trang_thai": "sach"
+  },
+  "results/v3/offline/estimator_tests.json": {
+   "sha256": "40b6393fe24e3ca72ac913268b0da85629fa8bdf2ee32c49165c3b58a55f0983",
+   "commit_cuoi": "89e2fef",
+   "trang_thai": "sach"
+  },
+  "results/v3/offline/innovation_gate.json": {
+   "sha256": "740664db75b89f23454705c7ad2d7a9bd854150b0a6359a8d3d2561a4aacfe20",
+   "commit_cuoi": "38eec21",
+   "trang_thai": "sach"
+  },
+  "results/v3/offline/leak_tests.json": {
+   "sha256": "7ac43a8ac46669a625fff8bfdfe1c3fa9f6c917e8b036b4e075a683268640316",
+   "commit_cuoi": "863ffba",
+   "trang_thai": "M"
+  },
+  "results/v3/offline/offline_gate.json": {
+   "sha256": "13f930639d5c9d652edbf2ff50f5666dc1904e9792d536ed03f146d24f51f41c",
+   "commit_cuoi": "10cc921",
+   "trang_thai": "sach"
+  },
+  "results/v3/selection.json": {
+   "sha256": "2e9c0043853ad47f981b2fbc9efd6399cc5230155b782c555a587abeada5a5ce",
+   "commit_cuoi": "53a97ef",
+   "trang_thai": "sach"
+  }
+ },
+ "bang": [
+  "bang_v3_A_cong1.tex",
+  "bang_v3_A_cong3.tex",
+  "bang_v3_A_cong25.tex"
+ ],
+ "hash_selection_khop_tep_hien_hanh": {
+  "offline_gate_hash": true,
+  "innovation_gate_hash": true,
+  "selection_O1_hash": true,
+  "estimator_tests_hash": true
+ },
+ "ghi_chu": "leak_tests.json đang khác bản commit (cổng 5 chạy lại cổng 2 và ghi đè git_hash; TONG_HOP_V3 4.2)",
+ "kiem": [
+  "cờ đạt tổng khớp cờ thành phần",
+  "giam_RMSE_mat_pha = 1 - RMSE_mat_pha TB hai trần / O0",
+  "quy tắc H3b I1∧(I2∨I3)∧I4 khớp H3b_pass"
+ ],
+ "doi_chieu_tai_lieu": [
+  "cổng 1 excitation_classA: JSON (0.055, 3.94, 71.2, 0.41, 0.126, 0.029, 0.232, 5.3, 341, 3.4, 6.6, 12.0, 0.948) / TONG_HOP (0.055, 3.94, 71.2, 0.41, 0.126, 0.029, 0.233, 5.3, 341, 3.4, 6.6, 12.0, 0.948)",
+  "cổng 1 excitation_classB: JSON (0.068, 4.81, 71.2, 0.57, 0.205, 0.048, 0.232, 7.7, 341, 6.5, 16.0, None, 0.957) / TONG_HOP (0.068, None, None, 0.57, 0.205, 0.048, 0.233, 7.7, 341, 6.5, 16.0, None, 0.957)"
+ ]
+}

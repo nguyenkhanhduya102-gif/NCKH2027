@@ -1,0 +1,111 @@
+{
+  "nguong": {
+    "front_pct": 5.0,
+    "rmse_T_C": 1.0,
+    "imbalance_pct": 1.0,
+    "dt_indep_pct": 1.0
+  },
+  "cross_runs": {
+    "dt05": {
+      "200.0": 0.029248901898904514,
+      "1800.0": 0.06630901547172324
+    },
+    "grid200": {
+      "200.0": 0.9167127494088099,
+      "1800.0": 0.0021479930564728524
+    },
+    "mush5": {
+      "200.0": 0.0,
+      "1800.0": 0.0
+    },
+    "rho917": {
+      "200.0": 4.770297326645701,
+      "1800.0": 4.457541644763858
+    }
+  },
+  "ca": {
+    "main": {
+      "run": "main",
+      "rho": 1000.0,
+      "n_snapshot": 12,
+      "t_cuoi_s": 1800.0,
+      "front_pct_max": 0.5981469888516464,
+      "rmse_T_C_max": 0.1136597735422593,
+      "imbalance_pct_max": 0.2393896282033838,
+      "max_dT_C": 0.5680093499970194,
+      "rmse_f_max": 0.03609691243001205,
+      "imbalance_co_so_lieu": true,
+      "dat_front": true,
+      "dat_rmse_T": true,
+      "dat_imbalance": true,
+      "dat_tat_ca": true
+    },
+    "grid200": {
+      "run": "grid200",
+      "rho": 1000.0,
+      "n_snapshot": 12,
+      "t_cuoi_s": 1800.0,
+      "front_pct_max": 3.8388573259246064,
+      "rmse_T_C_max": 0.09326062178587445,
+      "imbalance_pct_max": NaN,
+      "max_dT_C": 0.4708192443318171,
+      "rmse_f_max": 0.02615282529303667,
+      "imbalance_co_so_lieu": false,
+      "dat_front": true,
+      "dat_rmse_T": true,
+      "dat_imbalance": true,
+      "dat_tat_ca": true
+    },
+    "dt05": {
+      "run": "dt05",
+      "rho": 1000.0,
+      "n_snapshot": 10,
+      "t_cuoi_s": 1800.0,
+      "front_pct_max": 0.5532108765545694,
+      "rmse_T_C_max": 0.07237328082968662,
+      "imbalance_pct_max": 0.24233953609494518,
+      "max_dT_C": 0.2859404607336842,
+      "rmse_f_max": 0.03230499421327589,
+      "imbalance_co_so_lieu": true,
+      "dat_front": true,
+      "dat_rmse_T": true,
+      "dat_imbalance": true,
+      "dat_tat_ca": true
+    },
+    "mush5": {
+      "run": "mush5",
+      "rho": 1000.0,
+      "n_snapshot": 12,
+      "t_cuoi_s": 1800.0,
+      "front_pct_max": 0.5981469888516464,
+      "rmse_T_C_max": 0.1136597735422593,
+      "imbalance_pct_max": 0.2393896282033838,
+      "max_dT_C": 0.5680093499970194,
+      "rmse_f_max": 0.03609691243001205,
+      "imbalance_co_so_lieu": true,
+      "dat_front": true,
+      "dat_rmse_T": true,
+      "dat_imbalance": true,
+      "dat_tat_ca": true
+    },
+    "rho917": {
+      "run": "rho917",
+      "rho": 917.0,
+      "n_snapshot": 12,
+      "t_cuoi_s": 1800.0,
+      "front_pct_max": 5.593802830373196,
+      "rmse_T_C_max": 0.09938174668794197,
+      "imbalance_pct_max": 0.24777382558612504,
+      "max_dT_C": 0.5199610388859073,
+      "rmse_f_max": 0.03842149921423212,
+      "imbalance_co_so_lieu": true,
+      "dat_front": false,
+      "dat_rmse_T": true,
+      "dat_imbalance": true,
+      "dat_tat_ca": false
+    }
+  },
+  "loai_tru": {
+    "noisy": "không tồn tại `data/ansys/noisy/`; mặt phân giới trùng với twin tới 7 chữ số thập phân nên đây là số liệu tự sinh từ twin, không phải nghiệm Fluent độc lập"
+  }
+}

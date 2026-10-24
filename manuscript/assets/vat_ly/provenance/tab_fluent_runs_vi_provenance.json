@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "run": "main",
+      "change": "cấu hình chính",
+      "dt": 0.25,
+      "mesh": "100 × 8",
+      "amush": 1000000.0,
+      "rho": 1000,
+      "n_marks": 12,
+      "front_max_pct": 0.5981469888516464,
+      "rmse_max_C": 0.1136597735422593,
+      "imbalance_max_pct": 0.2393896282033838,
+      "vs_main_200": null,
+      "vs_main_1800": null
+    },
+    {
+      "run": "dt05",
+      "change": "bước thời gian ×2",
+      "dt": 0.5,
+      "mesh": "100 × 8",
+      "amush": 1000000.0,
+      "rho": 1000,
+      "n_marks": 10,
+      "front_max_pct": 0.5532108765545694,
+      "rmse_max_C": 0.07237328082968662,
+      "imbalance_max_pct": 0.24233953609494518,
+      "vs_main_200": 0.029248901898904514,
+      "vs_main_1800": 0.06630901547172324
+    },
+    {
+      "run": "grid200",
+      "change": "lưới ×2 theo $x$",
+      "dt": 0.25,
+      "mesh": "200 × 8",
+      "amush": 1000000.0,
+      "rho": 1000,
+      "n_marks": 12,
+      "front_max_pct": 3.8388573259246064,
+      "rmse_max_C": 0.09326062178587445,
+      "imbalance_max_pct": NaN,
+      "vs_main_200": 0.9167127494088099,
+      "vs_main_1800": 0.0021479930564728524
+    },
+    {
+      "run": "mush5",
+      "change": "$A_{\\mathrm{mush}}$ ÷10",
+      "dt": 0.25,
+      "mesh": "100 × 8",
+      "amush": 100000.0,
+      "rho": 1000,
+      "n_marks": 12,
+      "front_max_pct": 0.5981469888516464,
+      "rmse_max_C": 0.1136597735422593,
+      "imbalance_max_pct": 0.2393896282033838,
+      "vs_main_200": 0.0,
+      "vs_main_1800": 0.0
+    },
+    {
+      "run": "rho917",
+      "change": "mật độ đá 917",
+      "dt": 0.25,
+      "mesh": "100 × 8",
+      "amush": 1000000.0,
+      "rho": 917,
+      "n_marks": 12,
+      "front_max_pct": 5.593802830373196,
+      "rmse_max_C": 0.09938174668794197,
+      "imbalance_max_pct": 0.24777382558612504,
+      "vs_main_200": 4.770297326645701,
+      "vs_main_1800": 4.457541644763858
+    }
+  ],
+  "thresholds": {
+    "front_pct": 5.0,
+    "rmse_T_C": 1.0,
+    "imbalance_pct": 1.0,
+    "dt_indep_pct": 1.0
+  },
+  "source_sha256": {
+    "main": "e9e143769568974c352c949ef7013ef5864f957e028f64f1a88edd40b633be69",
+    "dt05": "f3d09ab0f65acf0e4f66a325b8dfc656780708dcfe15240b5b0d03986eaa8a78",
+    "grid200": "03a1b1da0b90de8195cd90ff1334736f7ddf8dddb753317cf2ca739541559055",
+    "mush5": "28c9e72044f29fbada3076700659e399a01bac1f9019d40636035bf6f95b7e29",
+    "rho917": "54f2c1876b5bd10cba39ea61fa773e7fd8f576350edb45a3aaaf5d9ea870f33f"
+  },
+  "excluded": {
+    "noisy": "bộ dữ liệu giả thử pipeline (_pseudo)"
+  }
+}

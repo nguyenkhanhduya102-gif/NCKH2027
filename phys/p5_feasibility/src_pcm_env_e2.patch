@@ -1,0 +1,51 @@
+diff --git a/src/environment/pcm_env.py b/src/environment/pcm_env.py
+--- a/src/environment/pcm_env.py
++++ b/src/environment/pcm_env.py
+@@ -267,6 +267,14 @@
+                          'alpha_t': {d: float(at.get(d, aci['alpha'])) for d in ('dis', 'chg')}}
+             if min(v.size for v in self._aci['e'].values()) == 0:
+                 raise ValueError('guard_aci can tap diem khong rong o ca hai chieu')
++        # guard_est (P5 muc 10.4, E2 bao kem): None = T_hx uoc luong cua UKF (E1); 'E2' = noi suy TUYEN TINH so doc cam bien gan nhat len 30 nut
++        # (ngoai suy hang ngoai cam bien cuoi, nhu P3 E2), trung binh vung HX. Chi doi T_hx_hat cua lan can 'sop'; SoC, quan sat, UKF giu nguyen.
++        self.guard_est = config.get('guard_est', None)
++        if self.guard_est not in (None, 'E2'):
++            raise ValueError(f"guard_est khong biet: {self.guard_est}")
++        if self.guard_est and self.guard_mode != 'sop':
++            raise ValueError("guard_est='E2' can guard_mode 'sop'")
++        self._t_hx_guard = float('nan')
+         # step_log: CHI GHI CHEP -> self.last_step_log sau moi buoc (lenh vao _dispatch, tran lan can, tran plant, cong suat thuc cap, vi pham do duoc, q).
+         self.step_log = bool(config.get('step_log', False))
+         self.last_step_log = None
+@@ -396,7 +404,9 @@
+         p_dis, p_chg = f['P_phys_dis'], f['P_phys_chg']
+         if self.guard_mode == 'sop':
+             nom = self._est.nom
+-            dT = {'dis': max(0.0, nom['T_return'] - f['T_hx']), 'chg': max(0.0, f['T_hx'] - nom['T_chiller'])}
++            t_hx = self._t_hx_e2() if self.guard_est == 'E2' else f['T_hx']
++            self._t_hx_guard = t_hx
++            dT = {'dis': max(0.0, nom['T_return'] - t_hx), 'chg': max(0.0, t_hx - nom['T_chiller'])}
+             out = {}
+             for d, p_ua in (('dis', p_dis), ('chg', p_chg)):
+                 q = self._guard_q_now(d)
+@@ -410,6 +420,11 @@
+         self._est_pbar = (p_dis, p_chg)
+         return p_dis, p_chg
+ 
++    def _t_hx_e2(self):
++        """E2: T_hx tu so doc cam bien gan nhat (self._y_last), noi suy tuyen tinh len cac nut 0..pcm_nodes-1, trung binh n_hx nut sat tam."""
++        prof = np.interp(np.arange(self.pcm_nodes), np.asarray(self._sens_nodes, dtype=float), np.asarray(self._y_last, dtype=float))
++        return float(np.mean(prof[:self.n_hx]))
++
+     def _guard_q_now(self, d):
+         if self._aci is None:
+             return self.guard_q[d]
+@@ -452,7 +467,8 @@
+             self.last_step_log = {'a_final': float(a), 'Pbar_dis': float(pb[0]), 'Pbar_chg': float(pb[1]),
+                                   'S_dis': self.P_plant_max('discharge'), 'S_chg': self.P_plant_max('charge'),
+                                   'P_del_dis': float(dl['dis']), 'P_del_chg': float(dl['chg']), 'load': float(cooling_load),
+-                                  'v_dis': v['dis'], 'v_chg': v['chg'], 'q_dis': self._q_used['dis'], 'q_chg': self._q_used['chg']}
++                                  'v_dis': v['dis'], 'v_chg': v['chg'], 'q_dis': self._q_used['dis'], 'q_chg': self._q_used['chg'],
++                                  'T_hx_hat_guard': float(self._t_hx_guard)}
+ 
+     def _count_pphys_tol(self, a, cooling_load, bypass_deadband=False):
+         """p_phys_excess_*_tol (GIAO_THUC_EXP4_V3 muc 3): lenh DA THUC THI vuot tran truyen nhiet THAT qua dung sai theo chieu

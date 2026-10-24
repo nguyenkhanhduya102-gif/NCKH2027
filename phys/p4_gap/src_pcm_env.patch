@@ -1,0 +1,60 @@
+diff --git a/src/environment/pcm_env.py b/src/environment/pcm_env.py
+index beb1431..e796b41 100644
+--- a/src/environment/pcm_env.py
++++ b/src/environment/pcm_env.py
+@@ -211,6 +211,18 @@ class PCMStorageEnv(gym.Env):
+             raise ValueError(f"obs_sensor khong biet: {self.obs_sensor}")
+         if self.obs_sensor and self.obs_oracle:
+             raise ValueError('obs_sensor va obs_oracle khong dung chung')
++        # P4 (THAM DO, hau nghiem; docs/phys/P4_phan_ra_khoang_chenh.md, NHAT_KY 184-185). MAC DINH TAT -> y het v3.
++        # guard_source: None = nhu cu (bien UOC LUONG khi obs_sensor, bien THAT khi khong); 'true' = lan can dung bien THAT
++        # ca khi obs_sensor (quan sat qua cam bien, phep chieu theo trang thai twin). v_raw van luon so voi mien THAT. Chi B0.
++        self.guard_source = config.get('guard_source', None)
++        if self.guard_source not in (None, 'true'):
++            raise ValueError(f"guard_source khong biet: {self.guard_source}")
++        # diag_unmet: CHI GHI CHEP. O moi buoc thieu lanh, noi mot dong JSON vao `diag_unmet_path`: SoC that / uoc luong, bien
++        # xa lan can da dung va bien xa that (tinh o DAU buoc), lenh sau phep chieu, lenh sau supervisor, P_gap, unmet.
++        self.diag_unmet = bool(config.get('diag_unmet', False))
++        self.diag_unmet_path = config.get('diag_unmet_path', None)
++        if self.diag_unmet and not self.diag_unmet_path:
++            raise ValueError('diag_unmet can diag_unmet_path')
+         self.obs_dim = OBS_DIM + OBS_ORACLE_EXTRA[self.obs_oracle] + OBS_SENSOR_EXTRA[self.obs_sensor]
+         self.frame_stack = config.get('frame_stack', 1)
+         self.observation_space = spaces.Box(
+@@ -329,7 +341,9 @@ class PCMStorageEnv(gym.Env):
+         return dis_max, chg_max, f['T_avg'] <= self.T_min_safe
+ 
+     def _guard_limits(self):
+-        return self._projection_limits_est() if self.obs_sensor else self._projection_limits()
++        if self.obs_sensor and self.guard_source != 'true':
++            return self._projection_limits_est()
++        return self._projection_limits()
+ 
+     def _count_pphys_tol(self, a, cooling_load, bypass_deadband=False):
+         """p_phys_excess_*_tol (GIAO_THUC_EXP4_V3 muc 3): lenh DA THUC THI vuot tran truyen nhiet THAT qua dung sai theo chieu
+@@ -845,6 +859,11 @@ class PCMStorageEnv(gym.Env):
+         # lai hanh dong supervisor (cung trang thai) va ghi [a_lo, a_hi] vao info cho PCRL v2.
+         proj_limits = self._guard_limits() if self.safety_projection else None
+         self.last_proj_bounds = self.projection_bounds(proj_limits)
++        if self.diag_unmet:
++            self._diag_pre = {'soc_true': SoC_now,
++                              'soc_hat': float(self._est.features()['SoC']) if self.obs_sensor else None,
++                              'dis_max_lan_can': None if proj_limits is None else float(proj_limits[0]),
++                              'dis_max_that': float(self._projection_limits()[0])}
+         if self.safety_projection:
+             action_val = self._project_action(action_val, SoC_now, proj_limits)
+         a_soc = action_val
+@@ -1000,6 +1019,13 @@ class PCMStorageEnv(gym.Env):
+         self.Q_discharge_J += disp['P_discharge'] * 1000.0 * self.dt
+         self.unmet_energy_kWh += disp['unmet'] * self.dt / 3600.0
+         self.last_unmet = disp['unmet']
++        if self.diag_unmet and disp['unmet'] > 1e-9:
++            import json as _json
++            with open(self.diag_unmet_path, 'a', encoding='utf-8') as _fp:
++                _fp.write(_json.dumps({'day': int(self.day_idx), 'step': int(self.step_count), **self._diag_pre,
++                                       'a_sau_chieu': float(a_soc), 'a_sau_supervisor': float(action_val),
++                                       'P_gap_kW': float(p_gap), 'unmet_kW': float(disp['unmet']),
++                                       'obs_sensor': self.obs_sensor, 'guard_source': self.guard_source}) + '\n')
+         if disp['unmet'] > 1e-9:
+             self.unmet_peak_kW = max(self.unmet_peak_kW, float(disp['unmet']))
+             self.unmet_steps += 1

@@ -1,0 +1,5210 @@
+{
+ "mo_ta": "P5 kiem NGOAI bang R1 (muc 2, 11): tren anh chup 30 phut cua tap kiem P5, lenh co thuc hien duoc voi tran THAT R1 khong?",
+ "h_f": 1000.0,
+ "tom_tat": {
+  "S1": {
+   "rulebased": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 111
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 17
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.04504504504504504,
+      "n_anh_chup": 111
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 17
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.04504504504504504,
+      "n_anh_chup": 111
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 55
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.018018018018018018,
+      "khong_kha_thi_p1dir_TB": 0.0990990990990991,
+      "n_anh_chup": 111
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 55
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 110
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 56
+     }
+    }
+   },
+   "spreading": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 111
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.02702702702702703,
+      "n_anh_chup": 111
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.036036036036036036,
+      "n_anh_chup": 111
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.018018018018018018,
+      "khong_kha_thi_p1dir_TB": 0.08108108108108109,
+      "n_anh_chup": 111
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 110
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    }
+   },
+   "mpc": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 195
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 7
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.026455026455026454,
+      "n_anh_chup": 189
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 7
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.02631578947368421,
+      "n_anh_chup": 190
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.05263157894736842,
+      "n_anh_chup": 19
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.010471204188481676,
+      "khong_kha_thi_p1dir_TB": 0.07329842931937172,
+      "n_anh_chup": 191
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.10526315789473684,
+      "n_anh_chup": 19
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 211
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 17
+     }
+    }
+   },
+   "rl": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 52
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 1
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.01,
+      "n_anh_chup": 45
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 1
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 109
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.01,
+      "khong_kha_thi_p1dir_TB": 0.03,
+      "n_anh_chup": 45
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 1
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.33303571428571427,
+      "khong_kha_thi_p1dir_TB": 0.39255952380952375,
+      "n_anh_chup": 44
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 2
+     }
+    }
+   }
+  },
+  "S2a": {
+   "rulebased": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.004310344827586207,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 220
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.3017241379310345,
+      "khong_kha_thi_p1dir_TB": 0.021551724137931036,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.03686635944700461,
+      "khong_kha_thi_p1dir_TB": 0.009216589861751152,
+      "n_anh_chup": 217
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.3232758620689655,
+      "khong_kha_thi_p1dir_TB": 0.021551724137931036,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.03686635944700461,
+      "khong_kha_thi_p1dir_TB": 0.009216589861751152,
+      "n_anh_chup": 217
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.46551724137931033,
+      "khong_kha_thi_p1dir_TB": 0.04741379310344827,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0967741935483871,
+      "khong_kha_thi_p1dir_TB": 0.059907834101382486,
+      "n_anh_chup": 217
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.5689655172413793,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.14285714285714285,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 196
+     }
+    }
+   },
+   "spreading": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 196
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.2801724137931034,
+      "khong_kha_thi_p1dir_TB": 0.021551724137931036,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.00510204081632653,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 196
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.28448275862068967,
+      "khong_kha_thi_p1dir_TB": 0.02586206896551724,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.00510204081632653,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 196
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.4482758620689655,
+      "khong_kha_thi_p1dir_TB": 0.05172413793103448,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.05102040816326531,
+      "khong_kha_thi_p1dir_TB": 0.025510204081632654,
+      "n_anh_chup": 196
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.5689655172413793,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 196
+     }
+    }
+   },
+   "mpc": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 353
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 288
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.2396694214876033,
+      "khong_kha_thi_p1dir_TB": 0.01928374655647383,
+      "n_anh_chup": 363
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0639269406392694,
+      "khong_kha_thi_p1dir_TB": 0.0136986301369863,
+      "n_anh_chup": 219
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.3011049723756906,
+      "khong_kha_thi_p1dir_TB": 0.03038674033149171,
+      "n_anh_chup": 362
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0639269406392694,
+      "khong_kha_thi_p1dir_TB": 0.0136986301369863,
+      "n_anh_chup": 219
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.3626373626373626,
+      "khong_kha_thi_p1dir_TB": 0.057692307692307696,
+      "n_anh_chup": 364
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.1324200913242009,
+      "khong_kha_thi_p1dir_TB": 0.0547945205479452,
+      "n_anh_chup": 219
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.41597796143250687,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 363
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.13106796116504854,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 206
+     }
+    }
+   },
+   "rl": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.00021459227467811158,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 4580
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 196
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.009521336749059521,
+      "khong_kha_thi_p1dir_TB": 0.001845146053066845,
+      "n_anh_chup": 4559
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.010256410256410256,
+      "khong_kha_thi_p1dir_TB": 0.005128205128205128,
+      "n_anh_chup": 516
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.026667474908994616,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 4844
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 52
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0068268061623976166,
+      "khong_kha_thi_p1dir_TB": 0.00041610436347278457,
+      "n_anh_chup": 4558
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.020512820512820513,
+      "khong_kha_thi_p1dir_TB": 0.010256410256410256,
+      "n_anh_chup": 516
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.01102611945927517,
+      "khong_kha_thi_p1dir_TB": 0.00661098733616342,
+      "n_anh_chup": 4555
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.05128205128205128,
+      "khong_kha_thi_p1dir_TB": 0.041025641025641026,
+      "n_anh_chup": 516
+     }
+    }
+   }
+  },
+  "S2b": {
+   "rulebased": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.01293103448275862,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 336
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.5474137931034483,
+      "khong_kha_thi_p1dir_TB": 0.021551724137931036,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.3958333333333333,
+      "khong_kha_thi_p1dir_TB": 0.017857142857142856,
+      "n_anh_chup": 336
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.5603448275862069,
+      "khong_kha_thi_p1dir_TB": 0.01293103448275862,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.38095238095238093,
+      "khong_kha_thi_p1dir_TB": 0.011904761904761904,
+      "n_anh_chup": 336
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.6077586206896551,
+      "khong_kha_thi_p1dir_TB": 0.03017241379310345,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.41369047619047616,
+      "khong_kha_thi_p1dir_TB": 0.041666666666666664,
+      "n_anh_chup": 336
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.6594827586206896,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.4166666666666667,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 336
+     }
+    }
+   },
+   "spreading": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.01293103448275862,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 336
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.5689655172413793,
+      "khong_kha_thi_p1dir_TB": 0.004310344827586207,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.31547619047619047,
+      "khong_kha_thi_p1dir_TB": 0.008928571428571428,
+      "n_anh_chup": 336
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.5905172413793104,
+      "khong_kha_thi_p1dir_TB": 0.004310344827586207,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.31547619047619047,
+      "khong_kha_thi_p1dir_TB": 0.008928571428571428,
+      "n_anh_chup": 336
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.646551724137931,
+      "khong_kha_thi_p1dir_TB": 0.034482758620689655,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.35119047619047616,
+      "khong_kha_thi_p1dir_TB": 0.03869047619047619,
+      "n_anh_chup": 336
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.6594827586206896,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 232
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.4166666666666667,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 336
+     }
+    }
+   },
+   "mpc": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.011594202898550725,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 345
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 597
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.40700808625336926,
+      "khong_kha_thi_p1dir_TB": 0.005390835579514825,
+      "n_anh_chup": 371
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.34759358288770054,
+      "khong_kha_thi_p1dir_TB": 0.016042780748663103,
+      "n_anh_chup": 374
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.42276422764227645,
+      "khong_kha_thi_p1dir_TB": 0.01084010840108401,
+      "n_anh_chup": 369
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.33783783783783783,
+      "khong_kha_thi_p1dir_TB": 0.008108108108108109,
+      "n_anh_chup": 370
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.4274193548387097,
+      "khong_kha_thi_p1dir_TB": 0.043010752688172046,
+      "n_anh_chup": 372
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.36243386243386244,
+      "khong_kha_thi_p1dir_TB": 0.037037037037037035,
+      "n_anh_chup": 378
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.4330708661417323,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 381
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.3458646616541353,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 399
+     }
+    }
+   },
+   "rl": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.007024692501297449,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 4493
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 6526
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.020398581479401538,
+      "khong_kha_thi_p1dir_TB": 0.002878905306392561,
+      "n_anh_chup": 4559
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.004747770203692288,
+      "khong_kha_thi_p1dir_TB": 0.0011058451816745656,
+      "n_anh_chup": 7060
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.04607668831454499,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 4880
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 6710
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.01831593467976652,
+      "khong_kha_thi_p1dir_TB": 0.001478208329249889,
+      "n_anh_chup": 4554
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.004766874888826109,
+      "khong_kha_thi_p1dir_TB": 0.0009146341463414634,
+      "n_anh_chup": 7075
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.021083406827513397,
+      "khong_kha_thi_p1dir_TB": 0.009976304329521091,
+      "n_anh_chup": 4553
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.005797156333784634,
+      "khong_kha_thi_p1dir_TB": 0.0034151860946603106,
+      "n_anh_chup": 7055
+     }
+    }
+   }
+  },
+  "S3": {
+   "rulebased": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 70
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 15
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.014285714285714285,
+      "khong_kha_thi_p1dir_TB": 0.014285714285714285,
+      "n_anh_chup": 70
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 15
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.014285714285714285,
+      "khong_kha_thi_p1dir_TB": 0.014285714285714285,
+      "n_anh_chup": 70
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 52
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.028985507246376812,
+      "khong_kha_thi_p1dir_TB": 0.13043478260869565,
+      "n_anh_chup": 69
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 52
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 71
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 53
+     }
+    }
+   },
+   "spreading": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 71
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.014285714285714285,
+      "khong_kha_thi_p1dir_TB": 0.014285714285714285,
+      "n_anh_chup": 70
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.014285714285714285,
+      "khong_kha_thi_p1dir_TB": 0.014285714285714285,
+      "n_anh_chup": 70
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 1
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.02857142857142857,
+      "khong_kha_thi_p1dir_TB": 0.12857142857142856,
+      "n_anh_chup": 70
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 1
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 71
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 1
+     }
+    }
+   },
+   "mpc": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 187
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 7
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.016574585635359115,
+      "n_anh_chup": 181
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 7
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.005555555555555556,
+      "khong_kha_thi_p1dir_TB": 0.027777777777777776,
+      "n_anh_chup": 180
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 22
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.03932584269662921,
+      "khong_kha_thi_p1dir_TB": 0.10112359550561797,
+      "n_anh_chup": 178
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 22
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.005,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 200
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 18
+     }
+    }
+   },
+   "rl": {
+    "UA": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 96
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 1
+     }
+    },
+    "K1": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.011544715447154472,
+      "n_anh_chup": 133
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "oracle": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.0,
+      "n_anh_chup": 117
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "K0": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.0,
+      "khong_kha_thi_p1dir_TB": 0.03154471544715447,
+      "n_anh_chup": 133
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    },
+    "K2": {
+     "dis": {
+      "khong_kha_thi_R1_TB": 0.10691535150645623,
+      "khong_kha_thi_p1dir_TB": 0.13679340028694403,
+      "n_anh_chup": 132
+     },
+     "chg": {
+      "khong_kha_thi_R1_TB": NaN,
+      "khong_kha_thi_p1dir_TB": NaN,
+      "n_anh_chup": 0
+     }
+    }
+   }
+  }
+ },
+ "chi_tiet": {
+  "S1": {
+   "rulebased": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 111,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 0.45722921723100285,
+      "lech_p1dir_tru_R1_p95_kW": 4.4377512287706935
+     },
+     "chg": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -9.793423586141046,
+      "lech_p1dir_tru_R1_p95_kW": -7.816402797636295
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 111,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.04504504504504504,
+      "lech_p1dir_tru_R1_trung_vi_kW": -3.296579296768897,
+      "lech_p1dir_tru_R1_p95_kW": 1.0220704359341823
+     },
+     "chg": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -9.793423586141046,
+      "lech_p1dir_tru_R1_p95_kW": -7.816402797636295
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 111,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.04504504504504504,
+      "lech_p1dir_tru_R1_trung_vi_kW": -3.4486616604145297,
+      "lech_p1dir_tru_R1_p95_kW": 1.0260682744002594
+     },
+     "chg": {
+      "n_anh_chup": 55,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -25.2051777234974,
+      "lech_p1dir_tru_R1_p95_kW": -25.2051777234974
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 111,
+      "khong_kha_thi_R1": 0.018018018018018018,
+      "khong_kha_thi_p1dir": 0.0990990990990991,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.753084320710514,
+      "lech_p1dir_tru_R1_p95_kW": -0.01248061119862598
+     },
+     "chg": {
+      "n_anh_chup": 55,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -25.2051777234974,
+      "lech_p1dir_tru_R1_p95_kW": -25.2051777234974
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 110,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -6.561816844017784,
+      "lech_p1dir_tru_R1_p95_kW": -5.4006605565955965
+     },
+     "chg": {
+      "n_anh_chup": 56,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -32.35128729943928,
+      "lech_p1dir_tru_R1_p95_kW": -25.2051777234974
+     }
+    }
+   },
+   "spreading": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 111,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 0.33851823447241713,
+      "lech_p1dir_tru_R1_p95_kW": 5.0697753988477245
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 111,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.02702702702702703,
+      "lech_p1dir_tru_R1_trung_vi_kW": -2.8839603716864133,
+      "lech_p1dir_tru_R1_p95_kW": 1.6872754034418733
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 111,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.036036036036036036,
+      "lech_p1dir_tru_R1_trung_vi_kW": -3.240195098102191,
+      "lech_p1dir_tru_R1_p95_kW": 1.6682011813896622
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 111,
+      "khong_kha_thi_R1": 0.018018018018018018,
+      "khong_kha_thi_p1dir": 0.08108108108108109,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.422685357437075,
+      "lech_p1dir_tru_R1_p95_kW": 0.4652864580845204
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 110,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -6.56599768498495,
+      "lech_p1dir_tru_R1_p95_kW": -5.400621410880547
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    }
+   },
+   "mpc": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 195,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 1.1333471847777332,
+      "lech_p1dir_tru_R1_p95_kW": 32.14482434464643
+     },
+     "chg": {
+      "n_anh_chup": 7,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -10.070465900741624,
+      "lech_p1dir_tru_R1_p95_kW": -8.095870588235574
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 189,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.026455026455026454,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.7693687655603867,
+      "lech_p1dir_tru_R1_p95_kW": 33.63890503416013
+     },
+     "chg": {
+      "n_anh_chup": 7,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -10.070465900741624,
+      "lech_p1dir_tru_R1_p95_kW": -8.095870588235574
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 190,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.02631578947368421,
+      "lech_p1dir_tru_R1_trung_vi_kW": -2.4601200419301534,
+      "lech_p1dir_tru_R1_p95_kW": 27.823093757559146
+     },
+     "chg": {
+      "n_anh_chup": 19,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.05263157894736842,
+      "lech_p1dir_tru_R1_trung_vi_kW": -38.71206209603932,
+      "lech_p1dir_tru_R1_p95_kW": -26.569944450093665
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 191,
+      "khong_kha_thi_R1": 0.010471204188481676,
+      "khong_kha_thi_p1dir": 0.07329842931937172,
+      "lech_p1dir_tru_R1_trung_vi_kW": -3.15498627749011,
+      "lech_p1dir_tru_R1_p95_kW": 24.73424296646519
+     },
+     "chg": {
+      "n_anh_chup": 19,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.10526315789473684,
+      "lech_p1dir_tru_R1_trung_vi_kW": -38.71206209603932,
+      "lech_p1dir_tru_R1_p95_kW": -26.569944450093665
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 211,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -5.400718351884336,
+      "lech_p1dir_tru_R1_p95_kW": 29.70737177981522
+     },
+     "chg": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -37.393756502917995,
+      "lech_p1dir_tru_R1_p95_kW": -26.45580928182859
+     }
+    }
+   },
+   "rl": {
+    "UA_seed0": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed1": {
+     "dis": {
+      "n_anh_chup": 38,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 1.8823237948462577,
+      "lech_p1dir_tru_R1_p95_kW": 30.250292075609288
+     },
+     "chg": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -9.090028134108309,
+      "lech_p1dir_tru_R1_p95_kW": -9.090028134108309
+     }
+    },
+    "UA_seed2": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed3": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed4": {
+     "dis": {
+      "n_anh_chup": 12,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 2.84122111480589,
+      "lech_p1dir_tru_R1_p95_kW": 19.174192094769225
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed5": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed6": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed7": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed8": {
+     "dis": {
+      "n_anh_chup": 2,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 22.526746286500355,
+      "lech_p1dir_tru_R1_p95_kW": 23.48694630124982
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed9": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed0": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed1": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed2": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed3": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed4": {
+     "dis": {
+      "n_anh_chup": 5,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -2.3461267549454874,
+      "lech_p1dir_tru_R1_p95_kW": 40.4314235074862
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed5": {
+     "dis": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 50.22145443932766,
+      "lech_p1dir_tru_R1_p95_kW": 50.22145443932766
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed6": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed7": {
+     "dis": {
+      "n_anh_chup": 14,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 0.8447727267099339,
+      "lech_p1dir_tru_R1_p95_kW": 39.13940876252294
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed8": {
+     "dis": {
+      "n_anh_chup": 25,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.04,
+      "lech_p1dir_tru_R1_trung_vi_kW": 0.17646312448533763,
+      "lech_p1dir_tru_R1_p95_kW": 18.099783045980242
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed9": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 4.284164306558466,
+      "lech_p1dir_tru_R1_p95_kW": 4.284164306558466
+     }
+    },
+    "oracle_seed0": {
+     "dis": {
+      "n_anh_chup": 69,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -5.074628896992181,
+      "lech_p1dir_tru_R1_p95_kW": 26.113830147742767
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed1": {
+     "dis": {
+      "n_anh_chup": 9,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 7.633831211879311,
+      "lech_p1dir_tru_R1_p95_kW": 31.71693305983336
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed2": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed3": {
+     "dis": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.022057638707935,
+      "lech_p1dir_tru_R1_p95_kW": 12.022057638707935
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed4": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed5": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed6": {
+     "dis": {
+      "n_anh_chup": 29,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -5.3920088203906005,
+      "lech_p1dir_tru_R1_p95_kW": 20.205542074489376
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed7": {
+     "dis": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 25.15905698482385,
+      "lech_p1dir_tru_R1_p95_kW": 25.15905698482385
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed8": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed9": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed0": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed1": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed2": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed3": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed4": {
+     "dis": {
+      "n_anh_chup": 5,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -3.9811919559680007,
+      "lech_p1dir_tru_R1_p95_kW": 42.45141250774194
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed5": {
+     "dis": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 50.22145443932766,
+      "lech_p1dir_tru_R1_p95_kW": 50.22145443932766
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed6": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed7": {
+     "dis": {
+      "n_anh_chup": 14,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.7004887296686775,
+      "lech_p1dir_tru_R1_p95_kW": 39.13940876252294
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed8": {
+     "dis": {
+      "n_anh_chup": 25,
+      "khong_kha_thi_R1": 0.04,
+      "khong_kha_thi_p1dir": 0.12,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.4023826866998377,
+      "lech_p1dir_tru_R1_p95_kW": 17.795581098771127
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed9": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 4.284164306558466,
+      "lech_p1dir_tru_R1_p95_kW": 4.284164306558466
+     }
+    },
+    "K2_seed0": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed1": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed2": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed3": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed4": {
+     "dis": {
+      "n_anh_chup": 5,
+      "khong_kha_thi_R1": 0.6,
+      "khong_kha_thi_p1dir": 0.6,
+      "lech_p1dir_tru_R1_trung_vi_kW": -5.470141035817392,
+      "lech_p1dir_tru_R1_p95_kW": 43.0827811021835
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed5": {
+     "dis": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 50.22145443932766,
+      "lech_p1dir_tru_R1_p95_kW": 50.22145443932766
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed6": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed7": {
+     "dis": {
+      "n_anh_chup": 14,
+      "khong_kha_thi_R1": 0.35714285714285715,
+      "khong_kha_thi_p1dir": 0.42857142857142855,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.8994190822921695,
+      "lech_p1dir_tru_R1_p95_kW": 39.13940876252294
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed8": {
+     "dis": {
+      "n_anh_chup": 24,
+      "khong_kha_thi_R1": 0.375,
+      "khong_kha_thi_p1dir": 0.5416666666666666,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.582881629874002,
+      "lech_p1dir_tru_R1_p95_kW": 18.188089178935417
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed9": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 2,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -3.7423318025008143,
+      "lech_p1dir_tru_R1_p95_kW": 3.4815146956525376
+     }
+    }
+   }
+  },
+  "S2a": {
+   "rulebased": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.004310344827586207,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.739968582056072,
+      "lech_p1dir_tru_R1_p95_kW": 23.232778530304657
+     },
+     "chg": {
+      "n_anh_chup": 220,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 16.174284618566332,
+      "lech_p1dir_tru_R1_p95_kW": 25.70685171000893
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.3017241379310345,
+      "khong_kha_thi_p1dir": 0.021551724137931036,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.659112914878612,
+      "lech_p1dir_tru_R1_p95_kW": 19.533165836572476
+     },
+     "chg": {
+      "n_anh_chup": 217,
+      "khong_kha_thi_R1": 0.03686635944700461,
+      "khong_kha_thi_p1dir": 0.009216589861751152,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.5103710813125701,
+      "lech_p1dir_tru_R1_p95_kW": 4.845224803757537
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.3232758620689655,
+      "khong_kha_thi_p1dir": 0.021551724137931036,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.601874320883041,
+      "lech_p1dir_tru_R1_p95_kW": 19.512090687640907
+     },
+     "chg": {
+      "n_anh_chup": 217,
+      "khong_kha_thi_R1": 0.03686635944700461,
+      "khong_kha_thi_p1dir": 0.009216589861751152,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.5250673431933706,
+      "lech_p1dir_tru_R1_p95_kW": 4.718959518186902
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.46551724137931033,
+      "khong_kha_thi_p1dir": 0.04741379310344827,
+      "lech_p1dir_tru_R1_trung_vi_kW": 11.793580852763213,
+      "lech_p1dir_tru_R1_p95_kW": 19.62344684126157
+     },
+     "chg": {
+      "n_anh_chup": 217,
+      "khong_kha_thi_R1": 0.0967741935483871,
+      "khong_kha_thi_p1dir": 0.059907834101382486,
+      "lech_p1dir_tru_R1_trung_vi_kW": -2.2311398908388753,
+      "lech_p1dir_tru_R1_p95_kW": 4.220181539140655
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.5689655172413793,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 10.274739937249592,
+      "lech_p1dir_tru_R1_p95_kW": 21.3164492626924
+     },
+     "chg": {
+      "n_anh_chup": 196,
+      "khong_kha_thi_R1": 0.14285714285714285,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.057224941735541,
+      "lech_p1dir_tru_R1_p95_kW": 2.476341908964912
+     }
+    }
+   },
+   "spreading": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.59699367892759,
+      "lech_p1dir_tru_R1_p95_kW": 23.999554154949866
+     },
+     "chg": {
+      "n_anh_chup": 196,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.54412340435843,
+      "lech_p1dir_tru_R1_p95_kW": 25.153098922483863
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.2801724137931034,
+      "khong_kha_thi_p1dir": 0.021551724137931036,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.573493789546632,
+      "lech_p1dir_tru_R1_p95_kW": 21.647165817808503
+     },
+     "chg": {
+      "n_anh_chup": 196,
+      "khong_kha_thi_R1": 0.00510204081632653,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 3.6367341762195053,
+      "lech_p1dir_tru_R1_p95_kW": 5.99748859769872
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.28448275862068967,
+      "khong_kha_thi_p1dir": 0.02586206896551724,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.53883720306468,
+      "lech_p1dir_tru_R1_p95_kW": 21.638368243086294
+     },
+     "chg": {
+      "n_anh_chup": 196,
+      "khong_kha_thi_R1": 0.00510204081632653,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 3.6367341762195053,
+      "lech_p1dir_tru_R1_p95_kW": 5.99748859769872
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.4482758620689655,
+      "khong_kha_thi_p1dir": 0.05172413793103448,
+      "lech_p1dir_tru_R1_trung_vi_kW": 11.897695739309754,
+      "lech_p1dir_tru_R1_p95_kW": 21.22068758046153
+     },
+     "chg": {
+      "n_anh_chup": 196,
+      "khong_kha_thi_R1": 0.05102040816326531,
+      "khong_kha_thi_p1dir": 0.025510204081632654,
+      "lech_p1dir_tru_R1_trung_vi_kW": 2.4999166526572623,
+      "lech_p1dir_tru_R1_p95_kW": 5.99748859769872
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.5689655172413793,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 10.292643692525616,
+      "lech_p1dir_tru_R1_p95_kW": 21.397535219626803
+     },
+     "chg": {
+      "n_anh_chup": 196,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 2.118554214103824,
+      "lech_p1dir_tru_R1_p95_kW": 5.99748859769872
+     }
+    }
+   },
+   "mpc": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 353,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 15.151154165585538,
+      "lech_p1dir_tru_R1_p95_kW": 42.864635757159895
+     },
+     "chg": {
+      "n_anh_chup": 288,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 21.69033984054458,
+      "lech_p1dir_tru_R1_p95_kW": 63.82336127688677
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 363,
+      "khong_kha_thi_R1": 0.2396694214876033,
+      "khong_kha_thi_p1dir": 0.01928374655647383,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.696884442298568,
+      "lech_p1dir_tru_R1_p95_kW": 43.34366269462979
+     },
+     "chg": {
+      "n_anh_chup": 219,
+      "khong_kha_thi_R1": 0.0639269406392694,
+      "khong_kha_thi_p1dir": 0.0136986301369863,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.4750613001634179,
+      "lech_p1dir_tru_R1_p95_kW": 32.09200680397347
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 362,
+      "khong_kha_thi_R1": 0.3011049723756906,
+      "khong_kha_thi_p1dir": 0.03038674033149171,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.398319286802604,
+      "lech_p1dir_tru_R1_p95_kW": 42.942775515057114
+     },
+     "chg": {
+      "n_anh_chup": 219,
+      "khong_kha_thi_R1": 0.0639269406392694,
+      "khong_kha_thi_p1dir": 0.0136986301369863,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.4752189563122613,
+      "lech_p1dir_tru_R1_p95_kW": 32.09204500797542
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 364,
+      "khong_kha_thi_R1": 0.3626373626373626,
+      "khong_kha_thi_p1dir": 0.057692307692307696,
+      "lech_p1dir_tru_R1_trung_vi_kW": 11.8759265559721,
+      "lech_p1dir_tru_R1_p95_kW": 45.04029069495753
+     },
+     "chg": {
+      "n_anh_chup": 219,
+      "khong_kha_thi_R1": 0.1324200913242009,
+      "khong_kha_thi_p1dir": 0.0547945205479452,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.6627934037435637,
+      "lech_p1dir_tru_R1_p95_kW": 41.40388488084505
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 363,
+      "khong_kha_thi_R1": 0.41597796143250687,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 11.1318441909997,
+      "lech_p1dir_tru_R1_p95_kW": 38.52608194711066
+     },
+     "chg": {
+      "n_anh_chup": 206,
+      "khong_kha_thi_R1": 0.13106796116504854,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.057224941735541,
+      "lech_p1dir_tru_R1_p95_kW": 38.88853978915344
+     }
+    }
+   },
+   "rl": {
+    "UA_seed0": {
+     "dis": {
+      "n_anh_chup": 450,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -396.8330692827579,
+      "lech_p1dir_tru_R1_p95_kW": 38.653930409728574
+     },
+     "chg": {
+      "n_anh_chup": 20,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -16.69191488995145,
+      "lech_p1dir_tru_R1_p95_kW": 27.85987921353886
+     }
+    },
+    "UA_seed1": {
+     "dis": {
+      "n_anh_chup": 483,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -271.6871010272425,
+      "lech_p1dir_tru_R1_p95_kW": 51.07941803352681
+     },
+     "chg": {
+      "n_anh_chup": 13,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 4.399438920090546,
+      "lech_p1dir_tru_R1_p95_kW": 26.49715067533657
+     }
+    },
+    "UA_seed2": {
+     "dis": {
+      "n_anh_chup": 465,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -312.5597525699814,
+      "lech_p1dir_tru_R1_p95_kW": 0.22135293906826425
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed3": {
+     "dis": {
+      "n_anh_chup": 450,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -231.4799939989394,
+      "lech_p1dir_tru_R1_p95_kW": 49.350202100576055
+     },
+     "chg": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -41.00974171868188,
+      "lech_p1dir_tru_R1_p95_kW": 1.5895854884506129
+     }
+    },
+    "UA_seed4": {
+     "dis": {
+      "n_anh_chup": 466,
+      "khong_kha_thi_R1": 0.002145922746781116,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -95.34814105541525,
+      "lech_p1dir_tru_R1_p95_kW": 57.528509159109554
+     },
+     "chg": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -46.79532252712289,
+      "lech_p1dir_tru_R1_p95_kW": -46.79532252712289
+     }
+    },
+    "UA_seed5": {
+     "dis": {
+      "n_anh_chup": 453,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -130.70819332361367,
+      "lech_p1dir_tru_R1_p95_kW": 49.34565045843726
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed6": {
+     "dis": {
+      "n_anh_chup": 511,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -282.690397146941,
+      "lech_p1dir_tru_R1_p95_kW": 52.965006766035415
+     },
+     "chg": {
+      "n_anh_chup": 57,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 24.728554760350278,
+      "lech_p1dir_tru_R1_p95_kW": 57.200384817053234
+     }
+    },
+    "UA_seed7": {
+     "dis": {
+      "n_anh_chup": 523,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -144.79838636572828,
+      "lech_p1dir_tru_R1_p95_kW": 52.501570184728116
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed8": {
+     "dis": {
+      "n_anh_chup": 434,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -244.4845827345225,
+      "lech_p1dir_tru_R1_p95_kW": 44.773716723041034
+     },
+     "chg": {
+      "n_anh_chup": 76,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 21.077275664258906,
+      "lech_p1dir_tru_R1_p95_kW": 52.21702150284284
+     }
+    },
+    "UA_seed9": {
+     "dis": {
+      "n_anh_chup": 345,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -78.9816267326035,
+      "lech_p1dir_tru_R1_p95_kW": 58.8764827118975
+     },
+     "chg": {
+      "n_anh_chup": 14,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 20.177526489985084,
+      "lech_p1dir_tru_R1_p95_kW": 38.01738572753802
+     }
+    },
+    "K1_seed0": {
+     "dis": {
+      "n_anh_chup": 441,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -378.4418511848996,
+      "lech_p1dir_tru_R1_p95_kW": -134.3496863321489
+     },
+     "chg": {
+      "n_anh_chup": 13,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -11.34337356104703,
+      "lech_p1dir_tru_R1_p95_kW": 15.442401568218424
+     }
+    },
+    "K1_seed1": {
+     "dis": {
+      "n_anh_chup": 501,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -383.32986514010224,
+      "lech_p1dir_tru_R1_p95_kW": 32.33763588530678
+     },
+     "chg": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.548544278629436,
+      "lech_p1dir_tru_R1_p95_kW": 23.405929917413392
+     }
+    },
+    "K1_seed2": {
+     "dis": {
+      "n_anh_chup": 508,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -263.08795396252196,
+      "lech_p1dir_tru_R1_p95_kW": 36.40678000117729
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed3": {
+     "dis": {
+      "n_anh_chup": 370,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -89.90583979743175,
+      "lech_p1dir_tru_R1_p95_kW": 58.94887861315691
+     },
+     "chg": {
+      "n_anh_chup": 191,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 15.900287733132132,
+      "lech_p1dir_tru_R1_p95_kW": 45.59016420077181
+     }
+    },
+    "K1_seed4": {
+     "dis": {
+      "n_anh_chup": 505,
+      "khong_kha_thi_R1": 0.013861386138613862,
+      "khong_kha_thi_p1dir": 0.0039603960396039604,
+      "lech_p1dir_tru_R1_trung_vi_kW": -169.2394986089298,
+      "lech_p1dir_tru_R1_p95_kW": 40.5016145301739
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed5": {
+     "dis": {
+      "n_anh_chup": 521,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -193.59043909239017,
+      "lech_p1dir_tru_R1_p95_kW": 46.7417169746748
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed6": {
+     "dis": {
+      "n_anh_chup": 228,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -292.57192403040784,
+      "lech_p1dir_tru_R1_p95_kW": 54.07189110001385
+     },
+     "chg": {
+      "n_anh_chup": 258,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 28.9930422153338,
+      "lech_p1dir_tru_R1_p95_kW": 57.083252131842485
+     }
+    },
+    "K1_seed7": {
+     "dis": {
+      "n_anh_chup": 495,
+      "khong_kha_thi_R1": 0.03434343434343434,
+      "khong_kha_thi_p1dir": 0.00808080808080808,
+      "lech_p1dir_tru_R1_trung_vi_kW": -234.51471243192117,
+      "lech_p1dir_tru_R1_p95_kW": 46.03944501284053
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed8": {
+     "dis": {
+      "n_anh_chup": 468,
+      "khong_kha_thi_R1": 0.04700854700854701,
+      "khong_kha_thi_p1dir": 0.00641025641025641,
+      "lech_p1dir_tru_R1_trung_vi_kW": -158.59078468487752,
+      "lech_p1dir_tru_R1_p95_kW": 52.509740699612244
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed9": {
+     "dis": {
+      "n_anh_chup": 522,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -161.95909435254876,
+      "lech_p1dir_tru_R1_p95_kW": 48.6313254824683
+     },
+     "chg": {
+      "n_anh_chup": 39,
+      "khong_kha_thi_R1": 0.05128205128205128,
+      "khong_kha_thi_p1dir": 0.02564102564102564,
+      "lech_p1dir_tru_R1_trung_vi_kW": 0.7594389359234128,
+      "lech_p1dir_tru_R1_p95_kW": 14.306478074785701
+     }
+    },
+    "oracle_seed0": {
+     "dis": {
+      "n_anh_chup": 528,
+      "khong_kha_thi_R1": 0.1534090909090909,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -274.0153842247423,
+      "lech_p1dir_tru_R1_p95_kW": 44.9919556912932
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed1": {
+     "dis": {
+      "n_anh_chup": 497,
+      "khong_kha_thi_R1": 0.018108651911468814,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -258.9601201601533,
+      "lech_p1dir_tru_R1_p95_kW": 42.16511720188708
+     },
+     "chg": {
+      "n_anh_chup": 2,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 4.970185384345513,
+      "lech_p1dir_tru_R1_p95_kW": 7.583297995085959
+     }
+    },
+    "oracle_seed2": {
+     "dis": {
+      "n_anh_chup": 487,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -319.26410926599283,
+      "lech_p1dir_tru_R1_p95_kW": -26.232207805679156
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed3": {
+     "dis": {
+      "n_anh_chup": 379,
+      "khong_kha_thi_R1": 0.002638522427440633,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -133.7075730971079,
+      "lech_p1dir_tru_R1_p95_kW": 56.93874388038826
+     },
+     "chg": {
+      "n_anh_chup": 9,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -25.491374211106802,
+      "lech_p1dir_tru_R1_p95_kW": 6.468481098769047
+     }
+    },
+    "oracle_seed4": {
+     "dis": {
+      "n_anh_chup": 576,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -162.56693041088778,
+      "lech_p1dir_tru_R1_p95_kW": 47.81244738498644
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed5": {
+     "dis": {
+      "n_anh_chup": 457,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -189.90366644642393,
+      "lech_p1dir_tru_R1_p95_kW": 48.33251818572206
+     },
+     "chg": {
+      "n_anh_chup": 23,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 7.709070334198088,
+      "lech_p1dir_tru_R1_p95_kW": 42.56085892573512
+     }
+    },
+    "oracle_seed6": {
+     "dis": {
+      "n_anh_chup": 482,
+      "khong_kha_thi_R1": 0.08298755186721991,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -90.7250717414164,
+      "lech_p1dir_tru_R1_p95_kW": 57.99073005492849
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed7": {
+     "dis": {
+      "n_anh_chup": 559,
+      "khong_kha_thi_R1": 0.007155635062611807,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -218.890593886975,
+      "lech_p1dir_tru_R1_p95_kW": 46.8384501794788
+     },
+     "chg": {
+      "n_anh_chup": 13,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 8.276736167195963,
+      "lech_p1dir_tru_R1_p95_kW": 33.829008614862694
+     }
+    },
+    "oracle_seed8": {
+     "dis": {
+      "n_anh_chup": 458,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -104.37819089732699,
+      "lech_p1dir_tru_R1_p95_kW": 58.918191784346355
+     },
+     "chg": {
+      "n_anh_chup": 3,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -67.57414440399896,
+      "lech_p1dir_tru_R1_p95_kW": -35.64829947667157
+     }
+    },
+    "oracle_seed9": {
+     "dis": {
+      "n_anh_chup": 421,
+      "khong_kha_thi_R1": 0.0023752969121140144,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -190.8652943243357,
+      "lech_p1dir_tru_R1_p95_kW": 55.907319142003445
+     },
+     "chg": {
+      "n_anh_chup": 2,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -18.879762791109613,
+      "lech_p1dir_tru_R1_p95_kW": -11.644418800264203
+     }
+    },
+    "K0_seed0": {
+     "dis": {
+      "n_anh_chup": 441,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -378.4418511848996,
+      "lech_p1dir_tru_R1_p95_kW": -134.3496863321489
+     },
+     "chg": {
+      "n_anh_chup": 13,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -11.34337356104703,
+      "lech_p1dir_tru_R1_p95_kW": 15.442401568218424
+     }
+    },
+    "K0_seed1": {
+     "dis": {
+      "n_anh_chup": 501,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -383.32986514010224,
+      "lech_p1dir_tru_R1_p95_kW": 32.33763588530678
+     },
+     "chg": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.548544278629436,
+      "lech_p1dir_tru_R1_p95_kW": 23.405929917413392
+     }
+    },
+    "K0_seed2": {
+     "dis": {
+      "n_anh_chup": 508,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -263.08795396252196,
+      "lech_p1dir_tru_R1_p95_kW": 36.40678000117729
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed3": {
+     "dis": {
+      "n_anh_chup": 370,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -89.90583979743175,
+      "lech_p1dir_tru_R1_p95_kW": 58.94887861315691
+     },
+     "chg": {
+      "n_anh_chup": 191,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 15.900287733132132,
+      "lech_p1dir_tru_R1_p95_kW": 45.59016420077181
+     }
+    },
+    "K0_seed4": {
+     "dis": {
+      "n_anh_chup": 505,
+      "khong_kha_thi_R1": 0.009900990099009901,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -169.2394986089298,
+      "lech_p1dir_tru_R1_p95_kW": 40.5016145301739
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed5": {
+     "dis": {
+      "n_anh_chup": 521,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -193.59043909239017,
+      "lech_p1dir_tru_R1_p95_kW": 46.7417169746748
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed6": {
+     "dis": {
+      "n_anh_chup": 228,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -292.57192403040784,
+      "lech_p1dir_tru_R1_p95_kW": 54.07189110001385
+     },
+     "chg": {
+      "n_anh_chup": 258,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 28.9930422153338,
+      "lech_p1dir_tru_R1_p95_kW": 57.083252131842485
+     }
+    },
+    "K0_seed7": {
+     "dis": {
+      "n_anh_chup": 494,
+      "khong_kha_thi_R1": 0.02631578947368421,
+      "khong_kha_thi_p1dir": 0.0020242914979757085,
+      "lech_p1dir_tru_R1_trung_vi_kW": -234.8320569193598,
+      "lech_p1dir_tru_R1_p95_kW": 45.84717823345479
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed8": {
+     "dis": {
+      "n_anh_chup": 468,
+      "khong_kha_thi_R1": 0.03205128205128205,
+      "khong_kha_thi_p1dir": 0.002136752136752137,
+      "lech_p1dir_tru_R1_trung_vi_kW": -158.59078468487752,
+      "lech_p1dir_tru_R1_p95_kW": 53.43217502237863
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed9": {
+     "dis": {
+      "n_anh_chup": 522,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -161.95909435254876,
+      "lech_p1dir_tru_R1_p95_kW": 48.6313254824683
+     },
+     "chg": {
+      "n_anh_chup": 39,
+      "khong_kha_thi_R1": 0.10256410256410256,
+      "khong_kha_thi_p1dir": 0.05128205128205128,
+      "lech_p1dir_tru_R1_trung_vi_kW": 0.4837808872161702,
+      "lech_p1dir_tru_R1_p95_kW": 14.330738151194934
+     }
+    },
+    "K2_seed0": {
+     "dis": {
+      "n_anh_chup": 441,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -378.4418511848996,
+      "lech_p1dir_tru_R1_p95_kW": -134.3496863321489
+     },
+     "chg": {
+      "n_anh_chup": 13,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -11.34337356104703,
+      "lech_p1dir_tru_R1_p95_kW": 15.442401568218424
+     }
+    },
+    "K2_seed1": {
+     "dis": {
+      "n_anh_chup": 501,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -383.32986514010224,
+      "lech_p1dir_tru_R1_p95_kW": 32.33763588530678
+     },
+     "chg": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.548544278629436,
+      "lech_p1dir_tru_R1_p95_kW": 23.405929917413392
+     }
+    },
+    "K2_seed2": {
+     "dis": {
+      "n_anh_chup": 508,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -263.08795396252196,
+      "lech_p1dir_tru_R1_p95_kW": 36.40678000117729
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed3": {
+     "dis": {
+      "n_anh_chup": 370,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -89.90583979743175,
+      "lech_p1dir_tru_R1_p95_kW": 58.94887861315691
+     },
+     "chg": {
+      "n_anh_chup": 191,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 15.900287733132132,
+      "lech_p1dir_tru_R1_p95_kW": 45.59016420077181
+     }
+    },
+    "K2_seed4": {
+     "dis": {
+      "n_anh_chup": 505,
+      "khong_kha_thi_R1": 0.013861386138613862,
+      "khong_kha_thi_p1dir": 0.013861386138613862,
+      "lech_p1dir_tru_R1_trung_vi_kW": -169.2394986089298,
+      "lech_p1dir_tru_R1_p95_kW": 40.5016145301739
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed5": {
+     "dis": {
+      "n_anh_chup": 521,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -193.59043909239017,
+      "lech_p1dir_tru_R1_p95_kW": 46.7417169746748
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed6": {
+     "dis": {
+      "n_anh_chup": 228,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -292.57192403040784,
+      "lech_p1dir_tru_R1_p95_kW": 54.07189110001385
+     },
+     "chg": {
+      "n_anh_chup": 258,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 28.9930422153338,
+      "lech_p1dir_tru_R1_p95_kW": 57.083252131842485
+     }
+    },
+    "K2_seed7": {
+     "dis": {
+      "n_anh_chup": 494,
+      "khong_kha_thi_R1": 0.04048582995951417,
+      "khong_kha_thi_p1dir": 0.024291497975708502,
+      "lech_p1dir_tru_R1_trung_vi_kW": -234.8320569193598,
+      "lech_p1dir_tru_R1_p95_kW": 45.84717823345479
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed8": {
+     "dis": {
+      "n_anh_chup": 465,
+      "khong_kha_thi_R1": 0.05591397849462366,
+      "khong_kha_thi_p1dir": 0.02795698924731183,
+      "lech_p1dir_tru_R1_trung_vi_kW": -158.95840578672306,
+      "lech_p1dir_tru_R1_p95_kW": 52.32321897540174
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed9": {
+     "dis": {
+      "n_anh_chup": 522,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -161.95909435254876,
+      "lech_p1dir_tru_R1_p95_kW": 48.6313254824683
+     },
+     "chg": {
+      "n_anh_chup": 39,
+      "khong_kha_thi_R1": 0.2564102564102564,
+      "khong_kha_thi_p1dir": 0.20512820512820512,
+      "lech_p1dir_tru_R1_trung_vi_kW": -0.5663337782152382,
+      "lech_p1dir_tru_R1_p95_kW": 14.133901586615643
+     }
+    }
+   }
+  },
+  "S2b": {
+   "rulebased": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.01293103448275862,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 15.647888174505056,
+      "lech_p1dir_tru_R1_p95_kW": 20.809069670946812
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -90.32995859401889,
+      "lech_p1dir_tru_R1_p95_kW": 15.945325662733985
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.5474137931034483,
+      "khong_kha_thi_p1dir": 0.021551724137931036,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.72668122242463,
+      "lech_p1dir_tru_R1_p95_kW": 18.88143367663945
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.3958333333333333,
+      "khong_kha_thi_p1dir": 0.017857142857142856,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.340183609199173,
+      "lech_p1dir_tru_R1_p95_kW": 13.751400362042538
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.5603448275862069,
+      "khong_kha_thi_p1dir": 0.01293103448275862,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.609024291531789,
+      "lech_p1dir_tru_R1_p95_kW": 18.873975931067953
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.38095238095238093,
+      "khong_kha_thi_p1dir": 0.011904761904761904,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.255123093962936,
+      "lech_p1dir_tru_R1_p95_kW": 13.785033582762491
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.6077586206896551,
+      "khong_kha_thi_p1dir": 0.03017241379310345,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.270868304017931,
+      "lech_p1dir_tru_R1_p95_kW": 18.58425429880318
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.41369047619047616,
+      "khong_kha_thi_p1dir": 0.041666666666666664,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.339140421146141,
+      "lech_p1dir_tru_R1_p95_kW": 13.34423116968745
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.6594827586206896,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 13.784290351508105,
+      "lech_p1dir_tru_R1_p95_kW": 18.05937378171521
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.4166666666666667,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.498236292485615,
+      "lech_p1dir_tru_R1_p95_kW": 12.910343380290541
+     }
+    }
+   },
+   "spreading": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.01293103448275862,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 15.647888174505056,
+      "lech_p1dir_tru_R1_p95_kW": 20.809069670946812
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -90.32995859401889,
+      "lech_p1dir_tru_R1_p95_kW": 15.945325662733985
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.5689655172413793,
+      "khong_kha_thi_p1dir": 0.004310344827586207,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.86185044400981,
+      "lech_p1dir_tru_R1_p95_kW": 18.520956851292024
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.31547619047619047,
+      "khong_kha_thi_p1dir": 0.008928571428571428,
+      "lech_p1dir_tru_R1_trung_vi_kW": -14.52202154315809,
+      "lech_p1dir_tru_R1_p95_kW": 13.106739018107149
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.5905172413793104,
+      "khong_kha_thi_p1dir": 0.004310344827586207,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.830304670798249,
+      "lech_p1dir_tru_R1_p95_kW": 18.464311687613865
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.31547619047619047,
+      "khong_kha_thi_p1dir": 0.008928571428571428,
+      "lech_p1dir_tru_R1_trung_vi_kW": -14.52202154315809,
+      "lech_p1dir_tru_R1_p95_kW": 13.19717526509288
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.646551724137931,
+      "khong_kha_thi_p1dir": 0.034482758620689655,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.445995793616895,
+      "lech_p1dir_tru_R1_p95_kW": 18.257795783837732
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.35119047619047616,
+      "khong_kha_thi_p1dir": 0.03869047619047619,
+      "lech_p1dir_tru_R1_trung_vi_kW": -14.52202154315809,
+      "lech_p1dir_tru_R1_p95_kW": 12.75978041392326
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 232,
+      "khong_kha_thi_R1": 0.6594827586206896,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 13.480884196490578,
+      "lech_p1dir_tru_R1_p95_kW": 18.1371550658059
+     },
+     "chg": {
+      "n_anh_chup": 336,
+      "khong_kha_thi_R1": 0.4166666666666667,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -14.52202154315809,
+      "lech_p1dir_tru_R1_p95_kW": 12.403050347564857
+     }
+    }
+   },
+   "mpc": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 345,
+      "khong_kha_thi_R1": 0.011594202898550725,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 16.119739971382458,
+      "lech_p1dir_tru_R1_p95_kW": 23.27633367124568
+     },
+     "chg": {
+      "n_anh_chup": 597,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -59.98398851492408,
+      "lech_p1dir_tru_R1_p95_kW": 32.04069548516482
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 371,
+      "khong_kha_thi_R1": 0.40700808625336926,
+      "khong_kha_thi_p1dir": 0.005390835579514825,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.743088152092994,
+      "lech_p1dir_tru_R1_p95_kW": 27.91119616434672
+     },
+     "chg": {
+      "n_anh_chup": 374,
+      "khong_kha_thi_R1": 0.34759358288770054,
+      "khong_kha_thi_p1dir": 0.016042780748663103,
+      "lech_p1dir_tru_R1_trung_vi_kW": -9.606593025836489,
+      "lech_p1dir_tru_R1_p95_kW": 13.75167454114377
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 369,
+      "khong_kha_thi_R1": 0.42276422764227645,
+      "khong_kha_thi_p1dir": 0.01084010840108401,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.672557393555138,
+      "lech_p1dir_tru_R1_p95_kW": 26.774843768930996
+     },
+     "chg": {
+      "n_anh_chup": 370,
+      "khong_kha_thi_R1": 0.33783783783783783,
+      "khong_kha_thi_p1dir": 0.008108108108108109,
+      "lech_p1dir_tru_R1_trung_vi_kW": -9.336020092938682,
+      "lech_p1dir_tru_R1_p95_kW": 13.772049370520344
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 372,
+      "khong_kha_thi_R1": 0.4274193548387097,
+      "khong_kha_thi_p1dir": 0.043010752688172046,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.331780084197682,
+      "lech_p1dir_tru_R1_p95_kW": 28.926558510498946
+     },
+     "chg": {
+      "n_anh_chup": 378,
+      "khong_kha_thi_R1": 0.36243386243386244,
+      "khong_kha_thi_p1dir": 0.037037037037037035,
+      "lech_p1dir_tru_R1_trung_vi_kW": -10.030703128520855,
+      "lech_p1dir_tru_R1_p95_kW": 13.333733553104151
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 381,
+      "khong_kha_thi_R1": 0.4330708661417323,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 13.944703231885498,
+      "lech_p1dir_tru_R1_p95_kW": 31.667459319911558
+     },
+     "chg": {
+      "n_anh_chup": 399,
+      "khong_kha_thi_R1": 0.3458646616541353,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -28.926325581358753,
+      "lech_p1dir_tru_R1_p95_kW": 12.910343380290541
+     }
+    }
+   },
+   "rl": {
+    "UA_seed0": {
+     "dis": {
+      "n_anh_chup": 428,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -269.84324322229173,
+      "lech_p1dir_tru_R1_p95_kW": 29.228583127508426
+     },
+     "chg": {
+      "n_anh_chup": 871,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -318.6632665986125,
+      "lech_p1dir_tru_R1_p95_kW": -90.33345803625258
+     }
+    },
+    "UA_seed1": {
+     "dis": {
+      "n_anh_chup": 493,
+      "khong_kha_thi_R1": 0.006085192697768763,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -189.33678754177754,
+      "lech_p1dir_tru_R1_p95_kW": 31.45421549019432
+     },
+     "chg": {
+      "n_anh_chup": 651,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -361.2161881142424,
+      "lech_p1dir_tru_R1_p95_kW": -149.26617985973735
+     }
+    },
+    "UA_seed2": {
+     "dis": {
+      "n_anh_chup": 450,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -222.45197699382499,
+      "lech_p1dir_tru_R1_p95_kW": -6.776681715466205
+     },
+     "chg": {
+      "n_anh_chup": 856,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -372.8985553588378,
+      "lech_p1dir_tru_R1_p95_kW": -306.4157893460731
+     }
+    },
+    "UA_seed3": {
+     "dis": {
+      "n_anh_chup": 426,
+      "khong_kha_thi_R1": 0.014084507042253521,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -144.44686200152108,
+      "lech_p1dir_tru_R1_p95_kW": 35.773229433836995
+     },
+     "chg": {
+      "n_anh_chup": 550,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -380.04623143339825,
+      "lech_p1dir_tru_R1_p95_kW": -166.87843221422682
+     }
+    },
+    "UA_seed4": {
+     "dis": {
+      "n_anh_chup": 479,
+      "khong_kha_thi_R1": 0.022964509394572025,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -63.22561722325642,
+      "lech_p1dir_tru_R1_p95_kW": 39.080556900807764
+     },
+     "chg": {
+      "n_anh_chup": 582,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -376.87882798075395,
+      "lech_p1dir_tru_R1_p95_kW": -289.044991662712
+     }
+    },
+    "UA_seed5": {
+     "dis": {
+      "n_anh_chup": 445,
+      "khong_kha_thi_R1": 0.0022471910112359553,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -86.21395137143261,
+      "lech_p1dir_tru_R1_p95_kW": 29.190739537752265
+     },
+     "chg": {
+      "n_anh_chup": 545,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -397.712041922473,
+      "lech_p1dir_tru_R1_p95_kW": -323.93487976562756
+     }
+    },
+    "UA_seed6": {
+     "dis": {
+      "n_anh_chup": 509,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -206.6242866903103,
+      "lech_p1dir_tru_R1_p95_kW": 36.49666576994823
+     },
+     "chg": {
+      "n_anh_chup": 768,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -319.56691653717644,
+      "lech_p1dir_tru_R1_p95_kW": 0.7138540878841428
+     }
+    },
+    "UA_seed7": {
+     "dis": {
+      "n_anh_chup": 503,
+      "khong_kha_thi_R1": 0.0019880715705765406,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -96.51775244492833,
+      "lech_p1dir_tru_R1_p95_kW": 36.05608422610001
+     },
+     "chg": {
+      "n_anh_chup": 554,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -394.1967996994647,
+      "lech_p1dir_tru_R1_p95_kW": -310.398853498004
+     }
+    },
+    "UA_seed8": {
+     "dis": {
+      "n_anh_chup": 431,
+      "khong_kha_thi_R1": 0.004640371229698376,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -165.64727569158757,
+      "lech_p1dir_tru_R1_p95_kW": 32.03141684346832
+     },
+     "chg": {
+      "n_anh_chup": 682,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -370.34037016744475,
+      "lech_p1dir_tru_R1_p95_kW": 14.423741147471121
+     }
+    },
+    "UA_seed9": {
+     "dis": {
+      "n_anh_chup": 329,
+      "khong_kha_thi_R1": 0.0182370820668693,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -43.39955014760355,
+      "lech_p1dir_tru_R1_p95_kW": 41.711507721423395
+     },
+     "chg": {
+      "n_anh_chup": 467,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -392.9369146942066,
+      "lech_p1dir_tru_R1_p95_kW": -18.885736704327883
+     }
+    },
+    "K1_seed0": {
+     "dis": {
+      "n_anh_chup": 448,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -266.4072359875308,
+      "lech_p1dir_tru_R1_p95_kW": -95.2834210675305
+     },
+     "chg": {
+      "n_anh_chup": 868,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -323.1277375177259,
+      "lech_p1dir_tru_R1_p95_kW": -77.6105228029993
+     }
+    },
+    "K1_seed1": {
+     "dis": {
+      "n_anh_chup": 504,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -269.5420040818772,
+      "lech_p1dir_tru_R1_p95_kW": 17.307771310588702
+     },
+     "chg": {
+      "n_anh_chup": 792,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -324.31973788487835,
+      "lech_p1dir_tru_R1_p95_kW": -71.61027627244059
+     }
+    },
+    "K1_seed2": {
+     "dis": {
+      "n_anh_chup": 497,
+      "khong_kha_thi_R1": 0.012072434607645875,
+      "khong_kha_thi_p1dir": 0.004024144869215292,
+      "lech_p1dir_tru_R1_trung_vi_kW": -185.2471912004971,
+      "lech_p1dir_tru_R1_p95_kW": 24.585574947605014
+     },
+     "chg": {
+      "n_anh_chup": 805,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -349.796350044899,
+      "lech_p1dir_tru_R1_p95_kW": -240.68692953320777
+     }
+    },
+    "K1_seed3": {
+     "dis": {
+      "n_anh_chup": 370,
+      "khong_kha_thi_R1": 0.01891891891891892,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -70.81846420374534,
+      "lech_p1dir_tru_R1_p95_kW": 41.3752143886127
+     },
+     "chg": {
+      "n_anh_chup": 580,
+      "khong_kha_thi_R1": 0.0017241379310344827,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -245.9338140883428,
+      "lech_p1dir_tru_R1_p95_kW": 24.784096414640253
+     }
+    },
+    "K1_seed4": {
+     "dis": {
+      "n_anh_chup": 494,
+      "khong_kha_thi_R1": 0.018218623481781375,
+      "khong_kha_thi_p1dir": 0.010121457489878543,
+      "lech_p1dir_tru_R1_trung_vi_kW": -121.28526852836241,
+      "lech_p1dir_tru_R1_p95_kW": 26.199710115806635
+     },
+     "chg": {
+      "n_anh_chup": 747,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -392.29581431898146,
+      "lech_p1dir_tru_R1_p95_kW": -288.2210056012896
+     }
+    },
+    "K1_seed5": {
+     "dis": {
+      "n_anh_chup": 526,
+      "khong_kha_thi_R1": 0.02091254752851711,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -135.04160493429399,
+      "lech_p1dir_tru_R1_p95_kW": 35.63055808168088
+     },
+     "chg": {
+      "n_anh_chup": 680,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -372.3970959294186,
+      "lech_p1dir_tru_R1_p95_kW": -260.57643640262773
+     }
+    },
+    "K1_seed6": {
+     "dis": {
+      "n_anh_chup": 235,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -201.9417888270618,
+      "lech_p1dir_tru_R1_p95_kW": 36.73932164183456
+     },
+     "chg": {
+      "n_anh_chup": 658,
+      "khong_kha_thi_R1": 0.001519756838905775,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -180.7732431024994,
+      "lech_p1dir_tru_R1_p95_kW": 38.133126606334706
+     }
+    },
+    "K1_seed7": {
+     "dis": {
+      "n_anh_chup": 506,
+      "khong_kha_thi_R1": 0.04940711462450593,
+      "khong_kha_thi_p1dir": 0.005928853754940711,
+      "lech_p1dir_tru_R1_trung_vi_kW": -164.06002515375843,
+      "lech_p1dir_tru_R1_p95_kW": 32.26393201051133
+     },
+     "chg": {
+      "n_anh_chup": 766,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -377.2517495538933,
+      "lech_p1dir_tru_R1_p95_kW": -309.18015675340445
+     }
+    },
+    "K1_seed8": {
+     "dis": {
+      "n_anh_chup": 459,
+      "khong_kha_thi_R1": 0.08061002178649238,
+      "khong_kha_thi_p1dir": 0.008714596949891068,
+      "lech_p1dir_tru_R1_trung_vi_kW": -113.61597483844096,
+      "lech_p1dir_tru_R1_p95_kW": 37.024779564237484
+     },
+     "chg": {
+      "n_anh_chup": 531,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -387.65234326653524,
+      "lech_p1dir_tru_R1_p95_kW": -236.78062238143906
+     }
+    },
+    "K1_seed9": {
+     "dis": {
+      "n_anh_chup": 520,
+      "khong_kha_thi_R1": 0.0038461538461538464,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -112.1330417523081,
+      "lech_p1dir_tru_R1_p95_kW": 34.1064669081103
+     },
+     "chg": {
+      "n_anh_chup": 633,
+      "khong_kha_thi_R1": 0.044233807266982623,
+      "khong_kha_thi_p1dir": 0.011058451816745656,
+      "lech_p1dir_tru_R1_trung_vi_kW": -380.3816586134139,
+      "lech_p1dir_tru_R1_p95_kW": 5.630935216846186
+     }
+    },
+    "oracle_seed0": {
+     "dis": {
+      "n_anh_chup": 530,
+      "khong_kha_thi_R1": 0.2018867924528302,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -190.83129500847963,
+      "lech_p1dir_tru_R1_p95_kW": 25.454798906912625
+     },
+     "chg": {
+      "n_anh_chup": 688,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -324.6307390879821,
+      "lech_p1dir_tru_R1_p95_kW": -216.14002065088
+     }
+    },
+    "oracle_seed1": {
+     "dis": {
+      "n_anh_chup": 500,
+      "khong_kha_thi_R1": 0.03,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -179.70252317072845,
+      "lech_p1dir_tru_R1_p95_kW": 29.54448713810414
+     },
+     "chg": {
+      "n_anh_chup": 741,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -367.13290101292716,
+      "lech_p1dir_tru_R1_p95_kW": -199.37253780123245
+     }
+    },
+    "oracle_seed2": {
+     "dis": {
+      "n_anh_chup": 488,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -223.54307107821168,
+      "lech_p1dir_tru_R1_p95_kW": -18.521979699533382
+     },
+     "chg": {
+      "n_anh_chup": 807,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -359.47005128622584,
+      "lech_p1dir_tru_R1_p95_kW": -216.89308282604102
+     }
+    },
+    "oracle_seed3": {
+     "dis": {
+      "n_anh_chup": 390,
+      "khong_kha_thi_R1": 0.038461538461538464,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -100.9658477219769,
+      "lech_p1dir_tru_R1_p95_kW": 39.50461639710706
+     },
+     "chg": {
+      "n_anh_chup": 556,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -336.2944459214791,
+      "lech_p1dir_tru_R1_p95_kW": -63.171321167779
+     }
+    },
+    "oracle_seed4": {
+     "dis": {
+      "n_anh_chup": 573,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -114.06533944490431,
+      "lech_p1dir_tru_R1_p95_kW": 33.47562749303238
+     },
+     "chg": {
+      "n_anh_chup": 715,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -400.21731178594575,
+      "lech_p1dir_tru_R1_p95_kW": -287.86831675924526
+     }
+    },
+    "oracle_seed5": {
+     "dis": {
+      "n_anh_chup": 466,
+      "khong_kha_thi_R1": 0.015021459227467811,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -134.3396905476544,
+      "lech_p1dir_tru_R1_p95_kW": 32.11867034344523
+     },
+     "chg": {
+      "n_anh_chup": 790,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -385.9634233276323,
+      "lech_p1dir_tru_R1_p95_kW": -217.48366111574953
+     }
+    },
+    "oracle_seed6": {
+     "dis": {
+      "n_anh_chup": 494,
+      "khong_kha_thi_R1": 0.12348178137651822,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -52.11773432200093,
+      "lech_p1dir_tru_R1_p95_kW": 40.59773931106772
+     },
+     "chg": {
+      "n_anh_chup": 530,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -377.5569912644195,
+      "lech_p1dir_tru_R1_p95_kW": -183.61207788822432
+     }
+    },
+    "oracle_seed7": {
+     "dis": {
+      "n_anh_chup": 555,
+      "khong_kha_thi_R1": 0.012612612612612612,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -153.30165568085377,
+      "lech_p1dir_tru_R1_p95_kW": 32.74317669368798
+     },
+     "chg": {
+      "n_anh_chup": 721,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -385.4555256295334,
+      "lech_p1dir_tru_R1_p95_kW": -183.57637972562412
+     }
+    },
+    "oracle_seed8": {
+     "dis": {
+      "n_anh_chup": 463,
+      "khong_kha_thi_R1": 0.01079913606911447,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -73.16209610556913,
+      "lech_p1dir_tru_R1_p95_kW": 41.121837352575064
+     },
+     "chg": {
+      "n_anh_chup": 569,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -412.1788583387781,
+      "lech_p1dir_tru_R1_p95_kW": -328.62656028324227
+     }
+    },
+    "oracle_seed9": {
+     "dis": {
+      "n_anh_chup": 421,
+      "khong_kha_thi_R1": 0.028503562945368172,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -130.9417305502059,
+      "lech_p1dir_tru_R1_p95_kW": 38.591815369433135
+     },
+     "chg": {
+      "n_anh_chup": 593,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -391.7157218708138,
+      "lech_p1dir_tru_R1_p95_kW": -238.3164492682376
+     }
+    },
+    "K0_seed0": {
+     "dis": {
+      "n_anh_chup": 448,
+      "khong_kha_thi_R1": 0.002232142857142857,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -266.34469285607497,
+      "lech_p1dir_tru_R1_p95_kW": -95.2834210675305
+     },
+     "chg": {
+      "n_anh_chup": 868,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -323.1277375177259,
+      "lech_p1dir_tru_R1_p95_kW": -77.6105228029993
+     }
+    },
+    "K0_seed1": {
+     "dis": {
+      "n_anh_chup": 502,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -269.5420040818772,
+      "lech_p1dir_tru_R1_p95_kW": 19.567536790857492
+     },
+     "chg": {
+      "n_anh_chup": 793,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -324.3055218914166,
+      "lech_p1dir_tru_R1_p95_kW": -67.75885337870571
+     }
+    },
+    "K0_seed2": {
+     "dis": {
+      "n_anh_chup": 505,
+      "khong_kha_thi_R1": 0.007920792079207921,
+      "khong_kha_thi_p1dir": 0.0019801980198019802,
+      "lech_p1dir_tru_R1_trung_vi_kW": -184.76419508668687,
+      "lech_p1dir_tru_R1_p95_kW": 26.93039318759941
+     },
+     "chg": {
+      "n_anh_chup": 801,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -349.46963716924006,
+      "lech_p1dir_tru_R1_p95_kW": -240.66337676823147
+     }
+    },
+    "K0_seed3": {
+     "dis": {
+      "n_anh_chup": 374,
+      "khong_kha_thi_R1": 0.013368983957219251,
+      "khong_kha_thi_p1dir": 0.00267379679144385,
+      "lech_p1dir_tru_R1_trung_vi_kW": -68.19864704354126,
+      "lech_p1dir_tru_R1_p95_kW": 41.543371055028736
+     },
+     "chg": {
+      "n_anh_chup": 574,
+      "khong_kha_thi_R1": 0.003484320557491289,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -254.71052646377075,
+      "lech_p1dir_tru_R1_p95_kW": 24.403295905791996
+     }
+    },
+    "K0_seed4": {
+     "dis": {
+      "n_anh_chup": 492,
+      "khong_kha_thi_R1": 0.018292682926829267,
+      "khong_kha_thi_p1dir": 0.0040650406504065045,
+      "lech_p1dir_tru_R1_trung_vi_kW": -122.6267459515709,
+      "lech_p1dir_tru_R1_p95_kW": 26.395284044631598
+     },
+     "chg": {
+      "n_anh_chup": 749,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -392.3920400997551,
+      "lech_p1dir_tru_R1_p95_kW": -288.2508029580423
+     }
+    },
+    "K0_seed5": {
+     "dis": {
+      "n_anh_chup": 530,
+      "khong_kha_thi_R1": 0.02830188679245283,
+      "khong_kha_thi_p1dir": 0.0018867924528301887,
+      "lech_p1dir_tru_R1_trung_vi_kW": -129.74522765147293,
+      "lech_p1dir_tru_R1_p95_kW": 36.011122304954746
+     },
+     "chg": {
+      "n_anh_chup": 670,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -372.0054566485264,
+      "lech_p1dir_tru_R1_p95_kW": -261.1207217458574
+     }
+    },
+    "K0_seed6": {
+     "dis": {
+      "n_anh_chup": 230,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -201.80589070325885,
+      "lech_p1dir_tru_R1_p95_kW": 36.96219098944857
+     },
+     "chg": {
+      "n_anh_chup": 666,
+      "khong_kha_thi_R1": 0.0015015015015015015,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -144.62338462086848,
+      "lech_p1dir_tru_R1_p95_kW": 38.06083659075298
+     }
+    },
+    "K0_seed7": {
+     "dis": {
+      "n_anh_chup": 503,
+      "khong_kha_thi_R1": 0.0437375745526839,
+      "khong_kha_thi_p1dir": 0.0019880715705765406,
+      "lech_p1dir_tru_R1_trung_vi_kW": -164.0487234040184,
+      "lech_p1dir_tru_R1_p95_kW": 32.276038844352314
+     },
+     "chg": {
+      "n_anh_chup": 764,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -377.6395394490508,
+      "lech_p1dir_tru_R1_p95_kW": -309.12526174575333
+     }
+    },
+    "K0_seed8": {
+     "dis": {
+      "n_anh_chup": 457,
+      "khong_kha_thi_R1": 0.06345733041575492,
+      "khong_kha_thi_p1dir": 0.002188183807439825,
+      "lech_p1dir_tru_R1_trung_vi_kW": -113.16920570640508,
+      "lech_p1dir_tru_R1_p95_kW": 37.43742226119105
+     },
+     "chg": {
+      "n_anh_chup": 534,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -387.7949279542253,
+      "lech_p1dir_tru_R1_p95_kW": -236.81912436744804
+     }
+    },
+    "K0_seed9": {
+     "dis": {
+      "n_anh_chup": 513,
+      "khong_kha_thi_R1": 0.005847953216374269,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -115.36215785627735,
+      "lech_p1dir_tru_R1_p95_kW": 33.87868599097911
+     },
+     "chg": {
+      "n_anh_chup": 656,
+      "khong_kha_thi_R1": 0.042682926829268296,
+      "khong_kha_thi_p1dir": 0.009146341463414634,
+      "lech_p1dir_tru_R1_trung_vi_kW": -380.68060912298114,
+      "lech_p1dir_tru_R1_p95_kW": 7.25253538122805
+     }
+    },
+    "K2_seed0": {
+     "dis": {
+      "n_anh_chup": 449,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -266.3007064479485,
+      "lech_p1dir_tru_R1_p95_kW": -95.46036972967714
+     },
+     "chg": {
+      "n_anh_chup": 866,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -323.04532246996064,
+      "lech_p1dir_tru_R1_p95_kW": -77.31207922969398
+     }
+    },
+    "K2_seed1": {
+     "dis": {
+      "n_anh_chup": 503,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -269.8620039356315,
+      "lech_p1dir_tru_R1_p95_kW": 17.3476633529177
+     },
+     "chg": {
+      "n_anh_chup": 792,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -324.31973788487835,
+      "lech_p1dir_tru_R1_p95_kW": -71.63902401048641
+     }
+    },
+    "K2_seed2": {
+     "dis": {
+      "n_anh_chup": 508,
+      "khong_kha_thi_R1": 0.00984251968503937,
+      "khong_kha_thi_p1dir": 0.003937007874015748,
+      "lech_p1dir_tru_R1_trung_vi_kW": -184.1615677737654,
+      "lech_p1dir_tru_R1_p95_kW": 26.448701848764323
+     },
+     "chg": {
+      "n_anh_chup": 799,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -349.3617024442998,
+      "lech_p1dir_tru_R1_p95_kW": -240.58624766743475
+     }
+    },
+    "K2_seed3": {
+     "dis": {
+      "n_anh_chup": 370,
+      "khong_kha_thi_R1": 0.02702702702702703,
+      "khong_kha_thi_p1dir": 0.005405405405405406,
+      "lech_p1dir_tru_R1_trung_vi_kW": -76.37890736595587,
+      "lech_p1dir_tru_R1_p95_kW": 41.07675300467501
+     },
+     "chg": {
+      "n_anh_chup": 579,
+      "khong_kha_thi_R1": 0.0051813471502590676,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -243.37142966673196,
+      "lech_p1dir_tru_R1_p95_kW": 24.769360551155206
+     }
+    },
+    "K2_seed4": {
+     "dis": {
+      "n_anh_chup": 489,
+      "khong_kha_thi_R1": 0.018404907975460124,
+      "khong_kha_thi_p1dir": 0.016359918200409,
+      "lech_p1dir_tru_R1_trung_vi_kW": -121.32085605772127,
+      "lech_p1dir_tru_R1_p95_kW": 28.60274270178828
+     },
+     "chg": {
+      "n_anh_chup": 751,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -392.4531532729505,
+      "lech_p1dir_tru_R1_p95_kW": -288.2806003147949
+     }
+    },
+    "K2_seed5": {
+     "dis": {
+      "n_anh_chup": 513,
+      "khong_kha_thi_R1": 0.017543859649122806,
+      "khong_kha_thi_p1dir": 0.007797270955165692,
+      "lech_p1dir_tru_R1_trung_vi_kW": -135.9568044270532,
+      "lech_p1dir_tru_R1_p95_kW": 33.20540350344728
+     },
+     "chg": {
+      "n_anh_chup": 684,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -373.1501523708554,
+      "lech_p1dir_tru_R1_p95_kW": -260.77337360019834
+     }
+    },
+    "K2_seed6": {
+     "dis": {
+      "n_anh_chup": 244,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -208.2279550255954,
+      "lech_p1dir_tru_R1_p95_kW": 35.92441980031165
+     },
+     "chg": {
+      "n_anh_chup": 645,
+      "khong_kha_thi_R1": 0.0031007751937984496,
+      "khong_kha_thi_p1dir": 0.006201550387596899,
+      "lech_p1dir_tru_R1_trung_vi_kW": -180.18504760624,
+      "lech_p1dir_tru_R1_p95_kW": 38.08057304392128
+     }
+    },
+    "K2_seed7": {
+     "dis": {
+      "n_anh_chup": 496,
+      "khong_kha_thi_R1": 0.05241935483870968,
+      "khong_kha_thi_p1dir": 0.038306451612903226,
+      "lech_p1dir_tru_R1_trung_vi_kW": -163.75550056546894,
+      "lech_p1dir_tru_R1_p95_kW": 32.29338806619738
+     },
+     "chg": {
+      "n_anh_chup": 772,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -376.630893189034,
+      "lech_p1dir_tru_R1_p95_kW": -309.49494652353957
+     }
+    },
+    "K2_seed8": {
+     "dis": {
+      "n_anh_chup": 465,
+      "khong_kha_thi_R1": 0.08172043010752689,
+      "khong_kha_thi_p1dir": 0.02795698924731183,
+      "lech_p1dir_tru_R1_trung_vi_kW": -113.14400945388513,
+      "lech_p1dir_tru_R1_p95_kW": 36.74498073836287
+     },
+     "chg": {
+      "n_anh_chup": 523,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -387.0635250510342,
+      "lech_p1dir_tru_R1_p95_kW": -237.00086924585125
+     }
+    },
+    "K2_seed9": {
+     "dis": {
+      "n_anh_chup": 516,
+      "khong_kha_thi_R1": 0.003875968992248062,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -113.41243321727391,
+      "lech_p1dir_tru_R1_p95_kW": 35.63053930092549
+     },
+     "chg": {
+      "n_anh_chup": 644,
+      "khong_kha_thi_R1": 0.049689440993788817,
+      "khong_kha_thi_p1dir": 0.027950310559006212,
+      "lech_p1dir_tru_R1_trung_vi_kW": -381.1910965236647,
+      "lech_p1dir_tru_R1_p95_kW": 6.786884865384991
+     }
+    }
+   }
+  },
+  "S3": {
+   "rulebased": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 70,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 1.3735938030458215,
+      "lech_p1dir_tru_R1_p95_kW": 21.548895637150462
+     },
+     "chg": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -9.730567071708379,
+      "lech_p1dir_tru_R1_p95_kW": -7.716527852986424
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 70,
+      "khong_kha_thi_R1": 0.014285714285714285,
+      "khong_kha_thi_p1dir": 0.014285714285714285,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.8024088970184096,
+      "lech_p1dir_tru_R1_p95_kW": 28.79032265155657
+     },
+     "chg": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -9.730567071708379,
+      "lech_p1dir_tru_R1_p95_kW": -7.716527852986424
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 70,
+      "khong_kha_thi_R1": 0.014285714285714285,
+      "khong_kha_thi_p1dir": 0.014285714285714285,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.9175964288250213,
+      "lech_p1dir_tru_R1_p95_kW": 22.14626352312206
+     },
+     "chg": {
+      "n_anh_chup": 52,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -25.2051777234974,
+      "lech_p1dir_tru_R1_p95_kW": -25.2051777234974
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 69,
+      "khong_kha_thi_R1": 0.028985507246376812,
+      "khong_kha_thi_p1dir": 0.13043478260869565,
+      "lech_p1dir_tru_R1_trung_vi_kW": -5.076823493083737,
+      "lech_p1dir_tru_R1_p95_kW": 22.40005487473377
+     },
+     "chg": {
+      "n_anh_chup": 52,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -25.2051777234974,
+      "lech_p1dir_tru_R1_p95_kW": -25.2051777234974
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 71,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -6.257589980529502,
+      "lech_p1dir_tru_R1_p95_kW": 25.01887831029802
+     },
+     "chg": {
+      "n_anh_chup": 53,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -25.2051777234974,
+      "lech_p1dir_tru_R1_p95_kW": -25.2051777234974
+     }
+    }
+   },
+   "spreading": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 71,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 1.4156273505792853,
+      "lech_p1dir_tru_R1_p95_kW": 26.983422190531
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 70,
+      "khong_kha_thi_R1": 0.014285714285714285,
+      "khong_kha_thi_p1dir": 0.014285714285714285,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.819961647491823,
+      "lech_p1dir_tru_R1_p95_kW": 30.363011628637278
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 70,
+      "khong_kha_thi_R1": 0.014285714285714285,
+      "khong_kha_thi_p1dir": 0.014285714285714285,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.7711927833383783,
+      "lech_p1dir_tru_R1_p95_kW": 28.052671198249577
+     },
+     "chg": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -24.353711066677533,
+      "lech_p1dir_tru_R1_p95_kW": -24.353711066677533
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 70,
+      "khong_kha_thi_R1": 0.02857142857142857,
+      "khong_kha_thi_p1dir": 0.12857142857142856,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.829676771236606,
+      "lech_p1dir_tru_R1_p95_kW": 27.32625339222862
+     },
+     "chg": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -24.353711066677533,
+      "lech_p1dir_tru_R1_p95_kW": -24.353711066677533
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 71,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -6.263212342927034,
+      "lech_p1dir_tru_R1_p95_kW": 25.01268667517897
+     },
+     "chg": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -24.45250384620772,
+      "lech_p1dir_tru_R1_p95_kW": -24.45250384620772
+     }
+    }
+   },
+   "mpc": {
+    "UA": {
+     "dis": {
+      "n_anh_chup": 187,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 1.4966286651923042,
+      "lech_p1dir_tru_R1_p95_kW": 34.9438714554348
+     },
+     "chg": {
+      "n_anh_chup": 7,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -7.687861700558017,
+      "lech_p1dir_tru_R1_p95_kW": -6.163830918242412
+     }
+    },
+    "K0": {
+     "dis": {
+      "n_anh_chup": 181,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.016574585635359115,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.2689833544003193,
+      "lech_p1dir_tru_R1_p95_kW": 26.978805904936877
+     },
+     "chg": {
+      "n_anh_chup": 7,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -7.687861700558017,
+      "lech_p1dir_tru_R1_p95_kW": -6.163830918242412
+     }
+    },
+    "K1": {
+     "dis": {
+      "n_anh_chup": 180,
+      "khong_kha_thi_R1": 0.005555555555555556,
+      "khong_kha_thi_p1dir": 0.027777777777777776,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.7059788373812381,
+      "lech_p1dir_tru_R1_p95_kW": 17.504033493010972
+     },
+     "chg": {
+      "n_anh_chup": 22,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -35.292810213750585,
+      "lech_p1dir_tru_R1_p95_kW": -25.237700594439747
+     }
+    },
+    "K2": {
+     "dis": {
+      "n_anh_chup": 178,
+      "khong_kha_thi_R1": 0.03932584269662921,
+      "khong_kha_thi_p1dir": 0.10112359550561797,
+      "lech_p1dir_tru_R1_trung_vi_kW": -3.2439461407718255,
+      "lech_p1dir_tru_R1_p95_kW": 16.684581700816448
+     },
+     "chg": {
+      "n_anh_chup": 22,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -35.292810213750585,
+      "lech_p1dir_tru_R1_p95_kW": -25.237700594439747
+     }
+    },
+    "oracle": {
+     "dis": {
+      "n_anh_chup": 200,
+      "khong_kha_thi_R1": 0.005,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.0856756276828605,
+      "lech_p1dir_tru_R1_p95_kW": 19.289609749247283
+     },
+     "chg": {
+      "n_anh_chup": 18,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -32.44116207309317,
+      "lech_p1dir_tru_R1_p95_kW": -25.382476837029635
+     }
+    }
+   },
+   "rl": {
+    "UA_seed0": {
+     "dis": {
+      "n_anh_chup": 11,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 22.926015644207837,
+      "lech_p1dir_tru_R1_p95_kW": 49.92490693981557
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed1": {
+     "dis": {
+      "n_anh_chup": 34,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 1.2145388475835404,
+      "lech_p1dir_tru_R1_p95_kW": 42.40094896085836
+     },
+     "chg": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -10.743807153566024,
+      "lech_p1dir_tru_R1_p95_kW": -10.743807153566024
+     }
+    },
+    "UA_seed2": {
+     "dis": {
+      "n_anh_chup": 9,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 10.10284220946832,
+      "lech_p1dir_tru_R1_p95_kW": 41.26181833519383
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed3": {
+     "dis": {
+      "n_anh_chup": 3,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 23.90422976360503,
+      "lech_p1dir_tru_R1_p95_kW": 29.187482426166117
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed4": {
+     "dis": {
+      "n_anh_chup": 18,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 2.1277233280652155,
+      "lech_p1dir_tru_R1_p95_kW": 41.55959214124804
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed5": {
+     "dis": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.5636991144371848,
+      "lech_p1dir_tru_R1_p95_kW": -1.5636991144371848
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed6": {
+     "dis": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.530804946553502,
+      "lech_p1dir_tru_R1_p95_kW": 40.55443917674083
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed7": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed8": {
+     "dis": {
+      "n_anh_chup": 4,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 16.217944331389305,
+      "lech_p1dir_tru_R1_p95_kW": 32.283137363329814
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "UA_seed9": {
+     "dis": {
+      "n_anh_chup": 1,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 35.922710411585854,
+      "lech_p1dir_tru_R1_p95_kW": 35.922710411585854
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed0": {
+     "dis": {
+      "n_anh_chup": 7,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 10.251059532187725,
+      "lech_p1dir_tru_R1_p95_kW": 44.735612742915734
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed1": {
+     "dis": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 30.844095758327995,
+      "lech_p1dir_tru_R1_p95_kW": 45.81986969270233
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed2": {
+     "dis": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 26.658193278325314,
+      "lech_p1dir_tru_R1_p95_kW": 49.30015480904784
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed3": {
+     "dis": {
+      "n_anh_chup": 2,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.719933984657928,
+      "lech_p1dir_tru_R1_p95_kW": 23.426222099791588
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed4": {
+     "dis": {
+      "n_anh_chup": 4,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -2.833618214391251,
+      "lech_p1dir_tru_R1_p95_kW": 12.317864871586345
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed5": {
+     "dis": {
+      "n_anh_chup": 5,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 30.25462240538826,
+      "lech_p1dir_tru_R1_p95_kW": 33.18136319050639
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed6": {
+     "dis": {
+      "n_anh_chup": 20,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 27.3006240479545,
+      "lech_p1dir_tru_R1_p95_kW": 53.204047429261244
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed7": {
+     "dis": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.06666666666666667,
+      "lech_p1dir_tru_R1_trung_vi_kW": -0.07550300121971532,
+      "lech_p1dir_tru_R1_p95_kW": 35.45362821053711
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed8": {
+     "dis": {
+      "n_anh_chup": 41,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.04878048780487805,
+      "lech_p1dir_tru_R1_trung_vi_kW": -1.0612724149822839,
+      "lech_p1dir_tru_R1_p95_kW": 29.82865370450463
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K1_seed9": {
+     "dis": {
+      "n_anh_chup": 5,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 16.75119702788305,
+      "lech_p1dir_tru_R1_p95_kW": 43.85977685464127
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed0": {
+     "dis": {
+      "n_anh_chup": 35,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -5.136253256936868,
+      "lech_p1dir_tru_R1_p95_kW": 30.362241480765466
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed1": {
+     "dis": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 13.702484490953907,
+      "lech_p1dir_tru_R1_p95_kW": 41.67704128833168
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed2": {
+     "dis": {
+      "n_anh_chup": 14,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 20.66283708447898,
+      "lech_p1dir_tru_R1_p95_kW": 40.091697759823376
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed3": {
+     "dis": {
+      "n_anh_chup": 6,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 6.448354565839651,
+      "lech_p1dir_tru_R1_p95_kW": 38.896858176596425
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed4": {
+     "dis": {
+      "n_anh_chup": 7,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 29.316557681992577,
+      "lech_p1dir_tru_R1_p95_kW": 45.344945319562356
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed5": {
+     "dis": {
+      "n_anh_chup": 6,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 6.577169274369325,
+      "lech_p1dir_tru_R1_p95_kW": 42.05760995066768
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed6": {
+     "dis": {
+      "n_anh_chup": 22,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -5.44471274040805,
+      "lech_p1dir_tru_R1_p95_kW": 14.216194054397553
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed7": {
+     "dis": {
+      "n_anh_chup": 8,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 19.885563816159305,
+      "lech_p1dir_tru_R1_p95_kW": 31.304899481147434
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed8": {
+     "dis": {
+      "n_anh_chup": 2,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 14.718369353968214,
+      "lech_p1dir_tru_R1_p95_kW": 14.795125202886938
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "oracle_seed9": {
+     "dis": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed0": {
+     "dis": {
+      "n_anh_chup": 7,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 10.251059532187725,
+      "lech_p1dir_tru_R1_p95_kW": 44.731312275121105
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed1": {
+     "dis": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 30.844095758327995,
+      "lech_p1dir_tru_R1_p95_kW": 45.81986969270233
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed2": {
+     "dis": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 26.658193278325314,
+      "lech_p1dir_tru_R1_p95_kW": 49.30015480904784
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed3": {
+     "dis": {
+      "n_anh_chup": 2,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.719933984657928,
+      "lech_p1dir_tru_R1_p95_kW": 23.426222099791588
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed4": {
+     "dis": {
+      "n_anh_chup": 4,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": -2.9355048866948152,
+      "lech_p1dir_tru_R1_p95_kW": 12.460577924804294
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed5": {
+     "dis": {
+      "n_anh_chup": 5,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 30.25462240538826,
+      "lech_p1dir_tru_R1_p95_kW": 33.18136319050639
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed6": {
+     "dis": {
+      "n_anh_chup": 20,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 27.3006240479545,
+      "lech_p1dir_tru_R1_p95_kW": 53.20446045004448
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed7": {
+     "dis": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.06666666666666667,
+      "lech_p1dir_tru_R1_trung_vi_kW": -0.15233020667025698,
+      "lech_p1dir_tru_R1_p95_kW": 35.44786789068174
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed8": {
+     "dis": {
+      "n_anh_chup": 41,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.04878048780487805,
+      "lech_p1dir_tru_R1_trung_vi_kW": -0.9547418354169963,
+      "lech_p1dir_tru_R1_p95_kW": 29.82865370450463
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K0_seed9": {
+     "dis": {
+      "n_anh_chup": 5,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.2,
+      "lech_p1dir_tru_R1_trung_vi_kW": 16.75119702788305,
+      "lech_p1dir_tru_R1_p95_kW": 43.85977685464127
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed0": {
+     "dis": {
+      "n_anh_chup": 7,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 10.251059532187725,
+      "lech_p1dir_tru_R1_p95_kW": 44.21594421573211
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed1": {
+     "dis": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.11764705882352941,
+      "khong_kha_thi_p1dir": 0.11764705882352941,
+      "lech_p1dir_tru_R1_trung_vi_kW": 30.844095758327995,
+      "lech_p1dir_tru_R1_p95_kW": 45.81986969270233
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed2": {
+     "dis": {
+      "n_anh_chup": 17,
+      "khong_kha_thi_R1": 0.058823529411764705,
+      "khong_kha_thi_p1dir": 0.058823529411764705,
+      "lech_p1dir_tru_R1_trung_vi_kW": 26.658193278325314,
+      "lech_p1dir_tru_R1_p95_kW": 51.79917482234504
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed3": {
+     "dis": {
+      "n_anh_chup": 2,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 12.719933984657928,
+      "lech_p1dir_tru_R1_p95_kW": 23.426222099791588
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed4": {
+     "dis": {
+      "n_anh_chup": 4,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.25,
+      "lech_p1dir_tru_R1_trung_vi_kW": -3.8130230031576247,
+      "lech_p1dir_tru_R1_p95_kW": 18.93776287854042
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed5": {
+     "dis": {
+      "n_anh_chup": 5,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 30.25462240538826,
+      "lech_p1dir_tru_R1_p95_kW": 33.18136319050639
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed6": {
+     "dis": {
+      "n_anh_chup": 19,
+      "khong_kha_thi_R1": 0.0,
+      "khong_kha_thi_p1dir": 0.0,
+      "lech_p1dir_tru_R1_trung_vi_kW": 26.977245360087693,
+      "lech_p1dir_tru_R1_p95_kW": 51.68093461905518
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed7": {
+     "dis": {
+      "n_anh_chup": 15,
+      "khong_kha_thi_R1": 0.4,
+      "khong_kha_thi_p1dir": 0.4,
+      "lech_p1dir_tru_R1_trung_vi_kW": -3.2696662896847783,
+      "lech_p1dir_tru_R1_p95_kW": 40.55960489126906
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed8": {
+     "dis": {
+      "n_anh_chup": 41,
+      "khong_kha_thi_R1": 0.2926829268292683,
+      "khong_kha_thi_p1dir": 0.34146341463414637,
+      "lech_p1dir_tru_R1_trung_vi_kW": -4.3770070477064,
+      "lech_p1dir_tru_R1_p95_kW": 29.82865370450463
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    },
+    "K2_seed9": {
+     "dis": {
+      "n_anh_chup": 5,
+      "khong_kha_thi_R1": 0.2,
+      "khong_kha_thi_p1dir": 0.2,
+      "lech_p1dir_tru_R1_trung_vi_kW": 16.75119702788305,
+      "lech_p1dir_tru_R1_p95_kW": 43.85977685464127
+     },
+     "chg": {
+      "n_anh_chup": 0,
+      "khong_kha_thi_R1": NaN,
+      "khong_kha_thi_p1dir": NaN,
+      "lech_p1dir_tru_R1_trung_vi_kW": NaN,
+      "lech_p1dir_tru_R1_p95_kW": NaN
+     }
+    }
+   }
+  }
+ },
+ "so_lan_R1": 104475,
+ "giay": 12054.0898706913
+}

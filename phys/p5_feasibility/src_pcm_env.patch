@@ -1,0 +1,251 @@
+diff --git a/src/environment/pcm_env.py b/src/environment/pcm_env.py
+--- a/src/environment/pcm_env.py
++++ b/src/environment/pcm_env.py
+@@ -1,3 +1,5 @@
++import math
++
+ import numpy as np
+ import gymnasium as gym
+ from gymnasium import spaces
+@@ -13,6 +15,13 @@
+ # so do, khong them chieu; O1a/b/c them nhu ban oracle.
+ OBS_SENSOR_EXTRA = {None: 0, 'O0': 0, 'O1a': 5, 'O1b': 7, 'O1c': 9}
+ EPS_P_FRAC = 0.01   # dung sai kha thi theo chieu = 1 % P_max cua chieu (GIAO_THUC_EXP4_V3 muc 3)
++# P5 (docs/phys/P5_lop_kha_thi.md muc 7, 11). UA theo chieu cua plant `p1_dir`, W/(m2 K) theo h_f — P1 Q1-b (UA_B_LOCK, khong cuong buc).
++P5_UA_DIR_W_M2K = {1000.0: {'dis': 180.2, 'chg': 260.1}, 500.0: {'dis': 158.2, 'chg': 217.8}}
++P5_GUARD_HF = 1000.0          # lan can 'sop' luon dung UA* khoa o h_f 1000, ke ca khi plant_hf = 500 (do nhay)
++# L-Tang (NHAT_KY 187): tran xa hang min(P_xa,max, E_band / 3 h); toc do nap giam theo nang luong da tru — bai goc chi cho mot diem
++# (80 % tru -> 60 % toc do), xap xi TUYEN TINH qua (SoC 0; 1) va (0,8; 0,6), cat trong [0; 1].
++P5_TANG_HOURS = 3.0
++P5_TANG_CHG = ((0.0, 1.0), (0.8, 0.6))
+ 
+ OBS_DIM = 12
+ # VUNG CHET HANH DONG — hang so DUY NHAT cua he. Truoc 29/09, so 0,01 nam rai rac trong
+@@ -223,6 +232,47 @@
+         self.diag_unmet_path = config.get('diag_unmet_path', None)
+         if self.diag_unmet and not self.diag_unmet_path:
+             raise ValueError('diag_unmet can diag_unmet_path')
++        # P5 (docs/phys/P5_lop_kha_thi.md muc 7, 11; NHAT_KY 208). MAC DINH TAT -> y het v3 / P4.
++        # plant_ua: None = tran cong suat cap theo UA danh dinh (nhu cu); 'p1_dir' = s * UA_dir,d * dT(T_hx that), UA theo chieu tu P1.
++        # Chi doi _dispatch, _discharge_power, hai bo dem vuot tran THAT va _projection_limits; P_phys_max (cong thuc thiet ke danh
++        # dinh, MPC nhan dang mo hinh tu day) GIU NGUYEN.
++        self.plant_ua = config.get('plant_ua', None)
++        if self.plant_ua not in (None, 'p1_dir'):
++            raise ValueError(f"plant_ua khong biet: {self.plant_ua}")
++        self.plant_hf = float(config.get('plant_hf', 1000.0))
++        if self.plant_ua and self.plant_hf not in P5_UA_DIR_W_M2K:
++            raise ValueError(f"plant_hf khong co UA theo chieu: {self.plant_hf}")
++        if self.plant_ua:
++            self._ua_dir_plant = {d: w * self.A_total * self.hx_area_scale for d, w in P5_UA_DIR_W_M2K[self.plant_hf].items()}
++        self._ua_guard = {d: w * self.A_total * self.hx_area_scale for d, w in P5_UA_DIR_W_M2K[P5_GUARD_HF].items()}
++        # guard_mode: None = L-UA (nhu cu); 'sop' = UA*_d * dT(T_hx uoc luong) - q_d; 'tang' = tran kieu Tang; 'oracle' = tran THAT cua plant.
++        # guard_q = {d: kW | None} (None -> chieu do dung L-UA); guard_aci = {alpha, gamma, scores: {d: [...]}, alpha_t: {d} | None} (K2).
++        self.guard_mode = config.get('guard_mode', None)
++        if self.guard_mode not in (None, 'tang', 'sop', 'oracle'):
++            raise ValueError(f"guard_mode khong biet: {self.guard_mode}")
++        if self.guard_mode in ('tang', 'sop') and not self.obs_sensor:
++            raise ValueError("guard_mode 'tang' / 'sop' can obs_sensor (tran tinh tu trang thai uoc luong)")
++        if self.guard_mode and self.guard_source == 'true':
++            raise ValueError('guard_mode va guard_source khong dung chung')
++        gq = config.get('guard_q') or {}
++        self.guard_q = {d: (None if gq.get(d) is None else float(gq[d])) for d in ('dis', 'chg')}
++        aci = config.get('guard_aci')
++        self._aci = None
++        if aci:
++            if self.guard_mode != 'sop':
++                raise ValueError("guard_aci can guard_mode 'sop'")
++            at = aci.get('alpha_t') or {}
++            self._aci = {'alpha': float(aci['alpha']), 'gamma': float(aci['gamma']),
++                         'e': {d: np.sort(np.asarray(aci['scores'][d], dtype=float)) for d in ('dis', 'chg')},
++                         'alpha_t': {d: float(at.get(d, aci['alpha'])) for d in ('dis', 'chg')}}
++            if min(v.size for v in self._aci['e'].values()) == 0:
++                raise ValueError('guard_aci can tap diem khong rong o ca hai chieu')
++        # step_log: CHI GHI CHEP -> self.last_step_log sau moi buoc (lenh vao _dispatch, tran lan can, tran plant, cong suat thuc cap, vi pham do duoc, q).
++        self.step_log = bool(config.get('step_log', False))
++        self.last_step_log = None
++        self._last_pbar = (float('nan'), float('nan'))
++        self._est_pbar = (float('nan'), float('nan'))
++        self._q_used = {'dis': None, 'chg': None}
+         self.obs_dim = OBS_DIM + OBS_ORACLE_EXTRA[self.obs_oracle] + OBS_SENSOR_EXTRA[self.obs_sensor]
+         self.frame_stack = config.get('frame_stack', 1)
+         self.observation_space = spaces.Box(
+@@ -330,8 +380,9 @@
+         a_step_chg = self.P_charge_max * 1000.0 * self.dt / max(E_band, 1e-9)
+         room_dis = max(0.0, SoC_dis - self.soc_min - margin)
+         room_chg = max(0.0, self.soc_max - SoC_chg - margin)
+-        dis_max = min(room_dis / a_step_dis, f['P_phys_dis'] / max(self.P_discharge_max, 1e-9))
+-        chg_max = min(room_chg / a_step_chg, f['P_phys_chg'] / max(self.P_charge_max, 1e-9))
++        p_dis, p_chg = self._guard_ceilings(f, SoC, E_band)
++        dis_max = min(room_dis / a_step_dis, p_dis / max(self.P_discharge_max, 1e-9))
++        chg_max = min(room_chg / a_step_chg, p_chg / max(self.P_charge_max, 1e-9))
+         if self.b1_kappa is not None:
+             inn = est.last_innov
+             d = float(np.sqrt(inn['d2'])) if inn is not None else 0.0
+@@ -340,24 +391,82 @@
+             dis_max, chg_max = g * min(1.0, dis_max), g * min(1.0, chg_max)
+         return dis_max, chg_max, f['T_avg'] <= self.T_min_safe
+ 
++    def _guard_ceilings(self, f, SoC, E_band):
++        """Tran cong suat cua lan can tu trang thai UOC LUONG, kW (P5). guard_mode None -> P_phys cua UKF (L-UA, y het v3)."""
++        p_dis, p_chg = f['P_phys_dis'], f['P_phys_chg']
++        if self.guard_mode == 'sop':
++            nom = self._est.nom
++            dT = {'dis': max(0.0, nom['T_return'] - f['T_hx']), 'chg': max(0.0, f['T_hx'] - nom['T_chiller'])}
++            out = {}
++            for d, p_ua in (('dis', p_dis), ('chg', p_chg)):
++                q = self._guard_q_now(d)
++                self._q_used[d] = q
++                out[d] = p_ua if q is None else max(0.0, self._ua_guard[d] / 1000.0 * dT[d] - q)
++            p_dis, p_chg = out['dis'], out['chg']
++        elif self.guard_mode == 'tang':
++            p_dis = min(self.P_discharge_max, E_band / (P5_TANG_HOURS * 3600.0) / 1000.0)
++            (s0, g0), (s1, g1) = P5_TANG_CHG
++            p_chg = self.P_charge_max * min(1.0, max(0.0, g0 + (g1 - g0) * (SoC - s0) / (s1 - s0)))
++        self._est_pbar = (p_dis, p_chg)
++        return p_dis, p_chg
++
++    def _guard_q_now(self, d):
++        if self._aci is None:
++            return self.guard_q[d]
++        a, e = self._aci['alpha_t'][d], self._aci['e'][d]
++        if a <= 0.0:
++            return float(e[-1])
++        if a >= 1.0:
++            return float(e[0])
++        k = math.ceil((e.size + 1) * (1.0 - a))
++        return float(e[min(max(k, 1), e.size) - 1])
++
++    @property
++    def guard_aci_state(self):
++        return None if self._aci is None else dict(self._aci['alpha_t'])
++
+     def _guard_limits(self):
+-        if self.obs_sensor and self.guard_source != 'true':
+-            return self._projection_limits_est()
+-        return self._projection_limits()
++        if self.guard_mode == 'oracle' or not (self.obs_sensor and self.guard_source != 'true'):
++            lim = self._projection_limits()
++            if self.step_log:
++                self._last_pbar = (self.P_plant_max('discharge'), self.P_plant_max('charge'))
++            return lim
++        lim = self._projection_limits_est()
++        if self.step_log:
++            self._last_pbar = self._est_pbar
++        return lim
++
++    def _p5_after_dispatch(self, a, cooling_load, disp):
++        """Sau _dispatch, TRUOC pcm.step (trang thai van la trang thai dau buoc). Vi pham DO DUOC (dong ho nang luong): lenh theo chieu d
++        (ngoai vung chet, da cat theo tai) - cong suat thuc cap > eps_P. Cap nhat ACI; ghi last_step_log. Khong doi vat ly."""
++        cmd = {'dis': min(a * self.P_discharge_max, cooling_load) if a > ACTION_DEADBAND else None,
++               'chg': abs(a) * self.P_charge_max if a < -ACTION_DEADBAND else None}
++        dl = {'dis': disp['P_discharge'], 'chg': disp['P_charge']}
++        v = {}
++        for d, pm in (('dis', self.P_discharge_max), ('chg', self.P_charge_max)):
++            v[d] = None if cmd[d] is None else bool(cmd[d] - dl[d] > EPS_P_FRAC * pm)
++            if self._aci is not None and v[d] is not None:
++                self._aci['alpha_t'][d] = self._aci['alpha_t'][d] + self._aci['gamma'] * (self._aci['alpha'] - float(v[d]))
++        if self.step_log:
++            pb = self._last_pbar if self.safety_projection else (float('nan'), float('nan'))
++            self.last_step_log = {'a_final': float(a), 'Pbar_dis': float(pb[0]), 'Pbar_chg': float(pb[1]),
++                                  'S_dis': self.P_plant_max('discharge'), 'S_chg': self.P_plant_max('charge'),
++                                  'P_del_dis': float(dl['dis']), 'P_del_chg': float(dl['chg']), 'load': float(cooling_load),
++                                  'v_dis': v['dis'], 'v_chg': v['chg'], 'q_dis': self._q_used['dis'], 'q_chg': self._q_used['chg']}
+ 
+     def _count_pphys_tol(self, a, cooling_load, bypass_deadband=False):
+         """p_phys_excess_*_tol (GIAO_THUC_EXP4_V3 muc 3): lenh DA THUC THI vuot tran truyen nhiet THAT qua dung sai theo chieu
+         eps_P = 1 % P_max cua chieu. Chi ghi chep; ham thuan."""
+         idx, _vol = self._hx_geometry()
+         T_hx = float(np.mean(self.pcm.T[idx]))
+-        ua = self.UA_hx() / 1000.0
++        ua, ua_c = self._ua_plant('dis') / 1000.0, self._ua_plant('chg') / 1000.0
+         if a > (0.0 if bypass_deadband else ACTION_DEADBAND):
+             d = 'dis'
+             ex = min(a * self.P_discharge_max, cooling_load) - ua * max(0.0, self.T_return - T_hx) \
+                 - EPS_P_FRAC * self.P_discharge_max
+         elif a < -ACTION_DEADBAND:
+             d = 'chg'
+-            ex = abs(a) * self.P_charge_max - ua * max(0.0, T_hx - self.T_chiller) - EPS_P_FRAC * self.P_charge_max
++            ex = abs(a) * self.P_charge_max - ua_c * max(0.0, T_hx - self.T_chiller) - EPS_P_FRAC * self.P_charge_max
+         else:
+             return
+         if ex > 0.0:
+@@ -725,6 +834,20 @@
+         _, vol_hx = self._hx_geometry()
+         return self.h_eff * vol_hx * self.hx_area_scale
+ 
++    def _ua_plant(self, d):
++        """UA cua PLANT theo chieu, W/K: mac dinh = UA_hx() (y het v3); 'p1_dir' = UA_dir,d * A * hx_area_scale (P5)."""
++        if self.plant_ua is None:
++            return self.UA_hx()
++        return self._ua_dir_plant[d]
++
++    def P_plant_max(self, mode='discharge'):
++        """Tran cong suat cap THAT cua plant o trang thai hien tai, kW (= P_phys_max khi plant_ua = None)."""
++        idx, _ = self._hx_geometry()
++        T_hx = float(np.mean(self.pcm.T[idx]))
++        if mode == 'discharge':
++            return self._ua_plant('dis') * max(0.0, self.T_return - T_hx) / 1000.0
++        return self._ua_plant('chg') * max(0.0, T_hx - self.T_chiller) / 1000.0
++
+     def P_phys_max(self, mode='discharge'):
+         """Tran cong suat do TRAO DOI NHIET o trang thai hien tai, kW (chua xet tran thiet bi)."""
+         idx, _ = self._hx_geometry()
+@@ -753,7 +876,7 @@
+             return 0.0
+         idx, _vol = self._hx_geometry()
+         T_hx = float(np.mean(self.pcm.T[idx]))
+-        P_phys = self.UA_hx() * max(0.0, self.T_return - T_hx) / 1000.0
++        P_phys = self._ua_plant('dis') * max(0.0, self.T_return - T_hx) / 1000.0
+         return float(min(action_val * self.P_discharge_max, P_phys, cooling_load))
+ 
+     def _count_v_raw(self, a_raw, proj_limits=None):
+@@ -780,9 +903,8 @@
+         """
+         idx, _vol = self._hx_geometry()
+         T_hx = float(np.mean(self.pcm.T[idx]))
+-        ua = self.UA_hx() / 1000.0
+-        p_dis = ua * max(0.0, self.T_return - T_hx)
+-        p_chg = ua * max(0.0, T_hx - self.T_chiller)
++        p_dis = self._ua_plant('dis') / 1000.0 * max(0.0, self.T_return - T_hx)
++        p_chg = self._ua_plant('chg') / 1000.0 * max(0.0, T_hx - self.T_chiller)
+         for tag, a in (('raw', a_raw), ('proj', a_soc)):
+             if a > ACTION_DEADBAND:
+                 d, excess = 'dis', min(a * self.P_discharge_max, cooling_load) - p_dis
+@@ -803,7 +925,7 @@
+ 
+         grid_charge = 0.0
+         if action_val < -ACTION_DEADBAND:
+-            P_phys = self.UA_hx() * max(0.0, T_hx - self.T_chiller) / 1000.0
++            P_phys = self._ua_plant('chg') * max(0.0, T_hx - self.T_chiller) / 1000.0
+             if self.plant_topology == 'dedicated_ice':
+                 # May lam da rieng: tai truc tiep van o chiller nen (COP_direct), be nap boi may
+                 # rieng co cong suat P_charge_max (da xet derating trong dinh muc cua no).
+@@ -825,7 +947,7 @@
+             chiller_thermal = direct + P_charge
+             delivered = direct
+         elif action_val > (0.0 if bypass_deadband else ACTION_DEADBAND):
+-            P_phys = self.UA_hx() * max(0.0, self.T_return - T_hx) / 1000.0
++            P_phys = self._ua_plant('dis') * max(0.0, self.T_return - T_hx) / 1000.0
+             P_discharge = min(action_val * self.P_discharge_max, P_phys, cooling_load)
+             out['P_discharge'] = P_discharge
+             out['Q_source'] = self._hx_source(P_discharge) + self._ambient_source()
+@@ -929,6 +1051,8 @@
+         # P_int_actual > P_gap va pha dang thuc kiem toan E_gap = E_int_actual + E_unmet.
+         self._count_pphys_tol(action_val, cooling_load, bypass_deadband=supervisor_on)
+         disp = self._dispatch(action_val, cooling_load, bypass_deadband=supervisor_on)
++        if self.step_log or self._aci is not None:
++            self._p5_after_dispatch(action_val, cooling_load, disp)
+         # CAN THIEP THUC TE = cong suat xa THEM so voi muc policy tu ra lenh. Khac `p_gap`: phan
+         # supervisor doi hoi co the vuot kha nang vat ly hoac vuot mien SoC.
+         p_int_actual = max(0.0, disp['P_discharge'] - p_dis_policy)
+@@ -1137,8 +1261,8 @@
+         a_step_chg = self.P_charge_max * 1000.0 * self.dt / max(E_band, 1e-9)
+         room_dis = max(0.0, SoC_dis - self.soc_min - margin)
+         room_chg = max(0.0, self.soc_max - SoC_chg - margin)
+-        P_phys_chg = self.UA_hx() * max(0.0, T_hx - self.T_chiller) / 1000.0
+-        P_phys_dis = self.UA_hx() * max(0.0, self.T_return - T_hx) / 1000.0
++        P_phys_chg = self._ua_plant('chg') * max(0.0, T_hx - self.T_chiller) / 1000.0
++        P_phys_dis = self._ua_plant('dis') * max(0.0, self.T_return - T_hx) / 1000.0
+         dis_max = min(room_dis / a_step_dis, P_phys_dis / max(self.P_discharge_max, 1e-9))
+         chg_max = min(room_chg / a_step_chg, P_phys_chg / max(self.P_charge_max, 1e-9))
+         return dis_max, chg_max, T_avg <= self.T_min_safe

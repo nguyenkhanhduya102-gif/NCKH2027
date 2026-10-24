@@ -1,0 +1,35 @@
+{
+  "base_config": {
+    "dt": "120.0",
+    "episode_hours": "24",
+    "n_modules": "47",
+    "module_volume": "0.27",
+    "P_max": "230.0",
+    "P_discharge_max": "230.0",
+    "P_charge_max": "195.0",
+    "P_chiller_max": "650.0",
+    "COP_direct": "2.96",
+    "COP_charge": "2.17",
+    "chiller_ice_capacity_factor": "0.7",
+    "plant_topology": "dedicated_ice",
+    "pcm_nodes": "30",
+    "cell_thickness": "0.025",
+    "h_eff": "30000.0",
+    "floor_area": "11345.0",
+    "ua_per_area": "0.96",
+    "mass_per_area": "120000.0",
+    "w_int": "20.0",
+    "w_unmet": "5.0",
+    "service_supervisor": "True",
+    "material": "water",
+    "physics_weight": "0.1",
+    "frame_stack": "8",
+    "residual_source": "reduced"
+  },
+  "source_sha256": {
+    "src/agents/env_config.py": "3025b7b2e58a0991af7e8115a5befd290da5daba1c2edf72fbc99f8ef1ee49b3",
+    "src/evaluate.py": "fd0a47e660b2d1eaeae3bb0d4682c6f2a8da61d0b6b09f2432d249728db67159",
+    "src/digital_twin/pcm_model.py": "32c5fe71d2ef1122820140a19a960b998f8afa191bf7ca98147435efbb68b4c3",
+    "src/environment/pcm_env.py": "ebc311dcac448f8d1eb00d8352a8bb522c3963e190fee033686b99724bfc11f9"
+  }
+}

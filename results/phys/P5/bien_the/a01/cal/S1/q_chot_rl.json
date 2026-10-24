@@ -1,0 +1,532 @@
+{
+ "alpha": 0.01,
+ "K1_theo_seed": {
+  "0": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "1": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "2": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "3": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "4": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "5": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "6": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "7": {
+   "q": {
+    "dis": 47.44279266245792,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "khong_du_mau"
+   }
+  },
+  "8": {
+   "q": {
+    "dis": 33.17952503011222,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "khong_du_mau"
+   }
+  },
+  "9": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  }
+ },
+ "gop": {
+  "dis": {
+   "q": 43.00903240292149,
+   "n": 903,
+   "n_ngay": 29,
+   "du_mau": true
+  },
+  "chg": {
+   "q": NaN,
+   "n": 0,
+   "n_ngay": 0,
+   "du_mau": false
+  }
+ },
+ "chuoi": {
+  "0": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "1": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "2": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "3": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "4": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 53.998879167640666,
+       "n": 215,
+       "n_ngay": 13,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "5": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 18.961302755857787,
+       "n": 14,
+       "n_ngay": 2,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "6": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "7": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 47.44279266245792,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 47.44279266245792,
+       "n": 327,
+       "n_ngay": 15,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 25.60916540260976,
+      "chg": 0.0
+     }
+    },
+    {
+     "q": {
+      "dis": 47.44279266245792,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 47.44279266245792,
+       "n": 338,
+       "n_ngay": 15,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 2
+  },
+  "8": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 33.23596415184059,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 33.23596415184059,
+       "n": 329,
+       "n_ngay": 18,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 11.402336891992434,
+      "chg": 0.0
+     }
+    },
+    {
+     "q": {
+      "dis": 33.17952503011222,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 33.17952503011222,
+       "n": 336,
+       "n_ngay": 18,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.056439121728374175,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 2
+  },
+  "9": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.833627259848157,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  }
+ },
+ "git_hash": "ed98af1",
+ "src_tag": "pcrl-v3-p5",
+ "fingerprint": "568f49aaed053486"
+}

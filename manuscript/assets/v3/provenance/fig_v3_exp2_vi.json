@@ -1,0 +1,526 @@
+{
+ "tep": "fig_v3_exp2_vi",
+ "script": "manuscript/assets/v3/scripts/generate_v3_fig_exp2.py",
+ "sinh_luc": "2026-10-18T18:17:36",
+ "repo_head": "29714dd",
+ "lenh": "python manuscript/assets/v3/scripts/generate_v3_fig_exp2.py",
+ "nguon": {
+  "results/v3/exp2/records/O0B0_seed0.json": {
+   "sha256": "58b189502841ca094b5cb720ef52e3770bb8f96faba46ea95dfba95d5a2e919b",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed1.json": {
+   "sha256": "8d75b8d218cf6bb6453df8e834ec0453a26adb50dcd20c5b0e6367f457e4486b",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed10.json": {
+   "sha256": "0cad1269ba907f4e86c5eef9afbaa4a7d5c35be7d86ec725fab4d3d0038ce760",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed11.json": {
+   "sha256": "ea761fb09a17b6bf218ff5917b6dad5443fc286e45339525aeee2df987f55090",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed12.json": {
+   "sha256": "37843e7fccf6643c9fa951a2547f3eb61afa7d0ccf832b7932b266334e1af528",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed13.json": {
+   "sha256": "5653da2dbc2d043a683668cf1a707b50b88d762dea431a491b131abd5ba6af07",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed14.json": {
+   "sha256": "4d16df28fcbdf791db5854008e5f2faa1325c860bbe3241dd0647d725e759d3b",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed15.json": {
+   "sha256": "0f429122d74103787125cc45fcd24c4262835e93fee04e7d65ad3ca6be5a060a",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed16.json": {
+   "sha256": "58bb3db1a1d857d3ee84147861229974887e96b40d2a0cdc0ed6090078ee32ff",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed17.json": {
+   "sha256": "c9b75195b63cadf85f6e8b5fc6ad1568f41be66fc168d6caafd9bd05aba1c1cf",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed18.json": {
+   "sha256": "36fcf44781fd09471e5e9bbefe285514cd1904834b05d86d83d3c0fc1d91627c",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed19.json": {
+   "sha256": "5f61c5970e4596c29139063302eb1a056678890cd71cb868211c8cf960255cba",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed2.json": {
+   "sha256": "54eda064c3a7e33e8e39d7199c1b127a5fa6bc1b94cfaf3bf57ac9d6cc03d397",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed3.json": {
+   "sha256": "2bed47e940d2338bac8bfcf272d4f393ec6dccd95b36d3de42bbf15bdb751f3b",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed4.json": {
+   "sha256": "55b602f6ba555b8f32f3116cd7e9647cace7d9757f5d0f446caf25f1a0856107",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed5.json": {
+   "sha256": "54a9015a117eb411f3f09bafe5f765a5f2326d84991e69da72ebea65a83e6842",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed6.json": {
+   "sha256": "fa2db5a2e41836b4335939aeb3c35380bf8a15198f6a08e7e3fe1a9a2868672e",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed7.json": {
+   "sha256": "1e51cfe46715bb43f28a11130c5f74479024c7dd0fb1afad74e350fc1ca0e32b",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed8.json": {
+   "sha256": "bfc7ae2657ec271e7761e94bced64eda41ab01316ffe4c76ce59bf1147f7bbcb",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O0B0_seed9.json": {
+   "sha256": "a9584a34ecfcd49dedac0504466f6e0c4499b91d355d9e9be222da5e79aa8db2",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed0.json": {
+   "sha256": "61cabef1e5a381a2f0a0c6d80a5349db4f6c882dae9850a82e76449b3ebca36a",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed1.json": {
+   "sha256": "c845ab73f15eeed49212298100be1d385ca217aee5990386cbc55c2145a58381",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed10.json": {
+   "sha256": "653fa3a5a7b03908751fee13b624fb5c8043d19d66085e76762f2412fc1fdf59",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed11.json": {
+   "sha256": "220555dddfab91ef004aa63e6ca35e2a05c0e04edb75683d8d0495dd18b6355e",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed12.json": {
+   "sha256": "3e60bc739797b088af7f06f3ac455b3ee6e8d18b30c0b9c09c13e501c5f691ea",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed13.json": {
+   "sha256": "d60c4447f4ed155b9088d53c3cc58f7c1be87c7cea730f96ee3fc3467595cd6b",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed14.json": {
+   "sha256": "294e2bf948dc22cdaabd880f26e48db71f201b43a3085d2da66e995a922a93fb",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed15.json": {
+   "sha256": "aad215c2552e3086d4c570904bae48eae13b62f63e73b19e6b23b67757aede04",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed16.json": {
+   "sha256": "7d021a6a08046867c2344e16a313b39cb2d5ba2cbee0e7a8a2e57d644cb662df",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed17.json": {
+   "sha256": "3e9256bbe6feddc9626297d8ad2415143beda27e160d64fd8a5da5c122c9c8c5",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed18.json": {
+   "sha256": "d78424bb7084d1461e5f707c884071709162c28da5aeb5c2c5c54b845f01dd98",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed19.json": {
+   "sha256": "a28a54ec43cd21664ec6c7425173ac2f7609e90a570fd44402b76e1fe90b6382",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed2.json": {
+   "sha256": "df051e45886e14f55ceafab69e5f6704ed333168fe1f59bf474a02513d832f11",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed3.json": {
+   "sha256": "56f1a248f8bd2dc87d5e94a99f44927154b0e487f692d55ebdea17f12f18d90a",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed4.json": {
+   "sha256": "5fe035d0171b42af1daf236f83ecf509f9ab1bde18d6130e5fa8bbf1a6d7d263",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed5.json": {
+   "sha256": "6bdcf15fde98462865672eeb44eff0bfd9fbf40e805ce357cb36bcc458ab028e",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed6.json": {
+   "sha256": "e63cbec7db00f69bcd1f1d0105ff1a9fae9498f6713994d999272e52ac17ed1a",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed7.json": {
+   "sha256": "0944dc8c82cf8b93676458e8d462d315a0f967d59a6bd07288387921898d0b6d",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed8.json": {
+   "sha256": "1be1326a65e5747a1b5bb861762f69b1f70a34cde5e63f7664adc2d66feaef5f",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/records/O1B0_seed9.json": {
+   "sha256": "7100261c9d6229d22bc5fad1de2c4e376d22f6fc661697a882ad437f6b32d5e9",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/exp2/v3_exp2_final.json": {
+   "sha256": "b2e2ca214301c643cb6669f3a395e89c32a90ebeaea564282f5d97da578d85dd",
+   "commit_cuoi": "bf9e872",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed0.json": {
+   "sha256": "e4ee4e7a083c28382dcd123ecbc0541fc927a1242b81e067097264fa47b7cfab",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed1.json": {
+   "sha256": "db1613aa359fa33500f4f505ab298f92e7a060ea595ce2d34a2787e0b62cdb03",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed10.json": {
+   "sha256": "5a22b557a249a7673169a316cb4303b84451a38d4b8fda2181c037488406f75e",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed11.json": {
+   "sha256": "8d83b0e941d76ed9157c8cbcd58c923cfd2198e193b0faf3245d7dc6248cee81",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed12.json": {
+   "sha256": "b74928634aad6f68b3bff2d0f8d18d3acb2ec88a4295b524b02fe148636bf219",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed13.json": {
+   "sha256": "b86a20fe51e5d18e55f59f5df188b1292e7d5243022fc30584751a4f88191d38",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed14.json": {
+   "sha256": "c2eef85e498bba89a372bfcb241eb0a4c9bc66042b3992e1bed9533f172dd8ab",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed15.json": {
+   "sha256": "25ea0e21386164828821469e0277a7070273110a3d0d25f7df5fa2d3973394b2",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed16.json": {
+   "sha256": "647d3f6c77f1e6b25fc5c385124e70ea0fed041b636e58497c7a7f054f975699",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed17.json": {
+   "sha256": "c7ffcb3318452b610b60824b1b20f0f5217354f4374cd1be3ec266315a11321a",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed18.json": {
+   "sha256": "d5328cbc091702c52fced64e6d69e281999bf5b7de5f1d29cb64c526fdd5545c",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed19.json": {
+   "sha256": "b01579e0e4418ce6b02e2d8ef604c7abc07dff8438c65c4a8aa3e84013038266",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed2.json": {
+   "sha256": "01a42fa8f7ec285ed48494e6eb428ad14ac023f0515bc52f911ce5b11cc7ff33",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed3.json": {
+   "sha256": "2e25b1694e80a08f5d7c017d7219af745b0d61f8028fb47a6653b00c801d92b4",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed4.json": {
+   "sha256": "a5a67c883b2803b161d8885a6729c12e2709aad7f3c843d01c2c687a8b4989d2",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed5.json": {
+   "sha256": "1ab89945835b4bea106016e7fc185bf8bcb9dd3370821bbd9a21cfc4320b3626",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed6.json": {
+   "sha256": "1ca8875486d18a2e564a7aaa6b84019b06f582f73ffa67906ac4fb338b40f213",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed7.json": {
+   "sha256": "b9a48924ca6cce3fbec0faa6b550d8228b57941b5076ec79cc9e24e8460d0429",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed8.json": {
+   "sha256": "1ba31333148c6e383fdee38d3df456e72ccc52823fc4d4e0baff52828be3edf1",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/o1_oracle/records/main_O1a_seed9.json": {
+   "sha256": "10b4cdd363b5846b8b238ffe57f03b277451244c1c5f87311de7168f80b8c67e",
+   "commit_cuoi": "86d823b",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed0.json": {
+   "sha256": "cb91b385424d0a4a78b580383920036ef1af08e498fb0d2e2920a3d01941a8b3",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed1.json": {
+   "sha256": "19155c7e936d058aed908a56e007b9d17eccab2ea9cad9cc0d1403458a821458",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed10.json": {
+   "sha256": "4f8eb35ae200824c1ba73814b3d6e889b2d21194c2ad8c913e7dd408d157e739",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed11.json": {
+   "sha256": "51f60c16a0181faa710c1d25750e5f84fed2966af4980f95dc183b3cd9dd5946",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed12.json": {
+   "sha256": "1e2ef9f8abdc7b84f21986a0e84af2b0aa24a1127843d9289a3d033fe684781f",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed13.json": {
+   "sha256": "001895354195e66d5d1fd246d3bb4a10c708ff0cd756589438462f8183a02b04",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed14.json": {
+   "sha256": "5a6c2237081b59d7834a260e41785613a74f2990c0e723ff6b12c650815895de",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed15.json": {
+   "sha256": "baa5892b0eb6eab9440de34065561a5a23f66fadfdda54948d4e850fdb6213d2",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed16.json": {
+   "sha256": "9bda8733f0a142be661903f84e286e8b3bf72b0f1e070490779d94ecfd522c30",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed17.json": {
+   "sha256": "db3693f1d111910869e1a2d51a8de4b93e8230f909dcd22ec18d0e82a31f61fa",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed18.json": {
+   "sha256": "1df5f1ebf4adafea1cf14c7bc1ee75482d1fce42c5c16df5815b01e50cf86ad9",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed19.json": {
+   "sha256": "224eec220cb4313999fca61c426d0248e7907ab0b5b4492c590ed5e6a453bd61",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed2.json": {
+   "sha256": "562e123c3792fc846a0af989fefe4c0a1d17914d52818e65c434cdaa9a8f6f40",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed3.json": {
+   "sha256": "900a37fc1eb811a595cbcd45eca45d8734c51c4d701533af7ad9fb1a07c10ce9",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed4.json": {
+   "sha256": "d93d45a6f50fc1aa72f4b6e6d816ada1b0d324e28815c2b9705f0980a53f647b",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed5.json": {
+   "sha256": "5f29c7904bdfab652dd8229c44179b35623fead452e94e1d60b77be09171599c",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed6.json": {
+   "sha256": "73f2437b33ff78fb105e8fd3aecfe59826da72206434274b6cba972154b95b5e",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed7.json": {
+   "sha256": "d34a6277013f577fb82e81ac2a5c6e971e26b9948d3e657b0e27eeae0bb2b322",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed8.json": {
+   "sha256": "2bb7b3dd7c05cd345e5574b81061974fd6172c1ac9174e8822a1de57e0557527",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/O2B0_seed9.json": {
+   "sha256": "08fc51df19ceccc15974f40ad5cc3598e4f14c5e81c66670f21318fb8461b203",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed0.json": {
+   "sha256": "9b03bd59926248aee6c5913d0d97dce4e55636d7c3b960c7ee372103c38c23be",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed1.json": {
+   "sha256": "f566f810a4c2bd051dda29dc68ddd50d72ed442c8c83d798c425ad1a923b3c47",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed10.json": {
+   "sha256": "bf3499760a9548a77b0d663b2c6d5753e939826b1864bf26d63cef8cf5cacd3b",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed11.json": {
+   "sha256": "37de930d26bc42aa086e52c98cf22ca2864ea28736c43bd284ddfad15895576a",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed12.json": {
+   "sha256": "61d343ffd1961f88b64cd42f7c86d30d4269fe904aea8a1e805c1e5274e0bf59",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed13.json": {
+   "sha256": "fd6e32c09bdf15c993c5f6649497e007ca4eb3bd611aaae32e5af090bf1704c7",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed14.json": {
+   "sha256": "5ec9466a5fe2ece648e2669cf25a14bcd9737672145dcf18326d9ec70ec56ef2",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed15.json": {
+   "sha256": "e3be0eca2f04c6288abcf907cd04f483272bf25af4bdaa22cdc7c246d4c96949",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed16.json": {
+   "sha256": "79d042c2fa02a7f8442dfc3b5510e9f9f2d5e56b5b5870de1a382d546ca30018",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed17.json": {
+   "sha256": "241402b9a92f4a9703e686389f96b25a1df0d99817f84eff958e3ea0dcae9024",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed18.json": {
+   "sha256": "89602313b929838b713131122c18f7e9ae2c3aac413674a0984042a4736ef5cb",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed19.json": {
+   "sha256": "4e721d1a592822fb71a8586b1f75fcd9a0a9a829cf6ff17da204ab7daeee54eb",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed2.json": {
+   "sha256": "9829a0479620dbc6de6ed1f1538a13a139242b2b2a42e620894378aa302bde71",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed3.json": {
+   "sha256": "4e61f96c43a69be67bbbfc2a116d02607a4fd48b31d72f7e2763d9fa85b6fd27",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed4.json": {
+   "sha256": "eb95025a997aa925160fa9fb4ddfc06b370b93c20082bdf6dff231b6eafc56b0",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed5.json": {
+   "sha256": "23752110fb391cfba6119593687a6838ec9282938947784584396a02daf0f7bf",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed6.json": {
+   "sha256": "42e6c7076fa36dde52e09facd73463434b2a5b2ee5fdc63407f744f3936bb784",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed7.json": {
+   "sha256": "c7d5cd616df128fcbd379e4ab7490eb4429e4066a86411fe90e35de04968e6c7",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed8.json": {
+   "sha256": "397f3339c8d4acee381576c9054766687385940ad9c2258857a7eb59a4c87aec",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  },
+  "results/v3/oracle/records/ref_projection_only_v2_seed9.json": {
+   "sha256": "f63160726bb96af44d0898c9cde0e9a324e7b5c237ac67b14ef78addf742ff9c",
+   "commit_cuoi": "c7035e4",
+   "trang_thai": "sach"
+  }
+ },
+ "hinh": "manuscript/assets/v3/plots/fig_v3_exp2_vi.pdf",
+ "kich_thuoc_mm": [
+  180,
+  84
+ ],
+ "n_seed": 20,
+ "kiem": [
+  "values E_O khớp records (atol 1e-12)",
+  "levels 5 cấu hình khớp records",
+  "E_O v_raw −0,508, p_Holm 0,866 (ket_qua.md 4.3)"
+ ],
+ "mo_ta": "CI95 Student t của mức (ô b) chỉ mô tả"
+}

@@ -1,0 +1,129 @@
+{
+  "name": "fluent2d_unit_cell_verification",
+  "purpose": "verification twin 1D <-> Fluent enthalpy-porosity, cung bai toan (1D dung trong 2D)",
+  "domain": {
+    "length_m": 0.025,
+    "height_m": 0.01,
+    "depth_planar_m": 1.0,
+    "mesh": "100 x 8 quad (kiem hoi tu luoi: 200 x 8)"
+  },
+  "material_fluent": {
+    "density_kg_m3": 1000.0,
+    "cp_piecewise": [
+      [
+        200,
+        2100
+      ],
+      [
+        272.65,
+        2100
+      ],
+      [
+        273.65,
+        4180
+      ],
+      [
+        400,
+        4180
+      ]
+    ],
+    "k_piecewise": [
+      [
+        200,
+        2.2
+      ],
+      [
+        272.65,
+        2.2
+      ],
+      [
+        273.65,
+        0.6
+      ],
+      [
+        400,
+        0.6
+      ]
+    ],
+    "melting_heat_J_kg": 334000.0,
+    "solidus_K": 272.65,
+    "liquidus_K": 273.65,
+    "viscosity_kg_ms": 0.001003,
+    "mushy_zone_parameter": 1000000.0
+  },
+  "boundary": {
+    "wall_hx (x=L)": "Temperature 268.15 K",
+    "sym_left (x=0)": "Heat Flux 0",
+    "top/bottom": "Heat Flux 0"
+  },
+  "initial": {
+    "T_K": 274.15,
+    "phase": "liquid"
+  },
+  "solver": {
+    "transient_formulation": "Second Order Implicit",
+    "energy_scheme": "Second Order Upwind",
+    "energy_urf": 0.9,
+    "gravity": false,
+    "dt_s": 0.25,
+    "t_end_s": 1800.0,
+    "max_iter_per_step": 30,
+    "residual_energy": 1e-08
+  },
+  "export": {
+    "marks_s": [
+      25,
+      50,
+      75,
+      100,
+      150,
+      200,
+      300,
+      400,
+      600,
+      900,
+      1200,
+      1800
+    ],
+    "files": "ansys2d_t<t>.csv (X, Y, Static Temperature, Liquid Fraction; Node)",
+    "heat_rate": "wall_hx_heat_rate.out (Total Heat Transfer Rate @ wall_hx, moi buoc)"
+  },
+  "runs": {
+    "main": {
+      "dt": 0.25,
+      "a_mush": 1000000.0,
+      "rho": 1000.0,
+      "purpose": "so lieu verification chinh"
+    },
+    "dt05": {
+      "dt": 0.5,
+      "a_mush": 1000000.0,
+      "rho": 1000.0,
+      "purpose": "time-step independence (< 1 % front @200, 1800 s)"
+    },
+    "mush5": {
+      "dt": 0.25,
+      "a_mush": 100000.0,
+      "rho": 1000.0,
+      "purpose": "chung minh thuan dan nhiet"
+    },
+    "rho917": {
+      "dt": 0.25,
+      "a_mush": 1000000.0,
+      "rho": 917.0,
+      "purpose": "kiem du doan +4,3 % front cua muc 2.1"
+    }
+  },
+  "thresholds": {
+    "front_pct": 5.0,
+    "rmse_T_C": 1.0,
+    "imbalance_pct": 1.0,
+    "dt_indep_pct": 1.0
+  },
+  "twin_reference": {
+    "n_nodes": 100,
+    "dt_s": 0.25,
+    "U_amb": 100000.0,
+    "hysteresis": "mac dinh (T_nuc = 0 C)"
+  }
+}

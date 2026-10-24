@@ -1,0 +1,604 @@
+{
+ "alpha": 0.01,
+ "K1_theo_seed": {
+  "0": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "1": {
+   "q": {
+    "dis": 30.82236750486743,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "khong_du_mau"
+   }
+  },
+  "2": {
+   "q": {
+    "dis": 29.24828493507431,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "khong_du_mau"
+   }
+  },
+  "3": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "4": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "5": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  },
+  "6": {
+   "q": {
+    "dis": 24.653111463640016,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "khong_du_mau"
+   }
+  },
+  "7": {
+   "q": {
+    "dis": 32.24807311202139,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "khong_du_mau"
+   }
+  },
+  "8": {
+   "q": {
+    "dis": 22.81183673307339,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "khong_du_mau"
+   }
+  },
+  "9": {
+   "q": {
+    "dis": null,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "khong_du_mau",
+    "chg": "khong_du_mau"
+   }
+  }
+ },
+ "gop": {
+  "dis": {
+   "q": 28.55290070494624,
+   "n": 2936,
+   "n_ngay": 42,
+   "du_mau": true
+  },
+  "chg": {
+   "q": NaN,
+   "n": 0,
+   "n_ngay": 0,
+   "du_mau": false
+  }
+ },
+ "chuoi": {
+  "0": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 30.65187733210388,
+       "n": 262,
+       "n_ngay": 15,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "1": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 30.82236750486743,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 30.82236750486743,
+       "n": 353,
+       "n_ngay": 14,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 9.709738473743187,
+      "chg": 0.0
+     }
+    },
+    {
+     "q": {
+      "dis": 30.82236750486743,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 30.82236750486743,
+       "n": 355,
+       "n_ngay": 14,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 2
+  },
+  "2": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 29.24828493507431,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 29.24828493507431,
+       "n": 400,
+       "n_ngay": 19,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 8.135655903950067,
+      "chg": 0.0
+     }
+    },
+    {
+     "q": {
+      "dis": 29.24828493507431,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 29.24828493507431,
+       "n": 402,
+       "n_ngay": 19,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 2
+  },
+  "3": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 33.74843850567379,
+       "n": 40,
+       "n_ngay": 8,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "4": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 51.982335447681635,
+       "n": 159,
+       "n_ngay": 12,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "5": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 25.33126607511707,
+       "n": 239,
+       "n_ngay": 18,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  },
+  "6": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 24.653111463640016,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 24.653111463640016,
+       "n": 403,
+       "n_ngay": 11,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 3.5404824325157733,
+      "chg": 0.0
+     }
+    },
+    {
+     "q": {
+      "dis": 24.653111463640016,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 24.653111463640016,
+       "n": 407,
+       "n_ngay": 11,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 2
+  },
+  "7": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 32.24807311202139,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 32.24807311202139,
+       "n": 323,
+       "n_ngay": 23,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 11.135444080897145,
+      "chg": 0.0
+     }
+    },
+    {
+     "q": {
+      "dis": 32.24807311202139,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 32.24807311202139,
+       "n": 323,
+       "n_ngay": 23,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 2
+  },
+  "8": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 22.81183673307339,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 22.81183673307339,
+       "n": 604,
+       "n_ngay": 20,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 1.699207701949149,
+      "chg": 0.0
+     }
+    },
+    {
+     "q": {
+      "dis": 22.81183673307339,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 22.81183673307339,
+       "n": 606,
+       "n_ngay": 20,
+       "du_mau": true
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 2
+  },
+  "9": {
+   "chuoi": [
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     }
+    },
+    {
+     "q": {
+      "dis": 21.112629031124243,
+      "chg": null
+     },
+     "hieu_chuan": {
+      "dis": {
+       "q": 30.75052547293103,
+       "n": 143,
+       "n_ngay": 12,
+       "du_mau": false
+      },
+      "chg": {
+       "q": NaN,
+       "n": 0,
+       "n_ngay": 0,
+       "du_mau": false
+      }
+     },
+     "delta": {
+      "dis": 0.0,
+      "chg": 0.0
+     }
+    }
+   ],
+   "hoi_tu": true,
+   "so_vong": 1
+  }
+ },
+ "git_hash": "ed98af1",
+ "src_tag": "pcrl-v3-p5",
+ "fingerprint": "568f49aaed053486"
+}

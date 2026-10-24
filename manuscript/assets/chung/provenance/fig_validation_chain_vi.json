@@ -1,0 +1,21 @@
+{
+ "hinh": "manuscript/assets/chung/diagrams/fig_validation_chain_vi.pdf",
+ "script": "manuscript/assets/chung/scripts/generate_fig_validation_chain_vi.py",
+ "nguon": {
+  "manuscript/assets/vat_ly/provenance/fig_validation_2d_vi_data.json": "e9feed93b600ac96f49dfac4b30c4187d3145a41ea0b82a7e1f892a816e75472",
+  "manuscript/assets/vat_ly/provenance/tab_fluent_runs_vi_provenance.json": "e3583ee04683763534377f1ef859fadd8588da1625eba8a0a9611d27af05c159",
+  "results/transfer_3d/transfer_3d.json": "d69db8850ac1ea0830450bdd2600184efc69bac8b4212c4a94abafb950ba0f61"
+ },
+ "tang_3D": {
+  "git_ket_qua": "ad5afa9",
+  "gap_cost_pct_max_abs_mean": 0.23839837545110248,
+  "PCRL": {
+   "mean": 0.052353874406056856,
+   "ci95_low": -0.020411565586898085,
+   "ci95_high": 0.1251193143990118,
+   "n": 20
+  },
+  "action_std_3D_min_tru_NoTES": 0.1322058293947194,
+  "so_phuong_phap": 7
+ }
+}

@@ -1,0 +1,96 @@
+{
+  "days": [
+    15,
+    135,
+    196,
+    288
+  ],
+  "criteria": {
+    "auc_min": 0.9,
+    "rho_state_min": 0.5,
+    "rho_state_ci_min": 0.3,
+    "rho_clip_max": 0.3,
+    "rho_partial_min": 0.4,
+    "block": 60
+  },
+  "sources": {
+    "reduced": {
+      "label": "ReducedTwin \u2014 sai khac da do trung thuc",
+      "n_samples": 4320,
+      "n_by_regime": {
+        "front": 3190,
+        "liquid": 593,
+        "solid": 537
+      },
+      "median_by_regime": {
+        "front": 0.1509012022671331,
+        "liquid": 0.010391411042716243,
+        "solid": 3.9605040236030204e-05
+      },
+      "Q1_auc_front_vs_pure": 0.9783915443726247,
+      "Q1_auc_ci95": [
+        0.9612133429962139,
+        0.9923392166582115
+      ],
+      "Q1_cliffs_delta": 0.9567830887452493,
+      "Q2_rho_state_error": 0.6694955755587079,
+      "Q2_rho_ci95": [
+        0.5555758546088967,
+        0.7466129217024661
+      ],
+      "Q2_lags": {
+        "0": 0.6694955755587079,
+        "1": 0.6707488528220444,
+        "5": 0.6614177293460262,
+        "15": 0.6052742697698772,
+        "30": 0.5501591020266088
+      },
+      "Q3_rho_clip": -0.6172118076506066,
+      "Q3_rho_abs_action": -0.259256727918544,
+      "Q3_rho_partial_given_clip_and_action": 0.4952554326535976,
+      "Q2_Q3_applicable": true,
+      "Q1_pass": true,
+      "Q2_pass": true,
+      "Q3_status": "inconclusive",
+      "Q3_pass": false,
+      "pass": false,
+      "verdict": "Q1/Q2 DAT, Q3 CHUA KET LUAN \u2014 can xac nhan ngoai mau"
+    },
+    "command": {
+      "label": "Lenh vs thuc te (doi chung, dinh nghia cu)",
+      "n_samples": 4320,
+      "n_by_regime": {
+        "front": 3190,
+        "liquid": 593,
+        "solid": 537
+      },
+      "median_by_regime": {
+        "front": 4.261782621777096e-05,
+        "liquid": 0.01985916629250828,
+        "solid": 0.0276043657366118
+      },
+      "Q1_auc_front_vs_pure": 0.22401725525009017,
+      "Q1_auc_ci95": [
+        0.12227745995508972,
+        0.3547897452949128
+      ],
+      "Q1_cliffs_delta": -0.5519654894998196,
+      "Q2_rho_state_error": NaN,
+      "Q2_rho_ci95": [
+        NaN,
+        NaN
+      ],
+      "Q2_lags": {},
+      "Q3_rho_clip": 0.8199760055017679,
+      "Q3_rho_abs_action": 0.6706945280533212,
+      "Q3_rho_partial_given_clip_and_action": NaN,
+      "Q2_Q3_applicable": false,
+      "Q1_pass": false,
+      "Q2_pass": null,
+      "Q3_status": "n/a",
+      "Q3_pass": null,
+      "pass": null,
+      "verdict": "KHONG AP DUNG Q2/Q3 (khong co mo hinh thu hai) \u2014 Q1 KHONG DAT, rho(clip) = +0.820"
+    }
+  }
+}

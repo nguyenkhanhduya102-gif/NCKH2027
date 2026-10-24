@@ -1,0 +1,21 @@
+{
+ "bang": "manuscript/assets/chung/tables/tab_rq2_gop_vi.tex",
+ "script": "manuscript/assets/chung/scripts/generate_tab_rq2_gop_vi.py",
+ "sinh_luc": "2026-10-23T21:36:14",
+ "nguon": {
+  "results/exp2_ablation/exp2_final.json": "39eb4e01612b95b2efb138562f4508cbda3937b0d485e9d750c1eb4b2e567ae4",
+  "results/exp3_data_efficiency/exp3_final.json": "74f5c186e2a76e3754f49eee8f74aabcaca1d9dd1bdc28e099b1bed11873543b",
+  "results/exp4_robustness/exp4_final.json": "d445fc286d196ec3c1a5283da6becf53ba6354ff58f10c4e1c6f0d968fad6710",
+  "results/main_table/main_table.json": "19794023a364b6c061c09e979f2567243fcd424a046c062214da544affe0286b",
+  "results/v2/exp2_ablation/exp2_v2_final.json": "b230ded826e4ba4bfd86503acfcb27de0743cb23cbd34a2d858676a5b5552fd1",
+  "results/v2/exp3_data_efficiency/exp3_v2_final.json": "ada20bb37e3d3bafc361edf4ad13de97067e33153f89bfaaf437c47e6af8e08e",
+  "results/v2/exp4_robustness/exp4_v2_final.json": "068b1cc3204b864c0777046c93a38f5273db6a95e4eec06f93b114d8b1086f8d",
+  "results/v3/oracle/v3_oracle_final.json": "e1e79b86cc74cbe6d8bba63232b9a599cf99d70b9adcdcd1b82d74643343506f",
+  "results/v3/o1_oracle/v3_o1_final.json": "53dd63b825ec8e0a2187ee9f5b53986a97f97964f3f3d9d1fc460bdb091d8656",
+  "results/v3/exp2/v3_exp2_final.json": "b2e2ca214301c643cb6669f3a395e89c32a90ebeaea564282f5d97da578d85dd",
+  "results/v3/exp3/v3_exp3_final.json": "c752de410b56cfa420cbf5788e11136e36cf9a9a387d8aceba30c5bcf4165449",
+  "results/v3/offline/innovation_gate.json": "740664db75b89f23454705c7ad2d7a9bd854150b0a6359a8d3d2561a4aacfe20"
+ },
+ "doi_chieu": "khớp ket_qua.md mục 2–4",
+ "ghi_chu": "tes_violations (180 → 0) là vi phạm trần truyền nhiệt (bước/ngày); ket_qua.md dòng 20 và mục 1.4 ghi \"vi phạm biên SoC\" — lệch tên"
+}

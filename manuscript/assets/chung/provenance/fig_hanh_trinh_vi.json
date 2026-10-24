@@ -1,0 +1,12 @@
+{
+ "hinh": "manuscript/assets/chung/diagrams/fig_hanh_trinh_vi.pdf",
+ "script": "manuscript/assets/chung/scripts/generate_fig_hanh_trinh_vi.py",
+ "ngay_sinh": "2026-10-23",
+ "loai": "sơ đồ khái niệm, không theo tỷ lệ thời gian; không có số mới",
+ "nguon": {
+  "NHAT_KY.md": "75a28df01d1bd6071096c0783641772ebf41cb7aa2f667627519c7157a4658f9",
+  "ket_qua.md": "a30b80974f384a6c3fdc85c966f8c97192dc98d411e9de0d6976297d594f5458",
+  "chuong_trinh_nghien_cuu/chapters/ch01_boi_canh.tex": "bb83fc79463c0e63f8c805b76322ce1ec6e03794c3479f240c190fa67119e201"
+ },
+ "trang_thai_P4_P5": "cập nhật 23/10: P4 có kết quả thăm dò (NHAT_KY 203), P5 có kết quả chính thức (NHAT_KY 211–223); tên P5 theo NHAT_KY 227 (bỏ \"vòng kín\")"
+}
