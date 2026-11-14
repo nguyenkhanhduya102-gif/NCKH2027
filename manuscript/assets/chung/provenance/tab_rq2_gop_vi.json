@@ -1,7 +1,7 @@
 {
  "bang": "manuscript/assets/chung/tables/tab_rq2_gop_vi.tex",
  "script": "manuscript/assets/chung/scripts/generate_tab_rq2_gop_vi.py",
- "sinh_luc": "2026-10-23T21:36:14",
+ "sinh_luc": "2026-11-04T18:25:21",
  "nguon": {
   "results/exp2_ablation/exp2_final.json": "39eb4e01612b95b2efb138562f4508cbda3937b0d485e9d750c1eb4b2e567ae4",
   "results/exp3_data_efficiency/exp3_final.json": "74f5c186e2a76e3754f49eee8f74aabcaca1d9dd1bdc28e099b1bed11873543b",
@@ -14,8 +14,9 @@
   "results/v3/o1_oracle/v3_o1_final.json": "53dd63b825ec8e0a2187ee9f5b53986a97f97964f3f3d9d1fc460bdb091d8656",
   "results/v3/exp2/v3_exp2_final.json": "b2e2ca214301c643cb6669f3a395e89c32a90ebeaea564282f5d97da578d85dd",
   "results/v3/exp3/v3_exp3_final.json": "c752de410b56cfa420cbf5788e11136e36cf9a9a387d8aceba30c5bcf4165449",
-  "results/v3/offline/innovation_gate.json": "740664db75b89f23454705c7ad2d7a9bd854150b0a6359a8d3d2561a4aacfe20"
+  "results/v3/offline/innovation_gate.json": "740664db75b89f23454705c7ad2d7a9bd854150b0a6359a8d3d2561a4aacfe20",
+  "results/pphys_excess/pphys_excess.json": "94f77f882451f8f05ebb19644f6c983188604dbe8deb19882cf8a635d15b4db0"
  },
  "doi_chieu": "khớp ket_qua.md mục 2–4",
- "ghi_chu": "tes_violations (180 → 0) là vi phạm trần truyền nhiệt (bước/ngày); ket_qua.md dòng 20 và mục 1.4 ghi \"vi phạm biên SoC\" — lệch tên"
+ "ghi_chu": "Hàng chiếu cứng: lệnh vượt trần truyền nhiệt P_phys sau chiếu (pphys_excess.json, p_phys_excess_steps_proj): RL thuần 165,0 -> PCRL 0. Bản trước dùng nhầm tes_violations (180 -> 0), là lệnh đi ngược BIÊN SoC (pcm_env.py); sửa 03/11/2026."
 }

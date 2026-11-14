@@ -1,4 +1,4 @@
-
+"""Hình Exp3 v3 (bản nháp): đường cong học v_raw và u theo ngân sách, O0B0 và O1bB0 (cả hai qua cảm biến + UKF),"""
 import sys
 sys.dont_write_bytecode = True
 from pathlib import Path
@@ -100,6 +100,24 @@ for k, ref in (('D_source', (-0.082, 0.406)), ('D_projection', (-0.163, 0.406)))
         lech.append(f'v1 {k}')
 print('Đối chiếu ket_qua.md / NHAT_KY 143b:', 'khớp' if not lech else lech)
 
+def _p_greater(v):
+    """p chinh xac mot phia H1: D > 0, liet ke du 2^n phep doi dau."""
+    from itertools import product
+    n, obs = len(v), sum(v) / len(v)
+    return sum(sum(s * x for s, x in zip(d, v)) / n >= obs - 1e-15 for d in product((1, -1), repeat=n)) / 2 ** n
+
+
+def _holm_v1_exp3(con):
+    """Holm tren dung ho hai doi lap D_source, D_projection."""
+    p = {k: _p_greater(con[k]['values']) for k in ('D_source', 'D_projection')}
+    k1, k2 = sorted(p, key=p.get)
+    a1 = min(1.0, 2 * p[k1])
+    return {k1: a1, k2: max(a1, min(1.0, p[k2]))}
+
+
+_h = _holm_v1_exp3(V1)
+V1 = {k: ({**v, 'p_holm': _h[k]} if k in _h else v) for k, v in V1.items()}
+
 INK, MUTED, GRID = '#222222', '#666666', '#E6E6E6'
 COL = {'O0B0': '#D55E00', 'O1B0': '#0072B2'}
 MK = {'O0B0': 'o', 'O1B0': 's'}
@@ -149,30 +167,27 @@ def fmt_ci(f, d=2):
 
 fig = plt.figure(figsize=(180 / 25.4, 86 / 25.4))
 gs = GridSpec(4, 3, figure=fig, width_ratios=[1, 1, 1.12], hspace=1.55, wspace=0.36,
-              left=0.065, right=0.985, top=0.93, bottom=0.27)
+              left=0.065, right=0.985, top=0.885, bottom=0.27)
 axA, axB = fig.add_subplot(gs[:, 0]), fig.add_subplot(gs[:, 1])
 
 curve(axA, 'v_raw')
 axA.set_ylabel(L('$v_{\\mathrm{raw}}$ (đ.v.·h/ngày)', '$v_{\\mathrm{raw}}$ (p.u.·h/day)'))
-axA.set_ylim(0, 6.6)
-axA.text(0.03, 0.97, f'AULC O1b − O0:\n{fmt_ci(fa)}\n$p_{{\\mathrm{{Holm}}}}$ = {vn(fa["p_holm"], 3)}; '
-         f'{C.dem_dau(fa["values"])[0]}/10 ' + L('seed giảm', 'seeds lower'), transform=axA.transAxes, va='top', fontsize=7)
+axA.set_ylim(0, 5.6)
 
 curve(axB, 'unmet_kWh')
 axB.axhline(SVC_TOL, color=MUTED, lw=0.7, ls=':', zorder=1)
 axB.set_ylabel(L('Thiếu lạnh $u$ (kWh/ngày)', 'Unmet cooling $u$ (kWh/day)'))
 axB.set_ylim(0, 1.62)
 axB.set_xlim(X[0] - 0.3, X[-1] + 0.3)
-axB.text(0.97, 0.97, f'AULC O1b − O0:\n{fmt_ci(fu)}\n$p_{{\\mathrm{{Holm}}}}$ = {vn(fu["p_holm"], 3)}',
-         transform=axB.transAxes, va='top', ha='right', fontsize=7)
 for c in CELLS:
     i = B.index(REACH[c])
     y = D[c]['unmet_kWh'][:, i].mean()
     axB.plot(X[i] + OFF[c], y, ls='', marker='o', ms=10, mfc='none', mec=COL[c], mew=0.9, zorder=4)
 axA.set_xlim(X[0] - 0.3, X[-1] + 0.3)
 
-ROWS = [('v1', 'D_source', V1['D_source'], L('v1: PCRL − thay thế', 'v1: PCRL − substitute'), None),
-        ('v1', 'D_projection', V1['D_projection'], L('v1: PCRL − chỉ phạt', 'v1: PCRL − penalty only'),
+ROWS = [('v1', 'D_source', V1['D_source'], 'v1: PCRL − RL+LSTM',
+         L('AULC tiết kiệm (điểm %)', 'AULC savings (pp)')),
+        ('v1', 'D_projection', V1['D_projection'], L('v1: PCRL − phạt mềm', 'v1: PCRL − soft penalty'),
          L('AULC tiết kiệm (điểm %)', 'AULC savings (pp)')),
         ('v3', 'A_vraw', fa, 'v3: O1b − O0', L('AULC $v_{\\mathrm{raw}}$ (đ.v.·h/ngày)', 'AULC $v_{\\mathrm{raw}}$ (p.u.·h/day)')),
         ('v3', 'A_u', fu, 'v3: O1b − O0', L('AULC $u$ (kWh/ngày)', 'AULC $u$ (kWh/day)'))]
@@ -199,19 +214,19 @@ for i, (ver, key, f, title, unit) in enumerate(ROWS):
     m = max(abs(vals).max(), abs(lo), abs(hi)) * 1.1
     ax.set_xlim(-m, m)
 
-for ax, lab in ((axA, '(a)'), (axB, '(b)')):
+for ax, lab in ((axA, L('(a) Khả thi', '(a) Feasibility')), (axB, L('(b) Dịch vụ', '(b) Service'))):
     ax.spines[['top', 'right']].set_visible(False)
     ax.grid(axis='y', color=GRID, lw=0.6)
     ax.set_axisbelow(True)
-    ax.text(-0.02, 1.04, lab, transform=ax.transAxes, fontsize=8, fontweight='bold', ha='right')
-fig.text(0.625, 0.955, '(c)', fontsize=8, fontweight='bold', ha='left')
+    ax.set_title(lab, loc='left', fontsize=8, fontweight='bold', pad=4)
+fig.text(0.625, 0.965, L('(c) Hiệu AULC ghép cặp', '(c) Paired AULC differences'), fontsize=8, fontweight='bold', ha='left')
 h, l = axA.get_legend_handles_labels()
-h += [plt.Line2D([], [], color=MUTED, lw=0.7, alpha=0.8, label=L('biên CI95 theo seed (mô tả)', 'seed-wise CI95 bounds (descriptive)')),
+h += [plt.Line2D([], [], color=MUTED, lw=0.7, alpha=0.8, label=L('biên CI95 theo seed', 'seed CI95 bounds')),
       plt.Line2D([], [], ls='', marker='o', ms=8, mfc='none', mec=MUTED, mew=0.9,
-                 label=L('(b) đạt sớm nhất: $u$ và $p_{\\mathrm{tol}}$ ≤ 0,5', '(b) earliest: $u$ and $p_{\\mathrm{tol}}$ ≤ 0.5')),
-      plt.Line2D([], [], color=MUTED, lw=0.7, ls=':', label=L('(b) ngưỡng dịch vụ $u$ = 0,5', '(b) service threshold $u$ = 0.5')),
+                 label=L('(b) đạt mục tiêu sớm nhất', '(b) first to meet target')),
+      plt.Line2D([], [], color=MUTED, lw=0.7, ls=':', label=L('(b) ngưỡng dịch vụ $u$ = 0,5', '(b) service threshold $u$ = 0.5 kWh/day')),
       plt.Line2D([], [], ls='', marker='D', ms=4, color=INK,
-                 label=L('(c) TB [CI95 bootstrap], đặc: $p_{\\mathrm{Holm}}$ < 0,05', '(c) mean [bootstrap CI95], filled: $p_{\\mathrm{Holm}}$ < 0.05')),
+                 label=L('(c) TB ± CI95; đặc: $p_{\\mathrm{Holm}}$ < 0,05', '(c) mean ± CI95; filled: $p_{\\mathrm{Holm}}$ < 0.05')),
       plt.Line2D([], [], ls='', marker='o', ms=3, color='#9A9A9A', label=L('(c) từng seed', '(c) individual seeds'))]
 fig.legend(handles=h, loc='lower center', ncol=3, frameon=False, fontsize=7, bbox_to_anchor=(0.5, 0.0),
            handlelength=2.4, columnspacing=1.4)

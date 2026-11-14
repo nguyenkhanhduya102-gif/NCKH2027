@@ -20,23 +20,25 @@ UP, DOWN = "#e34948", "#1c5cab"
 MM = 1 / 25.4
 
 
+
 def L(vi, en):
     return en if LANG == "en" else vi
 
 
 CHAINS = {
     "O1": {"title": L("Chuỗi O1b", "O1b chain"), "start": "O1a_oracle", "end": "O1B0",
-           "steps": [("a->b", L("+2 đặc\ntrưng lịch\nsử", "+2 history\nfeatures")),
-                     ("b->c", L("sai số đo\n(cảm biến,\nUKF)", "measurement\nerror (sensors,\nUKF)")),
-                     ("c->d", L("lan can:\nbiên ước\nlượng", "guard:\nestimated\nbounds"))],
+           "steps": [("a->b", L("+2 đặc trưng\nlịch sử", "+2 history\nfeatures")),
+                     ("b->c", L("sai số\nđo", "meas.\nerror")),
+                     ("c->d", L("lan can", "guard"))],
            "start_lbl": "O1a\noracle", "end_lbl": "O1bB0\n(Exp2)"},
     "O0": {"title": L("Chuỗi O0", "O0 chain"), "start": "v2_projection_only", "end": "O0B0",
-           "steps": [("b->c", L("sai số đo\n(cảm biến,\nUKF)", "measurement\nerror (sensors,\nUKF)")),
-                     ("c->d", L("lan can:\nbiên ước\nlượng", "guard:\nestimated\nbounds"))],
+           "steps": [("b->c", L("sai số\nđo", "meas.\nerror")),
+                     ("c->d", L("lan can", "guard"))],
            "start_lbl": L("v2: O0\nđọc twin", "v2: O0\nreads twin"), "end_lbl": "O0B0\n(Exp2)"},
 }
-METRICS = {"v_raw": L("$v_{\\mathrm{raw}}$, đ.v.·h/ngày", "$v_{\\mathrm{raw}}$, p.u.·h/day"),
-           "unmet_kWh": L("Thiếu lạnh $u$, kWh/ngày", "Unmet cooling $u$, kWh/day")}
+METRICS = {"v_raw": L("$v_{\\mathrm{raw}}$ (đ.v.·h/ngày)", "$v_{\\mathrm{raw}}$ (p.u.·h/day)"),
+           "unmet_kWh": L("Thiếu lạnh $u$ (kWh/ngày)", "Unmet cooling $u$ (kWh/day)")}
+METRIC_T = {"v_raw": "$v_{\\mathrm{raw}}$", "unmet_kWh": L("thiếu lạnh $u$", "unmet cooling $u$")}
 
 
 def fmt(x, nd=2, sign=False):
@@ -75,9 +77,9 @@ def panel(ax, r, ch, m):
     labels.append(c["end_lbl"]); rows.append({"cot": c["end"], "muc": lv, "ci95": [lo, hi]})
     o2 = muc["O2B0"][m][0]
     ax.axhline(o2, color=INK, lw=0.8, ls=(0, (4, 2)), zorder=1)
-    ax.text(-0.55, o2, "O2B0", ha="left", va="bottom", fontsize=7, color=INK)
+    ax.text(-0.97, o2, "O2B0", ha="left", va="bottom", fontsize=7, color=INK)
     ax.set_xticks(range(len(labels)), labels, fontsize=7)
-    ax.set_xlim(-0.6, x + 0.7); ax.set_ylim(bottom=min(0, ax.get_ylim()[0]), top=max(ax.get_ylim()[1], 1.1 * ytop))
+    ax.set_xlim(-1.0, x + 0.7); ax.set_ylim(bottom=min(0, ax.get_ylim()[0]), top=max(ax.get_ylim()[1], 1.1 * ytop))
     ax.grid(axis="y", color=GRID, lw=0.5, zorder=0)
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
@@ -89,7 +91,7 @@ def main():
     raw = RES.read_bytes()
     r = json.loads(raw)
     plt.rcParams.update({"font.size": 8, "font.family": "DejaVu Sans", "mathtext.fontset": "dejavusans", "axes.edgecolor": GRAY, "axes.labelcolor": INK,
-                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6})
+                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6, "pdf.fonttype": 42})
     fig, axes = plt.subplots(2, 2, figsize=(180 * MM, 130 * MM), constrained_layout=True,
                              gridspec_kw={"width_ratios": [5, 4]})
     out, tag = {}, iter("abcd")
@@ -97,7 +99,7 @@ def main():
         for j, ch in enumerate(CHAINS):
             ax = axes[i, j]
             rows, o2 = panel(ax, r, ch, m)
-            ax.set_title(f"({next(tag)}) {CHAINS[ch]['title']} · {METRICS[m]}", loc="left", fontsize=7.5, color=INK)
+            ax.set_title(f"({next(tag)}) {CHAINS[ch]['title']} · {METRIC_T[m]}", loc="left", fontsize=8, color=INK, fontweight="bold")
             if j == 0:
                 ax.set_ylabel(METRICS[m], color=INK)
             out[f"{ch}_{m}"] = {"cot": rows, "O2B0": o2}

@@ -4,7 +4,7 @@ import json
 import math
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[4]
 SRC = ROOT / 'results' / 'validation_fluent'
 OUT = Path(__file__).with_name('tab_fluent_runs_vi.tex')
 PROV = Path(__file__).with_name('tab_fluent_runs_vi_provenance.json')
@@ -51,16 +51,16 @@ def main():
 
     th = load(SRC / 'main' / 'compare.json')['thresholds']
     L = [r'\begin{table}[htbp]', r'\centering',
-         r'\caption{Năm run Fluent dùng để kiểm chứng twin enthalpy 1D (100 nút, bước 0,25~s). '
-         r'Sai số so với twin lấy giá trị lớn nhất trên 12 mốc từ 25 đến 1800~s; cột cuối là độ '
-         r'lệch vị trí mặt pha của run so với run chính tại 200~s / 1800~s. '
+         r'\caption{Năm ca chạy Fluent dùng để kiểm chứng twin enthalpy 1D (100 nút, bước 0,25~s). '
+         r'Sai số so với twin lấy giá trị lớn nhất trên 12 mốc từ 25 đến 1800~s (\texttt{dt05}: 10 mốc từ 50~s);cột cuối là độ '
+         r'lệch vị trí mặt pha của ca chạy so với ca chính tại 200~s / 1800~s. '
          f'Ngưỡng nghiệm thu: mặt pha $\\leq{vn(th["front_pct"], 0)}\\%$, RMSE nhiệt độ '
          f'$\\leq{vn(th["rmse_T_C"], 0)}$~°C, mất cân bằng năng lượng $\\leq{vn(th["imbalance_pct"], 0)}\\%$, '
          f'độc lập bước thời gian $<{vn(th["dt_indep_pct"], 0)}\\%$.}}',
-         r'\label{tab:fluent-runs}', r'\small',
-         r'\begin{tabular}{llcccccc}', r'\toprule',
-         r'Run & Thay đổi & $\Delta t$ (s) & Lưới & Mặt pha (\%) & RMSE $T$ (°C) & '
-         r'Mất cân bằng (\%) & So với chính (\%) \\', r'\midrule']
+         r'\label{tab:fluent-runs}', r'\small\setlength{\tabcolsep}{4pt}',
+         r'\begin{tabular}{@{}llcccccc@{}}', r'\toprule',
+         r'Ca chạy & Thay đổi & \shortstack{$\Delta t$\\(s)} & Lưới & \shortstack{Mặt pha\\(\%)} & '
+         r'\shortstack{RMSE $T$\\(°C)} & \shortstack{Mất cân\\bằng (\%)} & \shortstack{So với\\chính (\%)} \\', r'\midrule']
     for x in rows:
         imb = '--' if x['imbalance_max_pct'] != x['imbalance_max_pct'] else vn(x['imbalance_max_pct'], 3)
         vs = '--' if x['vs_main_200'] is None else \
@@ -68,13 +68,14 @@ def main():
         L.append(f"\\texttt{{{x['run']}}} & {x['change']} & {vn(x['dt'], 2)} & {x['mesh']} & "
                  f"{vn(x['front_max_pct'], 3)} & {vn(x['rmse_max_C'], 3)} & {imb} & {vs} \\\\")
     L += [r'\bottomrule', r'\end{tabular}',
-          r'\par\smallskip\footnotesize Run \texttt{grid200} không xuất tích phân nhiệt qua '
-          r'tường nên không tính mất cân bằng năng lượng. Run \texttt{rho917} đổi mật độ khối '
-          r'đá trong Fluent để kiểm dự đoán định lượng: twin dùng $\rho = 1000$ nên mặt pha của '
-          r'Fluent dịch $+4{,}5$--$4{,}8\%$ so với run chính, đúng chiều và độ lớn dự kiến; sai số so với twin ở run '
-          r'này phản ánh khác biệt tham số có chủ ý, không phải sai số mô hình. Sai số mặt pha '
-          r'lớn nhất của \texttt{grid200} (3,84\%) rơi vào mốc 25~s khi mặt pha mới dày 1,2~mm '
-          r'(lệch 0,046~mm); từ 600~s trở đi sai số dưới 0,3\%.',
+          r'\par\smallskip\footnotesize Ca chạy \texttt{grid200} không xuất tích phân nhiệt qua '
+          r'tường nên không tính mất cân bằng năng lượng. Fluent chỉ khai một $\rho$ cho cả hai pha; '
+          r'ca chính dùng 1000~kg/m$^3$ để khớp nhiệt ẩn thể tích $\rho_lL$ của twin (twin chỉ dùng '
+          r'$\rho_s = 917$ cho nhiệt hiện của đá). Ca chạy \texttt{rho917} đổi $\rho$ chung này sang 917 '
+          r'để kiểm tra dự đoán định lượng: mặt pha của Fluent dịch $+4{,}5$--$4{,}8\%$ so với ca chính, '
+          r'đúng chiều và độ lớn dự kiến; sai số so với twin ở ca chạy này phản ánh khác biệt tham số '
+          r'có chủ ý, không phải sai số mô hình. Sai số mặt pha lớn nhất của \texttt{grid200} (3,84\%) '
+          r'rơi vào mốc 25~s khi lớp đá mới dày 1,2~mm (lệch 0,046~mm); từ 600~s trở đi sai số dưới 0,3\%.',
           r'\end{table}']
     OUT.write_text('\n'.join(L) + '\n', encoding='utf-8')
     PROV.write_text(json.dumps({'rows': rows, 'thresholds': th, 'source_sha256': prov,

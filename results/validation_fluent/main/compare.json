@@ -1,6 +1,6 @@
 {
   "run": "main",
-  "dir": "C:\\Users\\nguye\\OneDrive\\Máy tính\\NCKH2027\\data\\ansys\\main",
+  "dir": "data/ansys/main",
   "rows": [
     {
       "t": 25.0,

@@ -32,7 +32,7 @@ def L(vi, en):
 
 CAT_LABEL = L({"trong": "chỉ trong vùng HX", "ca_hai": "trong + ngoài vùng HX", "ngoai": "chỉ ngoài vùng HX"},
               {"trong": "HX zone only", "ca_hai": "inside + outside HX zone", "ngoai": "outside HX zone only"})
-BAR = {"mac_dinh": "#6250d6", "toi_thieu": "#e87ba4"}
+BAR = {"mac_dinh": "#6250d6", "ba": "#a8327a", "hai": "#e87ba4"}
 MM = 1 / 25.4
 HX = set(C.HX_NODES)
 
@@ -63,7 +63,7 @@ def main():
     res = json.loads(raw)
     sel = res["chon_tren_phat_trien"]
     plt.rcParams.update({"font.size": 8, "font.family": "DejaVu Sans", "mathtext.fontset": "dejavusans", "axes.edgecolor": GRAY, "axes.labelcolor": INK,
-                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6})
+                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6, "pdf.fonttype": 42})
     fig = plt.figure(figsize=(180 * MM, 78 * MM), constrained_layout=True)
     gs = fig.add_gridspec(1, 3, width_ratios=[1, 1, 1.15])
     axes = [fig.add_subplot(gs[0, 0]), None, fig.add_subplot(gs[0, 2])]
@@ -89,15 +89,15 @@ def main():
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _p: f"{v:g}"))
         ax.yaxis.set_minor_locator(matplotlib.ticker.NullLocator())
         ax.set_xticks(range(1, 7)); ax.set_xlim(0.5, 6.5)
-        ax.set_xlabel(L("Số cảm biến Pt100 (cấp A)", "Pt100 sensors, class A (count)"), color=INK)
-        ax.set_title(names[est], loc="left", fontsize=8, color=INK)
+        ax.set_xlabel(L("Số cảm biến Pt100 (cấp A)", "Number of class-A Pt100 sensors"), color=INK)
+        ax.set_title(names[est], loc="left", fontsize=8, color=INK, fontweight="bold")
         ax.grid(axis="y", color=GRID, lw=0.5, zorder=0)
         for sp in ("top", "right"):
             ax.spines[sp].set_visible(False)
         summary[est] = {"bo": [{"nodes": v["nodes"], "rmse_do_kW": v["rmse_do_kW"], "ci": v.get("ci_rmse_do_kW"),
                                 "dat": placement(v["nodes"])} for v in pts], "P3A_chon": sel[est]["P3A"],
                         "ket_luan": res["theo_uoc_luong"][est]["ket_luan_xa"]}
-    axes[0].set_ylabel(L("RMSE sai số do đo trần xả, kW", "Measurement-induced RMSE\nof the discharge ceiling, kW"))
+    axes[0].set_ylabel(L("RMSE sai số do đo trần xả, kW", "Measurement-induced RMSE\nof the discharge ceiling (kW)"))
     axes[0].text(6.4, eps * 0.82, f"{EPS} = {fmt(eps, 2)} kW", ha="right", va="top", fontsize=7, color=INK)
     plt.setp(axes[1].get_yticklabels(), visible=False)
 
@@ -112,32 +112,41 @@ def main():
         akey = "n" + "-".join(map(str, sel[est]["P3A"]))
         en = "UKF" if est == "E1" else L("nội suy", "interp.")
         series.append((f"{en} · {L('bộ v3', 'v3 set')}", det[dkey], "mac_dinh", est))
-        series.append((f"{en} · {L('tối thiểu', 'minimal')} {{{', '.join(map(str, sel[est]['P3A']))}}}", det[akey], "toi_thieu", est))
-    w = 0.19
-    ymax = 60.0
+        series.append((f"{en} · {L('tối thiểu', 'minimal')} {{{', '.join(map(str, sel[est]['P3A']))}}}", det[akey],
+                       "hai" if len(sel[est]["P3A"]) == 2 else "ba", est))
+        if est == "E1":
+            xa = res["theo_uoc_luong"]["E1"]["xa"]
+            for nodes, row in ((sel["E1"]["P3A"], det[akey]), (C.DEFAULT, det[dkey])):
+                k = "n" + "-".join(map(str, nodes)) + "_A"
+                assert row == {c: xa[k if c == "khong_loi" else f"{k}_{c}"]["lan_can_vuot_eps"] for c in conds}, nodes
+            det25 = {c: xa["n2-5_A" if c == "khong_loi" else f"n2-5_A_{c}"]["lan_can_vuot_eps"] for c in conds}
+            series.append((f"{en} · {L('tối thiểu', 'minimal')} {{2, 5}}", det25, "hai", est))
+    w = 0.15
+    ymax = 70.0
     for i, (lbl, det, kind, est) in enumerate(series):
         for j, c in enumerate(conds):
             v = 100.0 * (det.get(c) or 0.0)
-            ax.bar(j + (i - 1.5) * w, min(v, ymax), w * 0.92, color=BAR[kind], hatch=("////" if est == "E2" else None),
+            ax.bar(j + (i - 2) * w, min(v, ymax), w * 0.92, color=BAR[kind], hatch=("////" if est == "E2" else None),
                    edgecolor="white", lw=0.4, label=lbl if j == 0 else None, zorder=3)
             if v > ymax:
-                ax.text(j + (i - 1.5) * w, ymax - 1.0, f"{fmt(v, 0)} %", rotation=90, ha="center", va="top", fontsize=7,
+                ax.text(j + (i - 2) * w, ymax - 1.0, f"{fmt(v, 1 if 99.5 <= v < 100 else 0)} %", rotation=90, ha="center", va="top", fontsize=7,
                         color=INK, zorder=4)
     ax.axhline(100.0 * C.P3D_FRAC, color=INK, lw=1.0, ls=(0, (4, 2)), zorder=2)
-    ax.text(-0.45, 100.0 * C.P3D_FRAC + 0.8, L("ngưỡng 5 %", "5 % threshold"), ha="left", va="bottom", fontsize=7, color=INK)
+    ax.text(-0.45, 100.0 * C.P3D_FRAC + 0.8, L("ngưỡng\n5 %", "5 %\nthreshold"), ha="left", va="bottom", fontsize=7, color=INK)
     ax.set_xticks(range(len(conds))); ax.set_xticklabels([cond_lbl[c] for c in conds], fontsize=7)
-    ax.set_ylim(0, ymax); ax.set_ylabel(L(f"Lan can vượt SoP thật quá {EPS}, % mẫu", f"Guard above true SoP\nby > {EPS}, % of samples"))
-    ax.set_title(L("(c) Lan can khi lỗi 1 cảm biến HX", "(c) Guard under one HX-sensor fault"), loc="left", fontsize=8, color=INK)
+    ax.set_ylim(0, ymax); ax.set_ylabel(L(f"Lan can vượt SoP thật quá {EPS}, % mẫu", f"Guard above true SoP by > {EPS}\n(% of samples)"))
+    ax.set_title(L("(c) Lan can khi lỗi 1 cảm biến HX", "(c) One HX-sensor fault"), loc="left", fontsize=8, color=INK,
+                 fontweight="bold")
     ax.grid(axis="y", color=GRID, lw=0.5, zorder=0)
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
-    ax.legend(frameon=False, fontsize=7, loc="upper left")
+    ax.legend(frameon=False, fontsize=7, loc="upper left", labelspacing=0.3)
 
     hs = [plt.Line2D([], [], marker="o", ls="", ms=5, color=c, mec="white") for c in CAT.values()]
     rings = [object(), object()]
     hs += rings
-    fig.legend(hs, list(CAT_LABEL.values()) + L(["vòng liền: bộ ≤ 3 chọn trên phát triển", "vòng đứt: bộ 5 cảm biến của v3"],
-                                                ["solid ring: set ≤ 3 chosen on development data", "dashed ring: 5-sensor set of v3"]),
+    fig.legend(hs, list(CAT_LABEL.values()) + L(["vòng liền: bộ ≤ 3 cảm biến tốt nhất", "vòng đứt: bộ 5 cảm biến của v3"],
+                                                ["solid ring: best ≤ 3-sensor set", "dashed ring: 5-sensor set of v3"]),
                loc="outside lower center", ncol=3, frameon=False, fontsize=7,
                handler_map={rings[0]: HandlerRing(1.1, "-"), rings[1]: HandlerRing(0.8, (0, (2, 1.5)))})
     OUT.parent.mkdir(parents=True, exist_ok=True)

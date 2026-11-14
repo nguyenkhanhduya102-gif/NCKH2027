@@ -77,7 +77,7 @@ def ve(d):
     plt.rcParams.update({
         'figure.facecolor': 'white', 'axes.facecolor': 'white', 'savefig.facecolor': 'white',
         'font.family': 'DejaVu Sans', 'mathtext.fontset': 'dejavusans', 'font.size': 8,
-        'axes.labelsize': 8, 'axes.titlesize': 8.5, 'axes.titleweight': 'bold',
+        'axes.labelsize': 8, 'axes.titlesize': 8, 'axes.titleweight': 'bold', 'pdf.fonttype': 42,
         'xtick.labelsize': 7.5, 'ytick.labelsize': 7.5,
         'axes.edgecolor': AXIS, 'axes.linewidth': 0.6,
         'xtick.color': MUTED, 'ytick.color': MUTED, 'text.color': INK,
@@ -89,9 +89,9 @@ def ve(d):
     fmt = matplotlib.ticker.FuncFormatter(lambda v, _: dec(f'{v:g}'))
 
     for k, (ax, y, dinh_muc, ten, nhan_y) in enumerate((
-            (axes[0], p_dis, 230.0, L('(a) Trần công suất XẢ', '(a) DISCHARGE power ceiling'),
+            (axes[0], p_dis, 230.0, L('(a) Trần công suất XẢ', '(a) Discharge power ceiling'),
              L('$P_{\\mathrm{phys}}$ xả (kW)', '$P_{\\mathrm{phys}}$, discharge (kW)')),
-            (axes[1], p_chg, 195.0, L('(b) Trần công suất NẠP', '(b) CHARGE power ceiling'),
+            (axes[1], p_chg, 195.0, L('(b) Trần công suất NẠP', '(b) Charge power ceiling'),
              L('$P_{\\mathrm{phys}}$ nạp (kW)', '$P_{\\mathrm{phys}}$, charge (kW)')))):
         ax.axvspan(0, SOC_LO, color=MUTED, alpha=0.13, lw=0, zorder=0)
         ax.axvspan(SOC_HI, 1.0, color=MUTED, alpha=0.13, lw=0, zorder=0)
@@ -121,6 +121,12 @@ def ve(d):
         ax.set_xlabel(L('Trạng thái tích trữ SoC (–)', 'State of charge SoC (–)'))
         ax.set_ylabel(nhan_y)
         ax.set_title(ten, loc='left', color=INK, pad=5)
+        y0, y1 = ax.get_ylim()
+        ax.set_ylim(y0, y1)
+        ax.grid(False, axis='y')
+        for t in ax.get_yticks():
+            if y0 <= t <= y1 and abs(t - dinh_muc) > 10:
+                ax.axhline(t, color=plt.rcParams['grid.color'], lw=plt.rcParams['grid.linewidth'], zorder=0.5)
     h, lab = axes[0].get_legend_handles_labels()
     h.append(Patch(facecolor=MUTED, alpha=0.13, lw=0))
     lab.append(L('ngoài dải SoC $[0{,}05;\\,0{,}95]$', 'outside SoC range $[0.05,\\,0.95]$'))
@@ -144,9 +150,10 @@ CAP_VI = r"""% Chen trong tai lieu da nap graphicx; manuscript/preamble.tex da d
   (b) chiều nạp, $\Delta T=T_{\mathrm{hx}}-T_{\mathrm{chiller}}$. Màu phân biệt bước đang
   nạp và bước đang xả, nên sự tách đôi là tách theo \emph{lịch sử} nhiệt, không phải theo
   thiết kế thí nghiệm. Đường nét đứt là định mức thiết bị; vùng xám là ngoài dải vận hành
-  $\mathrm{SoC}\in[0{,}05;0{,}95]$. Thanh dọc đánh dấu ô SoC rộng 0,02 có chênh lệch lớn
-  nhất: @GX@~kW ở chiều xả và @GN@~kW ở chiều nạp. Trung vị chênh lệch trong một ô SoC là
-  @MX@~kW (xả) và @MN@~kW (nạp), trên @BX@ và @BN@ ô.
+  $\mathrm{SoC}\in[0{,}05;0{,}95]$. Thanh dọc đánh dấu khoảng SoC rộng 0,02 có chênh lệch lớn
+  nhất, @GX@~kW; trung vị chênh lệch trong một khoảng SoC là @MX@~kW, trên @BX@ khoảng.
+  Hai chiều có cùng các giá trị này vì trong twin cả hai trần dùng chung $UA$ và $T_{\mathrm{hx}}$,
+  nên tổng $P_{\mathrm{phys}}$ của hai chiều bằng $UA\,(T_{\mathrm{return}}-T_{\mathrm{chiller}})$, không đổi.
   Vì vậy SoC tổng không xác định duy nhất công suất khả thi, và mọi mô hình nội rút
   $P_{\mathrm{phys}}$ về hàm của riêng SoC đều sai có hệ thống.}
   \label{fig:pphys-soc}
@@ -167,8 +174,9 @@ CAP_EN = r"""% Insert in a document that loads graphicx; manuscript/preamble.tex
   discharging steps, so the split follows the thermal \emph{history}, not an experimental design.
   Dashed line: equipment rating; grey band: outside the operating range
   $\mathrm{SoC}\in[0.05,0.95]$. The vertical bar marks the 0.02-wide SoC bin with the largest
-  spread: @GX@~kW in discharge and @GN@~kW in charge. The median spread within a SoC bin is
-  @MX@~kW (discharge) and @MN@~kW (charge), over @BX@ and @BN@ bins.
+  spread, @GX@~kW; the median spread within a SoC bin is @MX@~kW, over @BX@ bins. Both directions
+  share these values because in the twin both ceilings use the same $UA$ and $T_{\mathrm{hx}}$, so the
+  sum of the two $P_{\mathrm{phys}}$ equals $UA\,(T_{\mathrm{return}}-T_{\mathrm{chiller}})$, which is constant.
   Total SoC therefore does not uniquely determine the feasible power, and any internal model that
   reduces $P_{\mathrm{phys}}$ to a function of SoC alone is systematically wrong.}
   \label{fig:pphys-soc}

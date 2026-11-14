@@ -1,6 +1,6 @@
 {
   "run": "rho917",
-  "dir": "C:\\Users\\nguye\\OneDrive\\Máy tính\\NCKH2027\\data\\ansys\\rho917",
+  "dir": "data/ansys/rho917",
   "rows": [
     {
       "t": 25.0,

@@ -1,6 +1,6 @@
 {
   "run": "grid200",
-  "dir": "C:\\Users\\nguye\\OneDrive\\Máy tính\\NCKH2027\\data\\ansys\\grid200",
+  "dir": "data/ansys/grid200",
   "rows": [
     {
       "t": 25.0,

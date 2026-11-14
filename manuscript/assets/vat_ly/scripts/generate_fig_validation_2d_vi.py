@@ -71,6 +71,8 @@ def main():
     selected = [25., 200., 600., 1800.]
     profiles = {tt: collapse_y(read_fluent_snapshot(paths[tt])) for tt in selected}
 
+
+
     RL_N, RL_DT = 30, 120.0
     rl_marks = [RL_DT*k for k in range(1, int(round(t.max()/RL_DT))+1)]
     rl = twin_reference(dt=RL_DT, n_nodes=RL_N, marks=rl_marks)
@@ -166,7 +168,7 @@ def main():
     time_axis(ax)
     ax.set_yscale('log')
     ax.set(ylabel=L('Sai số (%, thang log)', 'Error (%, log scale)'), ylim=(.008, 300))
-    ax.set_yticks([.01, .1, 1, 5, 10])
+    ax.set_yticks([.01, .1, 1, 10])
     ax.yaxis.set_minor_locator(matplotlib.ticker.NullLocator())
     ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(
         lambda v, _: dec(f'{v:g}')))

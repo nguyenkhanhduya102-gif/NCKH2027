@@ -27,14 +27,14 @@ def L(vi, en):
     return en if LANG == "en" else vi
 
 
-GUARD_LABEL = L({"UA": "L-UA (hiện hành)", "K1": "L-K1 (hiệu chuẩn theo bộ điều khiển)", "K0": "L-K0 (hiệu chuẩn tĩnh)",
+GUARD_LABEL = L({"UA": "L-UA (hiện hành)", "K1": "L-K1 (theo bộ điều khiển)", "K0": "L-K0 (tĩnh)",
                  "K2": "L-K2 (ACI)", "tang": "L-Tang (trần cố định)", "oracle": "L-oracle (trần thật)"},
-                {"UA": "L-UA (current)", "K1": "L-K1 (per-controller calibration)", "K0": "L-K0 (static calibration)",
+                {"UA": "L-UA (current)", "K1": "L-K1 (per controller)", "K0": "L-K0 (static)",
                  "K2": "L-K2 (ACI)", "tang": "L-Tang (fixed ceiling)", "oracle": "L-oracle (true ceiling)"})
 JIT = {"oracle": 0.0, "tang": 1.0, "K0": 2.0, "K1": 3.0, "K2": 4.0, "UA": 5.0}
 CTRL_MARK = {"rulebased": "o", "spreading": "s", "mpc": "^", "rl": "D"}
 CTRL_LABEL = {"rulebased": "RuleBased", "spreading": "RuleBased-Spr", "mpc": "MPC",
-              "rl": L("RL (O1b, TB 10 seed)", "RL (O1b, mean of 10 seeds)")}
+              "rl": L("RL (O1b, 10 seed)", "RL (O1b, 10 seeds)")}
 SCEN = L({"S1": "S1 dịch tải thường", "S2a": "S2a HX × 0,5", "S2b": "S2b HX × 0,35", "S3": "S3 quá tải 130 %"},
          {"S1": "S1 load shifting", "S2a": "S2a HX × 0.5", "S2b": "S2b HX × 0.35", "S3": "S3 130 % overload"})
 MM = 1 / 25.4
@@ -88,10 +88,10 @@ def fig1(rows):
         ax.set_yticks([0, 1, 2, 5, 10, 20, 50, 100])
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _p: f"{v:g}"))
         ax.set_xlim(left=-0.04 * span)
-        ax.set_title(SCEN[sc], loc="left", fontsize=8, color=INK)
-        ax.set_xlabel(L("Chặn thừa, kWh/ngày", "Over-blocking, kWh/day"), color=INK)
+        ax.set_title(f"({'abcd'[list(SCEN).index(sc)]}) {SCEN[sc]}", loc="left", fontsize=8, color=INK, fontweight="bold")
+        ax.set_xlabel(L("Chặn thừa (kWh/ngày)", "Over-blocking (kWh/day)"), color=INK)
         style(ax)
-    axes[0].set_ylabel(L("Lệnh xả không khả thi, %", "Infeasible discharge\ncommands, %"))
+    axes[0].set_ylabel(L("Lệnh xả không khả thi (%)", "Infeasible discharge\ncommands (%)"))
     axes[0].text(axes[0].get_xlim()[1], LIM * 1.08, "α + 2 = 7 %", ha="right", va="bottom", fontsize=7, color=INK)
     h = [Line2D([], [], ls="", marker="o", ms=5, mfc=GUARD_COLOR[g], mec=INK, mew=0.5, label=GUARD_LABEL[g]) for g in GUARD_COLOR]
     h += [Line2D([], [], ls="", marker=CTRL_MARK[c], ms=5, mfc="white", mec=INK, mew=0.7, label=CTRL_LABEL[c]) for c in CTRL_MARK]
@@ -120,11 +120,11 @@ def fig2(rows):
         ax.set_ylim(0, 24.5)
         ax.set_xticks(range(len(ctrls)))
         ax.set_xticklabels(["Rule", "Spr", "MPC", "RL"], fontsize=7)
-        ax.set_title(SCEN[sc], loc="left", fontsize=8, color=INK)
+        ax.set_title(f"({'abcd'[list(SCEN).index(sc)]}) {SCEN[sc]}", loc="left", fontsize=8, color=INK, fontweight="bold")
         ax.grid(axis="y", color=GRID, lw=0.5, zorder=0)
         for sp in ("top", "right"):
             ax.spines[sp].set_visible(False)
-    axes[0].set_ylabel(L("Lệnh xả không khả thi, %", "Infeasible discharge commands, %"))
+    axes[0].set_ylabel(L("Lệnh xả không khả thi (%)", "Infeasible discharge commands (%)"))
     axes[0].text(-0.45, LIM + 0.3, "7 %", ha="left", va="bottom", fontsize=7, color=INK)
     fig.legend(loc="outside lower center", ncol=3, frameon=False, fontsize=7)
     fig.savefig(OUT2)
@@ -133,7 +133,7 @@ def fig2(rows):
 
 def main():
     plt.rcParams.update({"font.size": 8, "font.family": "DejaVu Sans", "axes.edgecolor": GRAY, "axes.labelcolor": INK,
-                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6})
+                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6, "pdf.fonttype": 42})
     rows, det, rl = collect()
     fig1(rows)
     fig2(rows)

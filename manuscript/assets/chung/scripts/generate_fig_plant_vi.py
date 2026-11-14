@@ -70,7 +70,7 @@ def lane(ax, y0, y1, title, color):
 def num(s):
     """Số trong nhãn: bản vi giữ dấu phẩy thập phân, bản en dùng dấu chấm và dấu phẩy hàng nghìn."""
     return s if LANG == "vi" else s.replace("2,96", "2.96").replace("2,17", "2.17").replace("12,69", "12.69") \
-        .replace("1 052", "1,052").replace("11 345", "11,345")
+        .replace("1 069", "1,069").replace("11 345", "11,345")
 
 
 def main():
@@ -89,11 +89,11 @@ def main():
 
     lane(ax, 40, 73, L("TẦNG 2 · CẤP LẠNH TRỰC TIẾP", "TIER 2 · DIRECT COOLING"), C["blue"])
     box(ax, 4, 44, 22, 17, L("LƯỚI\nĐIỆN", "GRID"), C["orange_bg"], C["orange"], bold=True)
-    box(ax, 38, 44, 34, 17, num(L("CHILLER NỀN\n650 kW$_{th}$\nCOP 2,96", "BASE CHILLER\n650 kW$_{th}$\nCOP 2,96")),
+    box(ax, 38, 44, 34, 17, num(L("CHILLER NỀN\n650 kW$_{\\mathrm{th}}$\nCOP 2,96", "BASE CHILLER\n650 kW$_{\\mathrm{th}}$\nCOP 2,96")),
         C["blue_bg"], C["blue"])
     box(ax, 82, 44, 28, 17, L("ỐNG GÓP\nNƯỚC LẠNH", "CHILLED-WATER\nHEADER"), C["gray_bg"], C["gray"])
-    box(ax, 128, 44, 48, 17, num(L("HOTEL LARGE\n11 345 m², tải 24/7\nđỉnh ≈ 766 kW$_{th}$",
-                                   "HOTEL LARGE\n11 345 m², 24/7 load\npeak ≈ 766 kW$_{th}$")),
+    box(ax, 128, 44, 48, 17, num(L("HOTEL LARGE\n11 345 m², tải 24/7\nđỉnh ≈ 766 kW$_{\\mathrm{th}}$",
+                                   "HotelLarge\n11 345 m², 24/7 load\npeak ≈ 766 kW$_{\\mathrm{th}}$")),
         C["brown_bg"], C["brown"])
     arrow(ax, (26, 52.5), (38, 52.5), C["orange"])
     label(ax, 32, 56.5, L("điện", "power"), C["orange"])
@@ -105,14 +105,14 @@ def main():
 
     lane(ax, 6, 37, L("TẦNG 3 · NẠP VÀ XẢ NGÂN HÀNG ĐÁ", "TIER 3 · ICE-BANK STORAGE"), C["cyan"])
     box(ax, 4, 9, 22, 17, L("LƯỚI\nĐIỆN", "GRID"), C["orange_bg"], C["orange"], bold=True)
-    box(ax, 36, 9, 30, 17, num(L("MÁY LÀM ĐÁ\n195 kW$_{th}$\nCOP 2,17", "ICE CHILLER\n195 kW$_{th}$\nCOP 2,17")),
+    box(ax, 36, 9, 30, 17, num(L("MÁY LÀM ĐÁ\n195 kW$_{\\mathrm{th}}$\nCOP 2,17", "ICE CHILLER\n195 kW$_{\\mathrm{th}}$\nCOP 2,17")),
         C["cyan_bg"], C["cyan"])
     bx, by, bw, bh = 82, 9, 72, 20
     ax.add_patch(FancyBboxPatch((bx, by), bw, bh, boxstyle="round,pad=0,rounding_size=1.6",
                                 facecolor=C["blue_bg"], edgecolor=C["cyan"], lw=1.0, zorder=3))
     ax.text(bx + bw / 2, by + bh - 2.8, L("NGÂN HÀNG ĐÁ PCM", "PCM ICE BANK"), ha="center", va="center",
             fontsize=FS, fontweight="bold", color=C["ink"], zorder=4)
-    ax.text(bx + bw / 2, by + bh - 6.6, num(L("47 mô-đun · 12,69 m³ · 1 052 kWh$_{th}$", "47 modules · 12,69 m³ · 1 052 kWh$_{th}$")),
+    ax.text(bx + bw / 2, by + bh - 6.6, num(L("47 mô-đun · 12,69 m³ · 1 069 kWh$_{\\mathrm{th}}$", "47 modules · 12,69 m³ · 1 069 kWh$_{\\mathrm{th}}$")),
             ha="center", va="center", fontsize=FS_LAB, color=C["ink"], zorder=4)
     sx0, sy0, sh = bx + 5.5, by + 4.4, 3.4
     nw = (bw - 8.5) / N_NODES
@@ -134,7 +134,7 @@ def main():
     arrow(ax, (66, 17.5), (82, 17.5), C["cyan"], 1.8)
     label(ax, 74, 22.5, L("nạp\n−5 °C", "charge\n−5 °C"), C["cyan"])
     path(ax, [(96, 29), (96, 44)], C["blue"], 1.8, halo=True)
-    label(ax, 96, 32.2, L("xả ≤ 230 kW$_{th}$", "discharge ≤ 230 kW$_{th}$"), C["blue"])
+    label(ax, 96, 32.2, L("xả ≤ 230 kW$_{\\mathrm{th}}$", "discharge ≤ 230 kW$_{\\mathrm{th}}$"), C["blue"])
     ax.add_patch(Circle((96, 38.6), 2.0, facecolor="white", edgecolor=C["ink"], lw=0.9, zorder=6))
     ax.text(96, 38.6, "E", ha="center", va="center", fontsize=FS_SM, fontweight="bold", color=C["ink"], zorder=7)
     label(ax, 99.2, 38.6, L("đồng hồ năng lượng", "energy meter"), C["ink"], fs=FS_SM, ha="left")
@@ -153,8 +153,6 @@ def main():
     for x, color, name, ls in items:
         ax.plot([x, x + 6], [y, y], color=color, lw=1.3, ls=ls)
         ax.text(x + 7.5, y, name, fontsize=FS_LAB, va="center", color=C["gray"])
-    ax.text(W - 2, y, L("Công suất theo nhiệt lạnh", "Thermal power"), fontsize=FS_LAB, ha="right",
-            va="center", color=C["gray"])
 
     out = OUT / f"fig_plant_{LANG}.pdf"
     fig.savefig(out, facecolor="white")

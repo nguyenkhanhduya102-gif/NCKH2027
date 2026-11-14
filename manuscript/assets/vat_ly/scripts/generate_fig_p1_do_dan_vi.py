@@ -41,9 +41,9 @@ EN = {"rắn": "solid", "có mặt pha": "front", "lỏng\n(ngoài)": "liquid\n(
       TITLE["dis"]: "(a) Discharge: heat enters through the plate layer",
       TITLE["chg"]: "(b) Charge: heat leaves through the plate layer",
       "Pha của vùng trao đổi nhiệt (5 mm sát tấm)": "Phase of the HX zone (5 mm next to the plate)",
-      YLABEL: r"Effective conductance $P/(A\,\Delta T)$, W/(m²K)",
+      YLABEL: r"Effective conductance $P/(A\,\Delta T)$ (W m$^{-2}$ K$^{-1}$)",
       "UA danh định 150": "nominal UA 150",
-      "Hệ số màng phía chất tải nhiệt, W/(m²K)": "Heat-transfer-fluid film coefficient, W/(m²K)"}
+      "Hệ số màng phía chất tải nhiệt, W/(m²K)": "Heat-transfer-fluid film coefficient (W m$^{-2}$ K$^{-1}$)"}
 
 
 def tr(s):
@@ -85,7 +85,7 @@ def main():
     S = summarize(rows)
 
     plt.rcParams.update({"font.size": 8, "font.family": "DejaVu Sans", "mathtext.fontset": "dejavusans", "axes.edgecolor": GRAY, "axes.labelcolor": INK,
-                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6})
+                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6, "pdf.fonttype": 42})
     fig, axes = plt.subplots(1, 2, figsize=(180 * MM, 74 * MM), sharey=True, constrained_layout=True)
     off = np.linspace(-0.27, 0.27, len(H_ORDER))
     for ax, dirn in zip(axes, ("dis", "chg")):
@@ -109,10 +109,12 @@ def main():
         ax.get_yaxis().set_major_formatter(matplotlib.ticker.FuncFormatter(
             lambda v, _p: f"{v:g}" if LANG == "en" else f"{v:g}".replace(".", ",")))
         ax.yaxis.set_minor_locator(matplotlib.ticker.NullLocator())
-        ax.grid(axis="y", color=GRID, lw=0.5, zorder=0)
+        for t in ax.get_yticks():
+            if t != C.UA_PER_AREA:
+                ax.axhline(t, color=GRID, lw=0.5, zorder=0)
         for sp in ("top", "right"):
             ax.spines[sp].set_visible(False)
-        ax.set_title(tr(TITLE[dirn]), loc="left", fontsize=8, color=INK)
+        ax.set_title(tr(TITLE[dirn]), loc="left", fontsize=8, color=INK, fontweight="bold")
         ax.set_xlabel(tr("Pha của vùng trao đổi nhiệt (5 mm sát tấm)"), color=INK)
     axes[0].set_ylabel(tr(YLABEL))
     axes[1].text(len(CATS["chg"]) - 0.45, C.UA_PER_AREA * 0.93, tr("UA danh định 150"), ha="right", va="top", color=INK, fontsize=7)

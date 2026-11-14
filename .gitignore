@@ -1,3 +1,16 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+desktop.ini
+Thumbs.db
+.DS_Store
+manuscript/assets/*/plots/*
+!manuscript/assets/*/plots/.gitkeep
+manuscript/assets/*/diagrams/*
+!manuscript/assets/*/diagrams/.gitkeep
+manuscript/assets/*/tables/*
+!manuscript/assets/*/tables/.gitkeep
+manuscript/assets/*/captions/*
+!manuscript/assets/*/captions/.gitkeep
+manuscript/assets/*/scripts/*.tex
+manuscript/assets/*/scripts/*.json

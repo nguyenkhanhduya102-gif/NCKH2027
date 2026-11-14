@@ -1,4 +1,4 @@
-"""Hình đánh đổi kinh tế duy nhất của bài (Phụ lục E mục 9;: tiết kiệm × khả thi × dịch vụ, mọi bộ điều khiển và tầng."""
+"""Hình đánh đổi kinh tế duy nhất của bài (Phụ lục E mục 9; LUAN_DIEM mục 20): tiết kiệm × khả thi × dịch vụ, mọi bộ điều khiển và tầng."""
 import sys
 sys.dont_write_bytecode = True
 import hashlib
@@ -112,7 +112,7 @@ fig.subplots_adjust(left=0.105, right=0.86, top=0.97, bottom=0.13)
 cmap = plt.get_cmap('Oranges')
 umax = max(p[4] for p in pts)
 norm = matplotlib.colors.Normalize(0, umax)
-OFF = {'RuleBased': (6, 3), 'RuleBased-Spr': (-6, -6), 'MPC': (-6, 2), 'RL+LSTM': (22, 13), 'RL thuần': (8, -8),
+OFF = {'RuleBased': (6, 3), 'RuleBased-Spr': (-6, -6), 'MPC': (-6, 2), 'RL+LSTM': (40, 10), 'RL thuần': (8, -8),
        'v1 phạt mềm': (8, 8), 'v1 chiếu cứng': (8, -8), 'v1 PCRL': (10, 0), 'v2 phạt mềm': (-8, 8),
        'v2 chiếu cứng': (8, 8), 'v2 PCRL': (22, 1), 'v3 O0 (cảm biến)': (8, -15), 'v3 O1b (cảm biến)': (-8, 0),
        'v3 O1a (oracle)': (-8, 6), 'v3 O2 (oracle)': (-8, 6)}
@@ -126,8 +126,7 @@ ax.set_yscale('log')
 ax.set_xlim(-4.0, 8.4)
 ax.axvline(0, color=MUTED, lw=0.6)
 ax.set_xlabel(L('Tiết kiệm chi phí so với không có bể (%)', 'Cost savings relative to no storage (%)'))
-ax.set_ylabel(L('Lệnh thô vượt trần $UA$ danh định của twin\n(kWh/ngày, thang log)',
-                'Raw commands above the twin nominal-$UA$\nceiling (kWh/day, log scale)'))
+ax.set_ylabel(L('Lệnh thô vượt trần $UA$ danh định (kWh/ngày)', 'Raw excess over nominal-$UA$ ceiling (kWh/day)'))
 ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: dec(v)))
 ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: dec(v)))
 ax.spines[['top', 'right']].set_visible(False)

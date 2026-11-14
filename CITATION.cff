@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated article and this archive."
+title: "Ice-bank cold storage: state of power, physics placement in RL, and a calibrated feasibility layer (code and data)"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Khanh Duy
+  - family-names: Do
+    given-names: Cao Trung
+license: MIT
+repository-code: "https://github.com/nguyenkhanhduya102-gif/NCKH2027"
+keywords:
+  - ice thermal energy storage
+  - state of power
+  - reinforcement learning
+  - conformal prediction
+  - phase change material

@@ -1,6 +1,6 @@
 {
   "run": "mush5",
-  "dir": "C:\\Users\\nguye\\OneDrive\\Máy tính\\NCKH2027\\data\\ansys\\mush5",
+  "dir": "data/ansys/mush5",
   "rows": [
     {
       "t": 25.0,

@@ -24,7 +24,7 @@ training logs, per-step evaluation logs, and the full development/test record se
 
 ## Setup
 
-Python 3.11–3.13.
+Python 3.11–3.13 (the results were produced with Python 3.13 and the versions pinned in `requirements.txt`).
 
 ```bash
 pip install -r requirements.txt
@@ -42,8 +42,11 @@ it falls back to a synthetic load without raising an error, and results will dif
 - Training an agent: `python -m src.train --mode train_pcrl --timesteps 200000 --algorithm SAC`
   (see `src/agents/env_config.py` for the configurations used).
 - Physics studies: entry points in `phys/p1_sop`, `phys/p2_map`, `phys/p3_sensors`, `phys/p4_gap`, `phys/p5_feasibility`.
-- Figures and tables: `python manuscript/assets/<part>/scripts/<script>.py`; each script reads only the
-  JSON files listed at its top and writes to `manuscript/assets/<part>/plots|diagrams|tables/`.
+- Figures and tables: `python manuscript/assets/<part>/scripts/<script>.py [--lang en]`; each script reads only the
+  JSON files listed at its top and writes to `manuscript/assets/<part>/plots|diagrams|tables/` (`--lang en` gives the
+  English labels used in the article). The table of the six guardrails is produced by
+  `manuscript/assets/vat_ly/scripts/generate_tab_p5_lan_can_vi.py` and the feasibility-layer diagram by
+  `generate_fig_lop_kha_thi_so_do_vi.py`.
 
 Statistics: the unit of replication is the training seed; effects are seed-paired mean differences with
 percentile-bootstrap CI95; p-values are exact sign-flip tests with Holm correction within pre-declared
@@ -59,6 +62,30 @@ is identical to the original once string literals are ignored, and a one-day sim
 action sequence gives a bit-identical SHA-256 hash of all observations and rewards in both versions.
 The `git_hash` fields inside result JSON files refer to commits of the working repository.
 
+The figure and table scripts under `manuscript/assets/` were refreshed on 2026-11-14 to the versions that
+produced the figures of the submitted article, cleaned in the same way (same abstract syntax tree as the
+working versions once docstrings are ignored). Two deliberate differences: the quick PDF preview of the RQ2
+table was removed (it needed the authors' local LaTeX set-up), and `v3_common.py` looks up `tectonic` on the
+PATH. Machine-specific absolute paths stored in `results/validation_fluent/*/compare.json` and in one
+provenance file were replaced by repository-relative paths; no numerical value was changed.
+
+## Known limitations
+
+- The protocol documents of the physics studies (`docs/phys/P*.md`) are not included. The configuration
+  fingerprint of `phys/p1_sop`, `phys/p2_map`, `phys/p3_sensors` and `phys/p5_feasibility` hashes these documents,
+  so the P1–P5 entry points stop with `FileNotFoundError` until the documents are supplied (available from the
+  authors on request).
+- The data fingerprints of P1–P3 include the absolute path of the working repository and the exact source bytes
+  of that repository, so the shipped intermediate state files are rejected by the P2 loader on any other machine.
+  The P2 figure (`generate_fig_p2_soc_sop_vi.py`) therefore cannot be redrawn from the shipped files; the numbers it
+  reports are in `results/phys/P2/p2_test.json` and `manuscript/assets/vat_ly/provenance/fig_p2_soc_sop_vi_data.json`.
+- All other figure and table scripts run from this repository alone. Captions and footnotes of some tables
+  were shortened by hand in the article; the numbers are identical.
+
 ## Licence and citation
 
-To be added by the authors before publication.
+Code: MIT License. Result files and the Fluent outputs of this study: CC BY 4.0. Third-party inputs keep their
+original terms (see `LICENSE`).
+
+Please cite the associated article and the archived version of this repository (see `CITATION.cff`;
+the DOI is added when the archive is created).

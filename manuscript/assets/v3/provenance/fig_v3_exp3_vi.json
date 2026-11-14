@@ -1,8 +1,8 @@
 {
  "tep": "fig_v3_exp3_vi",
  "script": "manuscript/assets/v3/scripts/generate_v3_fig_exp3.py",
- "sinh_luc": "2026-10-24T12:38:17",
- "repo_head": "dd054b9",
+ "sinh_luc": "2026-11-04T12:40:50",
+ "repo_head": "27f4894",
  "lenh": "python manuscript/assets/v3/scripts/generate_v3_fig_exp3.py",
  "nguon": {
   "results/exp3_data_efficiency/exp3_final.json": {

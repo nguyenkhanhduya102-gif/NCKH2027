@@ -1,6 +1,6 @@
 {
   "run": "dt05",
-  "dir": "C:\\Users\\nguye\\OneDrive\\Máy tính\\NCKH2027\\data\\ansys\\dt05",
+  "dir": "data/ansys/dt05",
   "rows": [
     {
       "t": 50.0,

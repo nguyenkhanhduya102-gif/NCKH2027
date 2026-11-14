@@ -44,19 +44,10 @@ def main():
     q = {d: m[d]["Q2_2_vung_chan"] for d in ("dis", "chg")}
     auc = m["dis"]["Q2_3"].get("AUC_G0")
     e = {d: (fmt(q[d]["metrics"]["G0"]["rmse_kW"], 0), fmt(q[d]["metrics"]["G0+G1"]["rmse_kW"], 1)) for d in ("dis", "chg")}
-    title = L({
-        "dis": f"(a) Xả\nchỉ SoC: sai {e['dis'][0]} kW · thêm $T_{{hx}}$: {e['dis'][1]} kW\nAUC(SoC) báo lúc chặn: {fmt(auc)}",
-        "chg": f"(b) Nạp\nchỉ SoC: sai {e['chg'][0]} kW · thêm $T_{{hx}}$: {e['chg'][1]} kW\n"
-               r"trần thật không chặn (SoP luôn > $P_{\max}$)",
-    }, {
-        "dis": f"(a) Discharge\nSoC only: error {e['dis'][0]} kW · with $T_{{hx}}$: {e['dis'][1]} kW\n"
-               f"AUC(SoC) for binding: {fmt(auc)}",
-        "chg": f"(b) Charge\nSoC only: error {e['chg'][0]} kW · with $T_{{hx}}$: {e['chg'][1]} kW\n"
-               r"true ceiling never binds (SoP always > $P_{\max}$)",
-    })
+    title = L({"dis": "(a) Xả", "chg": "(b) Nạp"}, {"dis": "(a) Discharge", "chg": "(b) Charge"})
 
     plt.rcParams.update({"font.size": 8, "font.family": "DejaVu Sans", "mathtext.fontset": "dejavusans", "axes.edgecolor": GRAY, "axes.labelcolor": INK,
-                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6})
+                         "xtick.color": GRAY, "ytick.color": GRAY, "axes.linewidth": 0.6, "pdf.fonttype": 42})
     fig, axes = plt.subplots(1, 2, figsize=(180 * MM, 82 * MM), sharey=True, constrained_layout=True)
     norm = TwoSlopeNorm(vmin=-3.0, vcenter=0.0, vmax=6.0)
     edges = np.array(C.SOC_EDGES)
@@ -75,12 +66,12 @@ def main():
         ax.plot(mids, med, color=INK, lw=1.4, zorder=3)
         ax.plot(mids, p10, color=INK, lw=0.8, ls=(0, (3, 2)), zorder=3)
         ax.plot(mids, p90, color=INK, lw=0.8, ls=(0, (3, 2)), zorder=3)
-        ax.axhline(C.P_MAX[d], color=INK, lw=1.0, zorder=2)
+        ax.axhline(C.P_MAX[d], color=GRAY, lw=1.1, ls=(0, (6, 2, 1, 2)), zorder=2)
         ax.text(0.94 if d == "dis" else 0.06, C.P_MAX[d] + 35, rf"$P_{{\max}}$ {fmt(C.P_MAX[d], 0)} kW", ha="right" if d == "dis" else "left", va="bottom", fontsize=7, color=INK,
                 bbox=dict(facecolor="white", edgecolor="none", alpha=0.85, pad=1.0), zorder=4)
         ax.set_xlim(0.03, 0.97); ax.set_ylim(0, 2200)
-        ax.set_xlabel(L("SoC (trạng thái tích trữ thật của twin)", "SoC (true state of charge of the twin)"), color=INK)
-        ax.set_title(title[d], loc="left", fontsize=7.5, color=INK)
+        ax.set_xlabel(L("SoC thật của twin", "True SoC of the twin"), color=INK)
+        ax.set_title(title[d], loc="left", fontsize=8, fontweight="bold", color=INK)
         ax.grid(color=GRID, lw=0.5, zorder=0)
         for sp in ("top", "right"):
             ax.spines[sp].set_visible(False)
@@ -88,13 +79,12 @@ def main():
         ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _p: fmt(v, 1)))
         summary[d] = {"n": len(rr), "khoang_SoC_giua": mids, "trung_vi_kW": med, "p10_kW": p10, "p90_kW": p90,
                       "frac_SoP_duoi_Pmax": float(np.mean(sop < C.P_MAX[d]))}
-    axes[0].set_ylabel(L("Công suất khả dụng SoP (R1, $h_f$ = 1000), kW", "Available power SoP (R1, $h_f$ = 1000), kW"))
+    axes[0].set_ylabel("SoP (kW)")
     cb = fig.colorbar(sc, ax=axes, location="right", shrink=0.85, pad=0.01)
-    cb.set_label(L("$T_{hx}$: nhiệt độ hiện vùng HX (5 mm sát tấm), °C",
-                   "$T_{hx}$: HX-zone temperature (5 mm at the plate), °C"), color=INK)
+    cb.set_label("$T_{hx}$ (°C)", color=INK)
     cb.ax.tick_params(labelsize=7)
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(OUT, dpi=300)
+    fig.savefig(OUT, dpi=600)
 
     if LANG == "en":
         CAPTION.write_text(
@@ -104,8 +94,10 @@ def main():
             "(SoP $< P_{\\max}$ occurs only at low SoC) but not \\emph{how large} the ceiling is: at the same SoC, SoP differs by "
             "hundreds of kW. In discharge, adding the plate-layer temperature brings the prediction error down to a few kW; in charge, "
             "the plate-layer temperature is not sufficient (P2-A not met, close to the threshold) and the true ceiling does not bind "
-            "in simulated operation. Numbers in the panel headers: out-of-sample RMSE of the SoP prediction in the binding region "
-            "($P_{\\mathrm{pred}} < 1.5\\,P_{\\max}$); AUC: discrimination by SoC of states with SoP $< P_{\\max}$.}\n",
+            f"in simulated operation. Out-of-sample RMSE of the SoP prediction in the binding region "
+            f"($P_{{\\mathrm{{pred}}}} < 1.5\\,P_{{\\max}}$): SoC only {e['dis'][0]}~kW (discharge) and {e['chg'][0]}~kW (charge); "
+            f"with $T_{{hx}}$ {e['dis'][1]} and {e['chg'][1]}~kW. AUC of SoC for states with SoP $< P_{{\\max}}$ in discharge: "
+            f"{fmt(auc, 3)}. In charge, SoP always exceeds $P_{{\\max}}$.}}\n",
             encoding="utf-8")
         print(f"Ghi {OUT.relative_to(ROOT)}")
         return
@@ -123,8 +115,9 @@ def main():
         "đường ngang: $P_{max}$. SoC báo được \\emph{khi nào} trần xả có thể chặn (SoP $< P_{max}$ chỉ xuất hiện ở SoC thấp), nhưng "
         "không báo được trần \\emph{là bao nhiêu}: ở cùng SoC, SoP chênh hàng trăm kW. Khi xả, thêm nhiệt độ sát tấm đưa sai số dự báo "
         "về vài kW; khi nạp, nhiệt độ sát tấm chưa đủ (P2-A không đạt, sát ngưỡng) và trần thật không chặn trong vận hành mô phỏng. "
-        "Số trên tiêu đề: RMSE dự báo SoP ở vùng trần chặn ($P_{\\mathrm{pred}} < 1{,}5\\,P_{max}$), ngoài mẫu; AUC: SoC phân biệt trạng thái có "
-        "SoP $< P_{max}$.}\n",
+        f"RMSE ngoài mẫu của dự báo SoP ở vùng trần chặn ($P_{{\\mathrm{{pred}}}} < 1{{,}}5\\,P_{{max}}$): chỉ dùng SoC {e['dis'][0]}~kW (xả) "
+        f"và {e['chg'][0]}~kW (nạp); thêm $T_{{hx}}$ còn {e['dis'][1]} và {e['chg'][1]}~kW. AUC của SoC với trạng thái có SoP $< P_{{max}}$ "
+        f"khi xả: {fmt(auc, 3)}. Khi nạp, SoP luôn lớn hơn $P_{{max}}$.}}\n",
         encoding="utf-8")
     print(f"Ghi {OUT.relative_to(ROOT)}")
 
