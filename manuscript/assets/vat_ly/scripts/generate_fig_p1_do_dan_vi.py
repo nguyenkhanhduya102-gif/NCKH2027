@@ -41,9 +41,9 @@ EN = {"rắn": "solid", "có mặt pha": "front", "lỏng\n(ngoài)": "liquid\n(
       TITLE["dis"]: "(a) Discharge: heat enters through the plate layer",
       TITLE["chg"]: "(b) Charge: heat leaves through the plate layer",
       "Pha của vùng trao đổi nhiệt (5 mm sát tấm)": "Phase of the HX zone (5 mm next to the plate)",
-      YLABEL: r"Effective conductance $P/(A\,\Delta T)$ (W m$^{-2}$ K$^{-1}$)",
+      YLABEL: r"Effective conductance $P/(A\,\Delta T)$ (W/(m$^2$K))",
       "UA danh định 150": "nominal UA 150",
-      "Hệ số màng phía chất tải nhiệt, W/(m²K)": "Heat-transfer-fluid film coefficient (W m$^{-2}$ K$^{-1}$)"}
+      "Hệ số màng phía chất tải nhiệt, W/(m²K)": "Heat-transfer-fluid film coefficient (W/(m$^2$K))"}
 
 
 def tr(s):

@@ -91,7 +91,7 @@ def fig1(rows):
         ax.set_title(f"({'abcd'[list(SCEN).index(sc)]}) {SCEN[sc]}", loc="left", fontsize=8, color=INK, fontweight="bold")
         ax.set_xlabel(L("Chặn thừa (kWh/ngày)", "Over-blocking (kWh/day)"), color=INK)
         style(ax)
-    axes[0].set_ylabel(L("Lệnh xả không khả thi (%)", "Infeasible discharge\ncommands (%)"))
+    axes[0].set_ylabel(L("Lệnh xả không khả thi\n(%, thang symlog)", "Infeasible discharge\ncommands (%, symlog)"))
     axes[0].text(axes[0].get_xlim()[1], LIM * 1.08, "α + 2 = 7 %", ha="right", va="bottom", fontsize=7, color=INK)
     h = [Line2D([], [], ls="", marker="o", ms=5, mfc=GUARD_COLOR[g], mec=INK, mew=0.5, label=GUARD_LABEL[g]) for g in GUARD_COLOR]
     h += [Line2D([], [], ls="", marker=CTRL_MARK[c], ms=5, mfc="white", mec=INK, mew=0.7, label=CTRL_LABEL[c]) for c in CTRL_MARK]
@@ -108,14 +108,19 @@ def fig2(rows):
             for j, g in enumerate(guards):
                 r = next(r for r in rows if r["kich_ban"] == sc and r["bo"] == c and r["lan_can"] == g)
                 x = i + (j - 1) * w
-                ax.bar(x, r["khong_kha_thi_pct"], w * 0.9, color=GUARD_COLOR[g], edgecolor="white", lw=0.4, zorder=3,
+                v, top = r["khong_kha_thi_pct"], 20.5
+                cat = v > 22
+                ax.bar(x, top if cat else v, w * 0.9, color=GUARD_COLOR[g], edgecolor="white", lw=0.4, zorder=3,
                        label=GUARD_LABEL[g] if (i == 0 and sc == "S1") else None)
                 if r["ci"]:
                     lo, hi = r["ci"]["khong_kha_thi_pct"]
-                    ax.plot([x, x], [max(0, lo), hi], color=INK, lw=0.6, zorder=4)
-                if r["khong_kha_thi_pct"] > 22:
-                    ax.text(x - w * 0.6, 23.8, f"↑{fmt(r['khong_kha_thi_pct'], 0)} %", ha="right", va="top", fontsize=7,
-                            color=INK, zorder=5)
+                    ax.plot([x, x], [max(0, lo), min(hi, top) if cat else hi], color=INK, lw=0.6, zorder=4)
+                if cat:
+                    yb = top - 2.2
+                    ax.plot([x - w * 0.65, x + w * 0.65], [yb - 0.35, yb + 0.35], color="white", lw=4.0, solid_capstyle="butt", zorder=5)
+                    for dy in (-0.55, 0.55):
+                        ax.plot([x - w * 0.65, x + w * 0.65], [yb - 0.35 + dy, yb + 0.35 + dy], color=INK, lw=0.8, zorder=6)
+                    ax.text(x, top + 0.3, f"{fmt(v, 0)} %", ha="center", va="bottom", fontsize=7, color=INK, zorder=6)
         ax.axhline(LIM, color=INK, lw=0.9, ls=(0, (4, 2)), zorder=2)
         ax.set_ylim(0, 24.5)
         ax.set_xticks(range(len(ctrls)))

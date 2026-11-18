@@ -89,8 +89,8 @@ def main():
     box(ax, 70, 88, 30, 13, L('5 Pt100\n(nút 0, 3, 5, 15, 29)\n+ đồng hồ năng lượng', '5 Pt100\n(nodes 0, 3, 5, 15, 29)\n+ energy meter'),
         C['green'], C['green_bg'], fs=FSS)
     box(ax, 108, 88, 22, 13, L('E1: UKF\n6 khối', 'E1: UKF\n6 blocks'), C['green'], C['green_bg'])
-    box(ax, 138, 88, 37, 13, r'$\hat S_d=s\,UA^{*}_d\,\Delta T_d(\hat T_{\mathrm{hx}})$' + '\n' +
-        L(r'$UA^{*}_d$ khóa từ P1', r'$UA^{*}_d$ locked from P1'), C['green'], C['green_bg'])
+    box(ax, 138, 88, 37, 13, r'$\hat S_d=s\,UA^{\mathrm{eff}}_d\,\Delta T_d(\hat T_{\mathrm{hx}})$' + '\n' +
+        L(r'$UA^{\mathrm{eff}}_d$ khóa từ P1', r'$UA^{\mathrm{eff}}_d$ locked from P1'), C['green'], C['green_bg'])
     arrow(ax, (100, 94.5), (108, 94.5), C['green'])
     arrow(ax, (130, 94.5), (138, 94.5), C['green'], label=r'$\hat T_{\mathrm{hx}}$', loff=(0, 2.6))
     box(ax, 138, 68, 37, 10, r'$\bar P_d=\max\left(0,\,\hat S_d-q_d\right)$', C['orange'], C['orange_bg'], bold=True)
@@ -101,8 +101,8 @@ def main():
     arrow(ax, (138, 73), (130, 73), C['orange'])
     box(ax, 70, 68, 22, 10, L('Bộ điều\nkhiển', 'Controller'), C['gray'], C['gray_bg'])
     arrow(ax, (92, 73), (98, 73), C['gray'], label=r'$a^{\mathrm{raw}}_t$', loff=(0, 2.6))
-    box(ax, 98, 49, 77, 11, L(r'Đối tượng $\mathcal{P}_{\mathrm{dir}}$: trần thật $s\,UA^{*}_d\,\Delta T_d(T_{\mathrm{hx}})$, $T_{\mathrm{hx}}$ thật',
-                              r'Plant $\mathcal{P}_{\mathrm{dir}}$: true ceiling $s\,UA^{*}_d\,\Delta T_d(T_{\mathrm{hx}})$, true $T_{\mathrm{hx}}$'),
+    box(ax, 98, 49, 77, 11, L(r'Đối tượng $\mathcal{P}_{\mathrm{dir}}$: trần thật $s\,UA^{\mathrm{eff}}_d\,\Delta T_d(T_{\mathrm{hx}})$, $T_{\mathrm{hx}}$ thật',
+                              r'Plant $\mathcal{P}_{\mathrm{dir}}$: true ceiling $s\,UA^{\mathrm{eff}}_d\,\Delta T_d(T_{\mathrm{hx}})$, true $T_{\mathrm{hx}}$'),
         C['blue'], C['blue_bg'])
     arrow(ax, (114, 66), (114, 60), C['orange'], label='$a_t$', loff=(2.8, 0))
     ax.plot([98, 68, 68], [54.5 + DYG, 54.5 + DYG, 94.5 + DYG], color=C['blue'], lw=0.8, ls=DASH, zorder=4)

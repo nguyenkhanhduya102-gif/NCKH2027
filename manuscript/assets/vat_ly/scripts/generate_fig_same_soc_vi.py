@@ -148,7 +148,7 @@ def main():
     axes[0, 0].axhline(.5, color=".55", ls=":", lw=.7, zorder=0)
     axes[0, 0].set(ylim=(-.02, 1.07), yticks=[0, .5, 1], ylabel=L("Tỷ phần lỏng $f_l$", "Liquid fraction $f_l$"))
     axes[0, 0].text(2.5, .70, L("vùng\nHX", "HX\nzone"), ha="center", va="center", fontsize=7.5, color=".4")
-    axes[0, 1].set(ylim=(-15, 380), yticks=[0, 100, 200, 300], ylabel="$H$ (MJ m$^{-3}$)")
+    axes[0, 1].set(ylim=(-15, 380), yticks=[0, 100, 200, 300], ylabel="$H$ (MJ/m$^3$)")
     axes[1, 0].set(ylim=(-1, 6), yticks=[0, 2, 4, 6], ylabel="$T$ (°C)")
     ax = axes[1, 1]
     for j, state in enumerate(states):
@@ -167,7 +167,7 @@ def main():
     from matplotlib.legend_handler import HandlerTuple
     hatched = tuple(Patch(facecolor="white", edgecolor=c, hatch="///", lw=1.0) for c in COLORS)
     solid = tuple(Patch(facecolor=c) for c in COLORS)
-    ax.legend([hatched, solid], ["$P_{phys}$", L("Sau chiếu", "Projected")],
+    ax.legend([hatched, solid], ["$P_{\\mathrm{phys}}$", L("Sau chiếu", "Projected")],
               handler_map={tuple: HandlerTuple(ndivide=None, pad=0.3)},
               loc="upper right", frameon=False, fontsize=9, handlelength=2.6)
     for ax, title in zip(axes.flat, L(["(a) Phân bố pha", "(b) Phân bố enthalpy",

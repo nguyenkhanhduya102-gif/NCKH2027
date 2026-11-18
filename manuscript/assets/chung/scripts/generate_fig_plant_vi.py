@@ -125,6 +125,8 @@ def main():
         cx = sx0 + (n + 0.5) * nw
         ax.add_patch(Circle((cx, sy0 + sh / 2), 0.75, facecolor=C["red"], edgecolor="white", lw=0.4, zorder=6))
         ax.text(cx, by + 2.2, str(n), ha="center", va="center", fontsize=FS_SM, color=C["red"], zorder=6)
+    ax.text(sx0 + 22.0 * nw, by + 2.2, L("ô dày 25 mm", "25 mm cell"), ha="center", va="center",
+            fontsize=FS_SM, color=C["gray"], zorder=6)
     ax.text(sx0, by + 9.7, L("vùng HX (0–5 mm)", "HX zone (0–5 mm)"), ha="left", va="center",
             fontsize=FS_SM, color=C["red"], zorder=6)
     ax.text(sx0 + N_NODES * nw, by + 9.7, L("● Pt100 (số nút)", "● Pt100 (node no.)"), ha="right", va="center",

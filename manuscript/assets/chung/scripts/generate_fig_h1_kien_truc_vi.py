@@ -33,9 +33,9 @@ EN = {
     'NGÂN HÀNG ĐÁ\n+ HOTELLARGE': 'ICE BANK\n+ HotelLarge', 'Twin enthalpy 1D: $H$, $f$': '1D enthalpy twin: $H$, $f$',
     '30 nút · trễ nhiệt': '30 nodes · hysteresis',
     'trễ nhiệt · tạo mầm ($T_{\\mathrm{nuc}}$)': 'hysteresis · nucleation ($T_{\\mathrm{nuc}}$)', 'trạng thái': 'state',
-    '(a) xả': '(a) discharge', 'mặt pha': 'front', 'vùng HX: $T_{hx} > 3{,}98$ °C': 'HX zone: $T_{hx} > 3.98$ °C',
+    '(a) xả': '(a) discharge', 'mặt pha': 'front', 'vùng HX: $T_{\\mathrm{hx}} > 3{,}98$ °C': 'HX zone: $T_{\\mathrm{hx}} > 3.98$ °C',
     '$\\Rightarrow P_{\\mathrm{phys}} < P_{\\max}^{\\mathrm{dis}}$: trần chặn': '$\\Rightarrow P_{\\mathrm{phys}} < P_{\\max}^{\\mathrm{dis}}$: ceiling binds',
-    '(b) nạp': '(b) charge', 'vùng HX: $T_{hx} < -2{,}44$ °C': 'HX zone: $T_{hx} < -2.44$ °C',
+    '(b) nạp': '(b) charge', 'vùng HX: $T_{\\mathrm{hx}} < -2{,}44$ °C': 'HX zone: $T_{\\mathrm{hx}} < -2.44$ °C',
     'trần thật không chặn': 'true ceiling does not bind', '$\\Rightarrow$ lớp khả thi giữ biên an toàn': '$\\Rightarrow$ layer keeps a safe margin',
     'E+ Hà Nội': 'E+ Hanoi', '$P_{\\mathrm{grid}}$ → chi phí, $u$': '$P_{\\mathrm{grid}}$ → cost, $u$',
     '$a_t^{\\mathrm{raw}}$ của mọi bộ điều khiển': '$a_t^{\\mathrm{raw}}$ from any controller',
@@ -157,10 +157,10 @@ def pcm_cell(ax, x0, y0, w, h, mode):
 
 
 GROUPS = [('UKF', C['blue_bg'], C['blue'], ['SoC', '$\\bar T$', '$\\bar m$']),
-          ('đo', C['orange_bg'], C['orange'], ['$T_0$', '$T_z - T_{set}$']),
+          ('đo', C['orange_bg'], C['orange'], ['$T_0$', '$T_z - T_{\\mathrm{set}}$']),
           ('ngoại sinh', C['gray_bg'], C['gray'], ['$\\sin\\omega t$', '$\\cos\\omega t$', '$c_t$',
-                                                    '$Q_{load}/P_{max}$', '$(\\bar c - c_t)/\\bar c$']),
-          ('hồi tiếp', C['purple_bg'], C['purple'], ['$a_{t-1}$', '$u_{t-1}/P_{max}$']),
+                                                    '$Q_{\\mathrm{load}}/P_{\\max}$', '$(\\bar c - c_t)/\\bar c$']),
+          ('hồi tiếp', C['purple_bg'], C['purple'], ['$a_{t-1}$', '$u_{t-1}/P_{\\max}$']),
           ('O1b: vùng HX', C['cyan_bg'], C['cyan'], ['$T_0$', '$T_3$', '$T_5$', '$T_3 - T_0$', '$T_5 - T_3$', '$d$',
                                                    '$\\Delta t_d$'])]
 
@@ -289,13 +289,13 @@ def main():
     text(ax, 107, 151.8, 'hiệu chuẩn', fs=FSS, ha='center')
     text(ax, 107, 147.6, 'conformal', fs=FSS, ha='center')
     rbox(ax, 93, 122, 28, 15, C['red_bg'], C['red'])
-    text(ax, 107, 132.4, '$\\bar P_d = UA^{\\mathrm{eff}}_d\\,\\Delta T(\\hat T_{hx})$', ha='center')
+    text(ax, 107, 132.4, '$\\bar P_d = UA^{\\mathrm{eff}}_d\\,\\Delta T(\\hat T_{\\mathrm{hx}})$', ha='center')
     text(ax, 107, 126.2, '$-\\,q_d$,  $d$: xả, nạp', ha='center')
     path(ax, [(107, 142), (107, 137)], C['red'])
     tag(ax, 112.0, 139.6, '$q_d$', C['red'])
     rbox(ax, 93, 99, 28, 17, C['red_bg'], C['red'])
     text(ax, 107, 112.8, '$\\Pi_{\\mathcal{A}}$: chiếu lên', ha='center')
-    text(ax, 107, 107.8, '$[a_{lo}, a_{hi}]$', ha='center')
+    text(ax, 107, 107.8, '$[a^{\\mathrm{lo}}, a^{\\mathrm{hi}}]$', ha='center')
     text(ax, 107, 102.4, 'biên: SoC, $\\bar P_d$', ha='center')
     path(ax, [(107, 122), (107, 116)], C['red'])
     rbox(ax, 93, 79, 28, 13, C['orange_bg'], C['orange'])
@@ -303,7 +303,7 @@ def main():
     path(ax, [(107, 99), (107, 92)], C['red'])
     tag(ax, 113.5, 95.5, '$a_t$', C['red'])
     path(ax, [(83, 131), (93, 131)], C['blue'])
-    tag(ax, 86.0, 133.6, '$\\hat T_{hx}$', C['blue'], fs=FSS)
+    tag(ax, 86.0, 133.6, '$\\hat T_{\\mathrm{hx}}$', C['blue'], fs=FSS)
     path(ax, [(83, 106), (93, 106)], C['blue'])
     tag(ax, 88.6, 108.6, 'SoC', C['blue'], fs=FSS)
 
@@ -320,11 +320,11 @@ def main():
     xm = pcm_cell(ax, cx, 138.0, sw, 10.0, 'xa')
     text(ax, cx, 151.6, '(a) xả', bold=True)
     text(ax, xm + (6.0 if LANG == 'en' else 0.0), 151.6, 'mặt pha', C['blue'], fs=FSS, ha='center')
-    text(ax, cx, 134.4, 'vùng HX: $T_{hx} > 3{,}98$ °C', C['red'])
+    text(ax, cx, 134.4, 'vùng HX: $T_{\\mathrm{hx}} > 3{,}98$ °C', C['red'])
     xm = pcm_cell(ax, cx, 111.0, sw, 10.0, 'nap')
     text(ax, cx, 124.6, '(b) nạp', bold=True)
     text(ax, xm + (6.0 if LANG == 'en' else 0.0), 124.6, 'mặt pha', C['blue'], fs=FSS, ha='center')
-    text(ax, cx, 107.4, 'vùng HX: $T_{hx} < -2{,}44$ °C', C['red'])
+    text(ax, cx, 107.4, 'vùng HX: $T_{\\mathrm{hx}} < -2{,}44$ °C', C['red'])
     rbox(ax, 129.5, 80, 22, 11, 'white', C['cyan'])
     text(ax, 140.5, 85.5, '$P_{\\max}^{\\mathrm{chg}}$ 195 kW', ha='center')
     rbox(ax, 154.0, 80, 22, 11, 'white', C['blue'])
@@ -359,8 +359,8 @@ def main():
     path(ax, [(cx, 112.0), (121, 112.0)], C["green"])
 
     rbox(ax, 2, 3, 176, 16, C['orange_bg'], C['orange'], z=1, lw=1.0)
-    ax.text(95, 11.0, '$r_t = -[\\,w_e\\hat e_t + w_e\\hat s_t + w_c\\hat c_t + w_{sw}(\\Delta a_t^{\\mathrm{eff}}/2)^2'
-            ' + w_{int}\\hat P_{gap}^{\\,2} + w_{unmet}\\hat P_{unmet}^{\\,2}\\,] - \\lambda\\,\\hat r_t^{\\,2}$',
+    ax.text(95, 11.0, '$r_t = -[\\,w_e\\hat e_t + w_e\\hat s_t + w_c\\hat c_t + w_{\\mathrm{sw}}(\\Delta a_t^{\\mathrm{eff}}/2)^2'
+            ' + w_{\\mathrm{int}}\\hat P_{\\mathrm{gap}}^{\\,2} + w_{\\mathrm{unmet}}\\hat P_{\\mathrm{unmet}}^{\\,2}\\,] - \\lambda\\,\\hat r_t^{\\,2}$',
             fontsize=FS, color=C['ink'], ha='center', va='center', zorder=2)
     badge(ax, 8.5, 11.0, 1, '✗')
     path(ax, [(4.0, 19.0), (4.0, 21.0), (0.9, 21.0), (0.9, 133.8), (rl_x0, 133.8)], C['gray'])

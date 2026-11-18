@@ -127,9 +127,7 @@ for i, r in enumerate(rows):
     L.append(' & '.join(r) + ' \\\\')
 L += ['\\bottomrule', '\\end{tabular}',
       '\\par\\smallskip\\footnotesize H2a--H2c: giả thuyết của v2 về dịch vụ, hiệu quả học và độ bền. '
-      '$S_{\\mathrm{proj}}$: hiệu ứng chính của chiếu cứng lên thiếu lạnh trong thí nghiệm $2\\times2$ của v2; '
-      '$G_{\\mathrm{pcrl}}$: AULC tiết kiệm của PCRL ở v2 trừ v1; '
-      '$R_{\\mathrm{soft}}$: thay đổi hiệu ứng của phạt mềm lên thiếu lạnh khi chuyển từ điều kiện danh định sang kịch bản lệch; '
+      '$S_{\\mathrm{proj}}$, $R_{\\mathrm{soft}}$: hiệu ứng lên thiếu lạnh (âm là tốt hơn); $G_{\\mathrm{pcrl}}$: hiệu AULC tiết kiệm v2 $-$ v1 (dương là tốt hơn); định nghĩa ở \\cref{eq:hieu-ung-2x2}; '
       '$E_O$: hiệu ghép cặp O1bB0 $-$ O0B0. Hàng Exp3 của v1: $p$ tính lại theo hướng đã khóa (\\cref{tab:hau-nghiem}).',
       '\\end{table}']
 TEX = PART / 'tables' / 'tab_rq2_gop_vi.tex'

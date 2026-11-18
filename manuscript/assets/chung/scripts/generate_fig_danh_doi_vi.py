@@ -153,7 +153,7 @@ if EN:
     cap_en = (
         r'\caption{Trade-off between savings, feasibility and service for every controller (28 evaluation days, Hanoi; '
         r'learning agents: mean of 20 seeds, RL+LSTM 10 seeds). Horizontal axis: cost savings relative to no storage. '
-        r'Vertical axis (log): energy of raw commands, before the guard, above the twin ceiling (nominal $UA$, true $T_{hx}$). '
+        r'Vertical axis (log): energy of raw commands, before the guard, above the twin ceiling (nominal $UA$, true $T_{\mathrm{hx}}$). '
         r'Colour: unmet cooling. Rule-based controllers and MPC save the most but their commands exceed the ceiling; hard '
         r'projection guards (v1--v3) cut the excess by orders of magnitude at the cost of savings. O1a, O2: oracles, '
         r'reference only. The plain-RL cell of v2 equals v1 and is drawn once. Descriptive, no test.}')
@@ -164,7 +164,7 @@ if EN:
 cap = (
     r'\caption{Đánh đổi giữa tiết kiệm, khả thi và dịch vụ của mọi bộ điều khiển (28 ngày đánh giá, Hà Nội; tác tử học: trung '
     r'bình 20 seed, RL+LSTM 10 seed). Trục ngang: tiết kiệm chi phí so với không có bể. Trục dọc (log): năng lượng lệnh thô, '
-    r'trước lan can, vượt trần của twin ($UA$ danh định, $T_{hx}$ thật). Màu: thiếu lạnh. Bộ theo luật và MPC tiết kiệm nhiều '
+    r'trước lan can, vượt trần của twin ($UA$ danh định, $T_{\mathrm{hx}}$ thật). Màu: thiếu lạnh. Bộ theo luật và MPC tiết kiệm nhiều '
     r'nhất nhưng lệnh vượt trần; lan can chiếu cứng (v1--v3) giảm phần vượt nhiều bậc, đổi lại mất tiết kiệm. O1a, O2: '
     r'oracle, chỉ làm mốc. Ô RL thuần của v2 trùng v1, vẽ một lần. Mô tả, không phép kiểm.}')
 (PART / 'captions').mkdir(exist_ok=True)

@@ -81,7 +81,7 @@ def main():
                       "frac_SoP_duoi_Pmax": float(np.mean(sop < C.P_MAX[d]))}
     axes[0].set_ylabel("SoP (kW)")
     cb = fig.colorbar(sc, ax=axes, location="right", shrink=0.85, pad=0.01)
-    cb.set_label("$T_{hx}$ (°C)", color=INK)
+    cb.set_label("$T_{\\mathrm{hx}}$ (°C)", color=INK)
     cb.ax.tick_params(labelsize=7)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT, dpi=600)
@@ -112,7 +112,7 @@ def main():
     CAPTION.write_text(
         "\\caption{Công suất khả dụng của bể (mô hình tham chiếu R1, $h_f$ = 1000~W/(m$^2$K), một bước điều khiển 120~s) theo SoC, "
         "tập kiểm Hà Nội. Màu: nhiệt độ hiện của lớp 5~mm sát tấm. Đường liền: trung vị theo khoảng SoC; đường đứt: p10 và p90; "
-        "đường ngang: $P_{max}$. SoC báo được \\emph{khi nào} trần xả có thể chặn (SoP $< P_{max}$ chỉ xuất hiện ở SoC thấp), nhưng "
+        "đường ngang: $P_{\\max}$. SoC báo được \\emph{khi nào} trần xả có thể chặn (SoP $< P_{\\max}$ chỉ xuất hiện ở SoC thấp), nhưng "
         "không báo được trần \\emph{là bao nhiêu}: ở cùng SoC, SoP chênh hàng trăm kW. Khi xả, thêm nhiệt độ sát tấm đưa sai số dự báo "
         "về vài kW; khi nạp, nhiệt độ sát tấm chưa đủ (P2-A không đạt, sát ngưỡng) và trần thật không chặn trong vận hành mô phỏng. "
         f"RMSE ngoài mẫu của dự báo SoP ở vùng trần chặn ($P_{{\\mathrm{{pred}}}} < 1{{,}}5\\,P_{{max}}$): chỉ dùng SoC {e['dis'][0]}~kW (xả) "

@@ -126,11 +126,17 @@ def main():
     for i, (lbl, det, kind, est) in enumerate(series):
         for j, c in enumerate(conds):
             v = 100.0 * (det.get(c) or 0.0)
-            ax.bar(j + (i - 2) * w, min(v, ymax), w * 0.92, color=BAR[kind], hatch=("////" if est == "E2" else None),
+            top = ymax - 7.0
+            ax.bar(j + (i - 2) * w, min(v, top) if v > ymax else v, w * 0.92, color=BAR[kind], hatch=("////" if est == "E2" else None),
                    edgecolor="white", lw=0.4, label=lbl if j == 0 else None, zorder=3)
             if v > ymax:
-                ax.text(j + (i - 2) * w, ymax - 1.0, f"{fmt(v, 1 if 99.5 <= v < 100 else 0)} %", rotation=90, ha="center", va="top", fontsize=7,
-                        color=INK, zorder=4)
+                xc = j + (i - 2) * w
+                yb = top - 6.0
+                ax.plot([xc - w * 0.7, xc + w * 0.7], [yb - 1.0, yb + 1.0], color="white", lw=4.0, solid_capstyle="butt", zorder=5)
+                for dy in (-1.6, 1.6):
+                    ax.plot([xc - w * 0.7, xc + w * 0.7], [yb - 1.0 + dy, yb + 1.0 + dy], color=INK, lw=0.8, zorder=6)
+                ax.text(xc, top + 0.8, f"{fmt(v, 1 if 99.5 <= v < 100 else 0)} %", ha="center", va="bottom", fontsize=7,
+                        color=INK, zorder=6)
     ax.axhline(100.0 * C.P3D_FRAC, color=INK, lw=1.0, ls=(0, (4, 2)), zorder=2)
     ax.text(-0.45, 100.0 * C.P3D_FRAC + 0.8, L("ngưỡng\n5 %", "5 %\nthreshold"), ha="left", va="bottom", fontsize=7, color=INK)
     ax.set_xticks(range(len(conds))); ax.set_xticklabels([cond_lbl[c] for c in conds], fontsize=7)
@@ -176,7 +182,7 @@ def main():
     CAPTION.write_text(
         "\\caption{Đo trần xả bằng cảm biến Pt100 trong bể (mô phỏng, tập kiểm Hà Nội, vùng trần chặn). "
         "(a)--(b) Sai số do đo của trần xả theo số cảm biến, 19 bộ đặt cấp A; màu: chiến lược đặt; vòng liền: bộ $\\le$ 3 "
-        "cảm biến chọn trên tập phát triển; vòng đứt: bộ 5 cảm biến của v3; đường đứt: $\\varepsilon_P$ = 1~\\% $P_{max}$. "
+        "cảm biến chọn trên tập phát triển; vòng đứt: bộ 5 cảm biến của v3; đường đứt: $\\varepsilon_P$ = 1~\\% $P_{\\max}$. "
         f"Không bộ nào đạt $\\varepsilon_P$ (P3-A {'trượt' if a1['P3A'] != 'dat' else 'đạt'}): sai số 5--8~kW, giới hạn bởi "
         "dung sai Pt100; với nội suy trực tiếp, vị trí quan trọng hơn số lượng (P3-B đạt). (c) Tỷ lệ mẫu lan can danh định "
         "đặt trần cao hơn công suất thật quá $\\varepsilon_P$ (P3-D): bộ v3 dưới 5~\\% ở mọi lỗi một cảm biến vùng HX; bộ "

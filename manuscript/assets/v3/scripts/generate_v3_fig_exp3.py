@@ -152,8 +152,7 @@ def tci(m):
 def curve(ax, m):
     for c in CELLS:
         mu, lo, hi = tci(D[c][m])
-        for e in (np.maximum(lo, 0), hi):
-            ax.plot(X, e, color=COL[c], lw=0.7, ls=LS[c], alpha=0.55)
+        ax.fill_between(X, np.maximum(lo, 0), hi, color=COL[c], alpha=0.15, lw=0)
         ax.plot(X + OFF[c], mu, ls=LS[c], color=COL[c], lw=1.4, marker=MK[c], ms=4, mfc=COL[c],
                 mec='white', mew=0.6, zorder=3, label=LAB[c])
     ax.set_xticks(X, XT)
@@ -221,7 +220,7 @@ for ax, lab in ((axA, L('(a) Khả thi', '(a) Feasibility')), (axB, L('(b) Dịc
     ax.set_title(lab, loc='left', fontsize=8, fontweight='bold', pad=4)
 fig.text(0.625, 0.965, L('(c) Hiệu AULC ghép cặp', '(c) Paired AULC differences'), fontsize=8, fontweight='bold', ha='left')
 h, l = axA.get_legend_handles_labels()
-h += [plt.Line2D([], [], color=MUTED, lw=0.7, alpha=0.8, label=L('biên CI95 theo seed', 'seed CI95 bounds')),
+h += [plt.Rectangle((0, 0), 1, 1, facecolor=MUTED, alpha=0.3, lw=0, label=L('dải CI95 theo seed', 'seed CI95 band')),
       plt.Line2D([], [], ls='', marker='o', ms=8, mfc='none', mec=MUTED, mew=0.9,
                  label=L('(b) đạt mục tiêu sớm nhất', '(b) first to meet target')),
       plt.Line2D([], [], color=MUTED, lw=0.7, ls=':', label=L('(b) ngưỡng dịch vụ $u$ = 0,5', '(b) service threshold $u$ = 0.5 kWh/day')),
