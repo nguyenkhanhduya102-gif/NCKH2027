@@ -1,0 +1,81 @@
+{
+ "kich_ban": "S3",
+ "K0": {
+  "dis": 14.45841299815055,
+  "chg": null
+ },
+ "K0_hieu_chuan": {
+  "dis": {
+   "q": 14.45841299815055,
+   "n": 1828,
+   "n_ngay": 23,
+   "du_mau": true
+  },
+  "chg": {
+   "q": 15.721758746469902,
+   "n": 277,
+   "n_ngay": 25,
+   "du_mau": false
+  }
+ },
+ "K1": {
+  "rulebased": {
+   "q": {
+    "dis": 14.156248659591625,
+    "chg": 15.57330774495
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  },
+  "spreading": {
+   "q": {
+    "dis": 14.301077377576519,
+    "chg": 15.57330774495
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  },
+  "mpc": {
+   "q": {
+    "dis": 12.238012296118455,
+    "chg": 15.57330774495
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  }
+ },
+ "gop_nap": {
+  "dis": {
+   "q": 13.44983265696419,
+   "n": 6512,
+   "n_ngay": 27,
+   "du_mau": true
+  },
+  "chg": {
+   "q": 15.57330774495,
+   "n": 639,
+   "n_ngay": 25,
+   "du_mau": true
+  }
+ },
+ "K2_diem": {
+  "dis": {
+   "nguon": "K0",
+   "n": 1828
+  },
+  "chg": {
+   "nguon": "gop_K1_vong_cuoi",
+   "n": 639
+  }
+ },
+ "alpha": 0.05,
+ "git_hash": "3a173f0",
+ "src_tag": "pcrl-v3-p5",
+ "fingerprint": "7191f51668779ba7"
+}

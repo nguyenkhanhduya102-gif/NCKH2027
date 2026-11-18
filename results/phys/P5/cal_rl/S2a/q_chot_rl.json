@@ -1,0 +1,122 @@
+{
+ "kich_ban": "S2a",
+ "K1_theo_seed": {
+  "0": {
+   "q": {
+    "dis": 3.143986561602617,
+    "chg": 8.372438275641628
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "rieng"
+   }
+  },
+  "1": {
+   "q": {
+    "dis": 3.345335809416895,
+    "chg": 7.79581752320405
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "rieng"
+   }
+  },
+  "2": {
+   "q": {
+    "dis": 3.9845662611535886,
+    "chg": 7.816324080258369
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  },
+  "3": {
+   "q": {
+    "dis": 4.453552007626229,
+    "chg": 8.529596842114415
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "rieng"
+   }
+  },
+  "4": {
+   "q": {
+    "dis": 5.4381098869758375,
+    "chg": 7.816324080258369
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  },
+  "5": {
+   "q": {
+    "dis": 4.9845857822476205,
+    "chg": 7.816324080258369
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  },
+  "6": {
+   "q": {
+    "dis": 3.430694932109816,
+    "chg": 6.9890233550115965
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "rieng"
+   }
+  },
+  "7": {
+   "q": {
+    "dis": 4.120956883308111,
+    "chg": 7.816324080258369
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  },
+  "8": {
+   "q": {
+    "dis": 5.0745575635079945,
+    "chg": 7.816324080258369
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  },
+  "9": {
+   "q": {
+    "dis": 3.871488297068197,
+    "chg": 7.816324080258369
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "gop_bo_dieu_khien"
+   }
+  }
+ },
+ "gop_seed": {
+  "dis": {
+   "q": 3.9618470901936007,
+   "n": 71315,
+   "n_ngay": 28,
+   "du_mau": true
+  },
+  "chg": {
+   "q": 7.816324080258369,
+   "n": 6210,
+   "n_ngay": 28,
+   "du_mau": true
+  }
+ },
+ "git_hash": "df5ac80",
+ "src_tag": "pcrl-v3-p5",
+ "fingerprint": "38371c6dbee7bae6"
+}

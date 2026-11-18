@@ -1,0 +1,73 @@
+{
+ "q": {
+  "dis": 18.478096893071836,
+  "chg": null
+ },
+ "q0_K0_S1": {
+  "dis": 13.738582498856744,
+  "chg": null
+ },
+ "chuoi": [
+  {
+   "q": {
+    "dis": 13.738582498856744,
+    "chg": null
+   }
+  },
+  {
+   "q": {
+    "dis": 18.478096893071836,
+    "chg": null
+   },
+   "hieu_chuan": {
+    "dis": {
+     "q": 18.478096893071836,
+     "n": 880,
+     "n_ngay": 22,
+     "du_mau": true
+    },
+    "chg": {
+     "q": 2.28136651574124,
+     "n": 21,
+     "n_ngay": 2,
+     "du_mau": false
+    }
+   },
+   "delta": {
+    "dis": 4.739514394215092,
+    "chg": 0.0
+   }
+  },
+  {
+   "q": {
+    "dis": 18.478096893071836,
+    "chg": null
+   },
+   "hieu_chuan": {
+    "dis": {
+     "q": 18.478096893071836,
+     "n": 884,
+     "n_ngay": 22,
+     "du_mau": true
+    },
+    "chg": {
+     "q": 2.28136651574124,
+     "n": 21,
+     "n_ngay": 2,
+     "du_mau": false
+    }
+   },
+   "delta": {
+    "dis": 0.0,
+    "chg": 0.0
+   }
+  }
+ ],
+ "hoi_tu": true,
+ "so_vong": 2,
+ "checkpoint": "O1bB0 seed 0-9 gop",
+ "kich_ban": "S1",
+ "git_hash": "df5ac80",
+ "src_tag": "pcrl-v3-p5",
+ "fingerprint": "6744b29f7e491f49"
+}

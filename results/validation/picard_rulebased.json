@@ -1,0 +1,40 @@
+{
+ "script": "src/validation/picard_rulebased.py",
+ "generated_at": "2026-11-18",
+ "git": "27f4894",
+ "eval_days": 28,
+ "results": {
+  "RuleBased": {
+   "steps": 20160,
+   "split": 404,
+   "split_pct": 2.003968253968254,
+   "unresolved": 161,
+   "unresolved_pct": 0.7986111111111112,
+   "maxprinciple": 0
+  },
+  "RuleBased-Spr": {
+   "steps": 20160,
+   "split": 338,
+   "split_pct": 1.6765873015873016,
+   "unresolved": 56,
+   "unresolved_pct": 0.2777777777777778,
+   "maxprinciple": 0
+  },
+  "RuleBased + guardrail": {
+   "steps": 20160,
+   "split": 344,
+   "split_pct": 1.7063492063492063,
+   "unresolved": 140,
+   "unresolved_pct": 0.6944444444444444,
+   "maxprinciple": 0
+  },
+  "RuleBased-Spr + guardrail": {
+   "steps": 20160,
+   "split": 316,
+   "split_pct": 1.5674603174603174,
+   "unresolved": 56,
+   "unresolved_pct": 0.2777777777777778,
+   "maxprinciple": 0
+  }
+ }
+}

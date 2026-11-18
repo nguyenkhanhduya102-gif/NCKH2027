@@ -1,0 +1,122 @@
+{
+ "kich_ban": "S1",
+ "K1_theo_seed": {
+  "0": {
+   "q": {
+    "dis": 21.10430011203627,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "gop_seed",
+    "chg": "khong_du_mau"
+   }
+  },
+  "1": {
+   "q": {
+    "dis": 21.10430011203627,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "gop_seed",
+    "chg": "khong_du_mau"
+   }
+  },
+  "2": {
+   "q": {
+    "dis": 21.10430011203627,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "gop_seed",
+    "chg": "khong_du_mau"
+   }
+  },
+  "3": {
+   "q": {
+    "dis": 21.10430011203627,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "gop_seed",
+    "chg": "khong_du_mau"
+   }
+  },
+  "4": {
+   "q": {
+    "dis": 21.10430011203627,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "gop_seed",
+    "chg": "khong_du_mau"
+   }
+  },
+  "5": {
+   "q": {
+    "dis": 21.10430011203627,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "gop_seed",
+    "chg": "khong_du_mau"
+   }
+  },
+  "6": {
+   "q": {
+    "dis": 21.10430011203627,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "gop_seed",
+    "chg": "khong_du_mau"
+   }
+  },
+  "7": {
+   "q": {
+    "dis": 24.604931804576125,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "rieng",
+    "chg": "khong_du_mau"
+   }
+  },
+  "8": {
+   "q": {
+    "dis": 21.10430011203627,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "gop_seed",
+    "chg": "khong_du_mau"
+   }
+  },
+  "9": {
+   "q": {
+    "dis": 21.10430011203627,
+    "chg": null
+   },
+   "nguon": {
+    "dis": "gop_seed",
+    "chg": "khong_du_mau"
+   }
+  }
+ },
+ "gop_seed": {
+  "dis": {
+   "q": 21.10430011203627,
+   "n": 672,
+   "n_ngay": 19,
+   "du_mau": true
+  },
+  "chg": {
+   "q": NaN,
+   "n": 0,
+   "n_ngay": 0,
+   "du_mau": false
+  }
+ },
+ "git_hash": "df5ac80",
+ "src_tag": "pcrl-v3-p5",
+ "fingerprint": "38371c6dbee7bae6"
+}
