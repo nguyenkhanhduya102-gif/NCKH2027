@@ -416,7 +416,6 @@ def main():
 
     out = {'eval_days': days, 'config': BASE_CONFIG,
            'scenario_table': describe_scenarios(), 'scenarios': {}}
-    dashboard = {}
 
     for sc_name, price_sc, load_sc in scenarios:
         summary, per_day_by_method = {}, {}
@@ -426,8 +425,6 @@ def main():
                 price_scenario=price_sc, load_scenario=load_sc, overrides=ov)
             summary[name] = agg
             per_day_by_method[name] = per_day
-            if sc_name == 'train':
-                dashboard[f'{name}_data'] = rep
 
         base = summary.get('Baseline')
         if base:
@@ -458,27 +455,7 @@ def main():
     with open(os.path.join(RESULTS_DIR, 'summary.json'), 'w') as f:
         json.dump(out, f, indent=2, default=float)
 
-    if dashboard:
-        env = make_env()
-        env.reset(seed=REP_DAY, options={'day': REP_DAY, 'T_init': EVAL_T_INIT, 'SoC_init': EVAL_SOC_INIT})
-        np.savez(os.path.join(RESULTS_DIR, 'dashboard_data.npz'),
-                 prices=env.prices[REP_DAY], loads=env.loads[REP_DAY],
-                 **{k: np.array(v, dtype=object) for k, v in dashboard.items()})
-        train_sum = out['scenarios'].get('train', {}).get('results', {})
-        dash = {'summary': {m: {'total_cost_adj': a['total_cost_adj']['mean'],
-                                'total_cost': a['total_cost']['mean'],
-                                'peak': a['peak_grid']['mean'],
-                                'eta_TES': a['eta_TES']['mean'],
-                                'comfort_Kh': a['comfort_degree_hours']['mean'],
-                                'avg_SoC': a['avg_SoC']['mean'],
-                                'saving_pct': a.get('saving_pct', 0.0)}
-                            for m, a in train_sum.items()},
-                'prices': env.prices[REP_DAY].tolist(),
-                'loads': env.loads[REP_DAY].tolist()}
-        with open(os.path.join(RESULTS_DIR, 'dashboard_summary.json'), 'w') as f:
-            json.dump(dash, f, indent=2)
-
-    print(f"\nDa luu: summary.json (+ dashboard) -> {RESULTS_DIR}")
+    print(f"\nDa luu: summary.json -> {RESULTS_DIR}")
 
 
 if __name__ == '__main__':

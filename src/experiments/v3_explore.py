@@ -1,4 +1,4 @@
-"""P4 (THAM DO, hau nghiem;. Ban chinh thuc tu phys/p4_gap/v3_explore_draft.py."""
+"""P4 (THAM DO, hau nghiem)."""
 import argparse
 import datetime
 import hashlib

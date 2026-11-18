@@ -6,7 +6,3 @@ stable-baselines3==2.7.0
 torch==2.9.1
 scikit-learn==1.7.1
 matplotlib==3.10.3
-
-# Optional: interactive dashboard in src/dashboard/ only (not used for the paper)
-# streamlit==1.58.0
-# plotly==6.5.0

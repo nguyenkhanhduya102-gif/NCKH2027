@@ -5,7 +5,7 @@ from .ensemble import EnsembleSurrogate, make_reduced_ensemble
 __all__ = [
     'ReducedTwin', 'PhysicsResidual', 'CommandResidual', 'mushiness',
     'phase_regime', 'EnsembleSurrogate', 'make_reduced_ensemble',
-    'DataDrivenSurrogate', 'collect_transitions', 'PINNSurrogate',
+    'DataDrivenSurrogate', 'collect_transitions',
     'make_residual_source',
 ]
 
@@ -14,9 +14,6 @@ def __getattr__(name):
     if name in ('DataDrivenSurrogate', 'collect_transitions'):
         from . import data_driven
         return getattr(data_driven, name)
-    if name == 'PINNSurrogate':
-        from .pinn_surrogate import PINNSurrogate
-        return PINNSurrogate
     raise AttributeError(name)
 
 
