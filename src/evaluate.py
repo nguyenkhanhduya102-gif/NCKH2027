@@ -426,7 +426,7 @@ def main():
             summary[name] = agg
             per_day_by_method[name] = per_day
 
-        base = summary.get('Baseline')
+        base = summary.get('No-TES')
         if base:
             for name, agg in summary.items():
                 agg['saving_pct'] = improvement_pct(agg['total_cost_adj']['mean'],
