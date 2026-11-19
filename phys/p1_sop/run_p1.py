@@ -1,4 +1,3 @@
-"""Dieu phoi P1. Moi buoc la mot lan chay RIENG; lan chay chinh thuc nao cung phai hoi Duy truoc (may dung chung)."""
 import argparse
 import json
 import math
@@ -152,9 +151,9 @@ def gates_ok():
     if g['G1'].get('fluent_io_sha') != _sha(F.__file__):
         raise SystemExit('TU CHOI: G1 chay voi fluent_io.py khac ban hien tai — chay lai `run_p1 gates --only G1`')
     if not g['all_pass']:
-        raise SystemExit('TU CHOI: cong tham chieu chua qua — dung P1, bao Duy (de xuat muc 3)')
+        raise SystemExit('TU CHOI: cong tham chieu chua qua — dung P1')
     if not C.H_F_SOURCE:
-        raise SystemExit('TU CHOI: chua co nguon trich cho dai h_f (quyet dinh 9.1, dieu kien Duy 15/10) — khong mo tap kiem')
+        raise SystemExit('TU CHOI: chua co nguon trich cho dai h_f — khong mo tap kiem')
     missing = {'p1_melt', 'p1_rev', 'p1_conv'} - set(g['r3b_runs_present'])
     if missing:
         raise SystemExit(f'TU CHOI: chua du run Fluent R3b {sorted(missing)} — khong mo tap kiem (muc 9.3)')

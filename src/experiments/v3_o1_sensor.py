@@ -1,4 +1,3 @@
-"""V3 buoc 4 — sang loc O1 CO NHIEU (cong 4,;; Duy duyet toan bo buoc 4, 12/10)."""
 import argparse
 import datetime
 import gc

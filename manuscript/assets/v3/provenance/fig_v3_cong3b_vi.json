@@ -21,7 +21,7 @@
   180,
   50
  ],
- "gioi_han": "chưa vẽ phân bố d theo có/không mặt pha: innovation_gate.json không lưu d từng bước; cần chạy lại cổng 3b (chờ Duy)",
+ "gioi_han": "chưa vẽ phân bố d theo có/không mặt pha: innovation_gate.json không lưu d từng bước; cần chạy lại cổng 3b",
  "kiem": [
   "AUC Exp1 (sources.reduced) khớp phan_du_oracle_Exp1_AUC",
   "H3b_pass = False"

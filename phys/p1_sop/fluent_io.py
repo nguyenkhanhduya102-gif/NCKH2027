@@ -26,7 +26,6 @@ RUNS = {
 
 
 def run_dir(name, base=C.FLUENT_DIR):
-    """Huong dan ghi data/ansys/p1/<run>/; Duy dat o data/ansys/<run>/ (15/10) — nhan ca hai, uu tien cho co du lieu."""
     d = os.path.join(base, RUNS[name]['sub'])
     flat = os.path.join(base, os.path.basename(RUNS[name]['sub']))
     return d if os.path.isdir(d) or not os.path.isdir(flat) else flat

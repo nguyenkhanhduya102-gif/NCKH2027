@@ -173,7 +173,6 @@ def fit_ua_by_dir(dev_rows):
 
 
 def combine(a, b):
-    """Quy tac gop Q1 (Duy 15/10): dat <=> ca hai lop dat; mot lop truot -> truot; con lai (co lop khong ket luan) ->."""
     if 'khong_dat' in (a, b):
         return 'khong_dat'
     if a == b == 'dat':
@@ -230,12 +229,12 @@ def reading(out):
     q1, q2s, q2c = out['Q1']['verdict'], out['Q2']['safe_verdict'], out['Q2']['credible_verdict']
     note = (' | ' + out['Q1']['note']) if out['Q1'].get('note') else ''
     if q1 == 'khong_ket_luan':
-        return 'khong ket luan: nhom then chot thieu mau o Q1-a hoac Q1-b — bao Duy'
+        return 'khong ket luan: nhom then chot thieu mau o Q1-a hoac Q1-b'
     if q1 == 'dat' and q2s == 'dat' and q2c == 'dat':
         return 'cong thuc du dung' + note
     if q1 == 'dat':
         return 'dang dung (UA theo chieu), hang so danh dinh sai: viet lai gioi han voi he so do duoc; P2/P3 dung UA theo chieu' + note
-    return 'UA gop khong du: viet lai gioi han; P2/P3 dung R1 lam SoP that — bao Duy truoc khi sang P2'
+    return 'UA gop khong du: viet lai gioi han; P2/P3 dung R1 lam SoP that'
 
 
 CRITICAL_A = {'mat_pha|tan': lambda r: r['phase'] == 'mat_pha' and r['branch'] == 'tan',
@@ -259,7 +258,6 @@ FORCED_POLICY = 'cuong_buc'
 
 
 def evaluate_with_without_forced(dev_rows, test_rows, ua_lock=None):
-    """Dieu kien Duy 15/10 (dk 2): ket qua CO va KHONG CO chinh sach cuong_buc; ket luan CHINH = khong co (ca khop hang so."""
     keep = lambda rows: [dict(r) for r in rows if r.get('policy') != FORCED_POLICY]
     lk = ua_lock or {}
     main = evaluate(keep(dev_rows), keep(test_rows), lk.get('khong_cuong_buc'))

@@ -1,4 +1,3 @@
-"""Kiem kha thi lop an toan SoP co hieu chuan (Duy duyet 17/10,. CHI DOC ket qua P3, khong chay UKF, khong sua src/."""
 import json
 import os
 

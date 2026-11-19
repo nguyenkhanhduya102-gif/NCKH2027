@@ -73,7 +73,7 @@ def save(split):
     rec, chk = record(split)
     if not chk['ok']:
         raise SystemExit(f"TU CHOI: phat lai KHONG tai lap trang thai {split} tung bit ({chk['n_lech_tung_bit']} anh chup lech, "
-                         f"max {chk['max_abs_lech_H']:.3e}) — dung P3, bao Duy")
+                         f"max {chk['max_abs_lech_H']:.3e}) — dung P3")
     d = os.path.join(C.OUT_DIR, split)
     os.makedirs(d, exist_ok=True)
     np.savez_compressed(os.path.join(d, 'replay.npz'), **rec)

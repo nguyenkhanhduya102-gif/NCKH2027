@@ -1,4 +1,3 @@
-"""Cong suat du bao (UA gop) va cong suat THUC (R1, R2) tu mot trang thai 30 nut cua twin env."""
 import math
 
 import numpy as np

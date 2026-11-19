@@ -1,4 +1,3 @@
-"""Dieu phoi P2. Moi lan chay chinh thuc phai hoi Duy truc tiep."""
 import argparse
 import json
 import math

@@ -1213,7 +1213,7 @@
     }
    }
   },
-  "reading": "UA gop khong du: viet lai gioi han; P2/P3 dung R1 lam SoP that — bao Duy truoc khi sang P2"
+  "reading": "UA gop khong du: viet lai gioi han; P2/P3 dung R1 lam SoP that"
  },
  "phu_co_cuong_buc": {
   "n_test": 64512,
@@ -2429,10 +2429,10 @@
     }
    }
   },
-  "reading": "UA gop khong du: viet lai gioi han; P2/P3 dung R1 lam SoP that — bao Duy truoc khi sang P2"
+  "reading": "UA gop khong du: viet lai gioi han; P2/P3 dung R1 lam SoP that"
  },
  "lech_ket_luan": [],
- "reading": "UA gop khong du: viet lai gioi han; P2/P3 dung R1 lam SoP that — bao Duy truoc khi sang P2",
+ "reading": "UA gop khong du: viet lai gioi han; P2/P3 dung R1 lam SoP that",
  "data_checks": {
   "dev": {
    "data_fingerprint": "3f2a6089d5017f32",

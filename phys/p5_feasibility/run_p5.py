@@ -115,7 +115,7 @@ def stage_chot(scenario):
         elif pooled[d]['du_mau']:
             aci_scores[d], aci_src[d] = K.scores(pooled_log, d)[0], 'gop_K1_vong_cuoi'
         else:
-            raise SystemExit(f'TU CHOI: K2 {scenario} chieu {d} khong du mau ca khi gop — bao Duy')
+            raise SystemExit(f'TU CHOI: K2 {scenario} chieu {d} khong du mau ca khi gop')
     np.savez_compressed(os.path.join(CAL_DIR, scenario, 'aci_scores.npz'), **aci_scores)
     _json(path, {'kich_ban': scenario, 'K0': q_k0, 'K0_hieu_chuan': k0['hieu_chuan'], 'K1': out, 'gop_nap': pooled,
                  'K2_diem': {d: {'nguon': aci_src[d], 'n': int(aci_scores[d].size)} for d in C.DIRS}, 'alpha': C.ALPHA, **g})

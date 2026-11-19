@@ -1,4 +1,3 @@
-"""Hai kiem re truoc khi khoa P5 (Duy cho chay 17/10). CHI DOC du lieu P2/P3, khong chay UKF, khong sua src/."""
 import json
 import os
 

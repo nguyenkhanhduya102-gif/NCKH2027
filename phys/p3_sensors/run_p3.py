@@ -1,4 +1,3 @@
-"""Dieu phoi P3. Moi lan chay chinh thuc hoi Duy truc tiep."""
 import argparse
 import json
 import math
@@ -102,7 +101,6 @@ def _worker(item):
 
 
 def stage_run(split, workers=1):
-    """Chay ke hoach; workers > 1 -> nhieu tien trinh song song (HOI Duy truoc: may dung chung). Lan chay da co file thi bo qua."""
     C.require_frozen_src()
     rec, meta = R.load(split)
     if not meta['kiem_tai_lap']['ok']:

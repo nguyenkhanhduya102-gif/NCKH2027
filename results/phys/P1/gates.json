@@ -7545,5 +7545,5 @@
    "max_rel_pct": 0.93
   }
  },
- "G1_truoc_khi_sua_ghi_chu": "G1_truoc_khi_sua = lan chay lai THU NHAT (commit d579da2, ~20:24) — lenh nay chay xong truoc khi Duy dung; lan hien tai la lan thu hai (2fdab33). So goc o G1_ban_dau_truoc_sua."
+ "G1_truoc_khi_sua_ghi_chu": "G1_truoc_khi_sua = lan chay lai THU NHAT (commit d579da2, ~20:24) — lenh nay chay xong truoc khi bi dung; lan hien tai la lan thu hai (2fdab33). So goc o G1_ban_dau_truoc_sua."
 }
