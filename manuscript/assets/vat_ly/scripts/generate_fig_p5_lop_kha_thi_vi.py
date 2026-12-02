@@ -89,7 +89,7 @@ def fig1(rows):
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _p: f"{v:g}"))
         ax.set_xlim(left=-0.04 * span)
         ax.set_title(f"({'abcd'[list(SCEN).index(sc)]}) {SCEN[sc]}", loc="left", fontsize=8, color=INK, fontweight="bold")
-        ax.set_xlabel(L("Chặn thừa (kWh/ngày)", "Over-blocking (kWh/day)"), color=INK)
+        ax.set_xlabel(L("Chặn thừa (kWh/ngày)", "Over-curtailment (kWh/day)"), color=INK)
         style(ax)
     axes[0].set_ylabel(L("Lệnh xả không khả thi\n(%, thang symlog)", "Infeasible discharge\ncommands (%, symlog)"))
     axes[0].text(axes[0].get_xlim()[1], LIM * 1.08, "α + 2 = 7 %", ha="right", va="bottom", fontsize=7, color=INK)
@@ -145,14 +145,14 @@ def main():
     g = rl["ket_luan"]
     if LANG == "en":
         CAP1.write_text(
-            "\\caption{SoP feasibility layer: over-blocking and infeasible discharge commands by guard (simulation, 28-day Hanoi test "
+            "\\caption{SoP feasibility layer: over-curtailment and infeasible discharge commands by guard (simulation, 28-day Hanoi test "
             "set, plant $p1_{dir}$, $\\alpha$ = 5~\\%). Colour: guard; marker: controller (RL: mean of 10 seeds, bars: CI95). "
-            "Over-blocking: energy that the guard blocks below the true ceiling in the binding region; infeasible command: discharge "
-            "command above the true ceiling by more than $\\varepsilon_P$. L-UA (current) issues no infeasible commands but over-blocks "
-            "heavily; L-Tang does not over-block but 31--88~\\% of its commands cannot be executed; L-K1 reduces over-blocking "
+            "Over-curtailment: energy that the guard withholds below the true ceiling in the binding region; infeasible command: discharge "
+            "command above the true ceiling by more than $\\varepsilon_P$. L-UA (current) issues no infeasible commands but over-curtails "
+            "heavily; L-Tang does not over-curtail but 31--88~\\% of its commands cannot be executed; L-K1 reduces over-curtailment "
             f"relative to L-UA (deterministic controllers 48--93~\\% in S1--S2b; RL {fmt(100 * g['P5A_RL_giam_xa']['S1'], 0)}--"
             f"{fmt(100 * g['P5A_RL_giam_xa']['S2b'], 0)}~\\%) with at most 3.6~\\% infeasible commands. Points with "
-            "over-blocking near 0 are shifted slightly sideways to avoid overlap; full numbers are in the data file accompanying the "
+            "over-curtailment near 0 are shifted slightly sideways to avoid overlap; full numbers are in the data file accompanying the "
             "figure.}\n", encoding="utf-8")
         CAP2.write_text(
             "\\caption{Guarantees of three calibration schemes per controller (simulation, test set, discharge). K0: static "
